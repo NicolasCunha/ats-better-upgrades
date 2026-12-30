@@ -1,0 +1,32 @@
+SiiNunit
+{
+accessory_addon_data : b_aero_pnt.intnational.lt.mudflaps
+{
+	name: "@@mudflap_flowbelow_painted@@"
+	price: 350
+	unlock: 9
+	icon: "truck/intnational_lt/accessory/mudflaps/aero_paint"
+	part_type: licensed
+
+	exterior_model: "/vehicle/truck/intnational_lt/accessory/mudflaps/aero_paint.pmd"
+
+	suitable_for[]: "bu_6x2s_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2s_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2s_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4s_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4s_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4s_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_3.intnational.lt.chassis"
+}
+}

@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : b_mid_pl.intnational.lt.sideskirt
+{
+	name: "@@sideskirt_standard@@"
+	price: 2430
+	unlock: 12
+	icon: "international_lt/mid_plast"
+
+	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskirt/cover_plast_m.pmd"
+
+	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_3.intnational.lt.chassis"
+}
+}

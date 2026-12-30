@@ -1,0 +1,33 @@
+SiiNunit
+{
+accessory_transmission_data : bu_t14_228.intnational.lt.transmission
+{
+	name: "@@transmission_t14@@ 2.28"
+	price: 12500
+	unlock: 5
+	icon: "transmission_scania_grs"
+
+	differential_ratio: 2.28
+	shift_time: 0.9
+
+	ratios_reverse[0]: -16.23
+	ratios_reverse[1]: -12.6
+
+	ratios_forward[0]: 20.81
+	ratios_forward[1]: 16.16
+	ratios_forward[2]: 12.57
+	ratios_forward[3]: 9.76
+	ratios_forward[4]: 7.56
+	ratios_forward[5]: 5.87
+	ratios_forward[6]: 4.55
+	ratios_forward[7]: 3.53
+	ratios_forward[8]: 2.77
+	ratios_forward[9]: 2.15
+	ratios_forward[10]: 1.66
+	ratios_forward[11]: 1.29
+	ratios_forward[12]: 1.0
+	ratios_forward[13]: 0.78
+
+@include "/def/vehicle/truck/intnational.lt/transmission/sound.sui"
+}
+}

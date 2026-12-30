@@ -1,0 +1,27 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_ch_280.intnational.lt.tank
+{
+	name: "@@tank_chromed_280gal@@"
+	price: 1730
+	unlock: 17
+	icon: "international_lt/chrome_280"
+
+	exterior_model: "/vehicle/truck/intnational_lt/accessory/tank/chrome_280.pmd"
+
+	fuel_tank_size: 1060
+
+	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_3.intnational.lt.chassis"
+}
+}

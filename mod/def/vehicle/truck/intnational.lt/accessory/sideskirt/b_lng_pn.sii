@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : b_lng_pn.intnational.lt.sideskirt
+{
+	name: "@@sideskirt_painted@@"
+	price: 3950
+	unlock: 24
+	icon: "international_lt/long_paint"
+
+	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskirt/cover_paint_l.pmd"
+
+	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_3.intnational.lt.chassis"
+}
+}

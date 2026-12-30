@@ -1,0 +1,58 @@
+SiiNunit
+{
+accessory_chassis_data : bu_6x4m_2.intnational.lt.chassis
+{
+	name: "@@chassis_medium_6x4@@ Stage 2"
+	price: 44500
+	unlock: 21
+	info[]: "6x4"
+	info[]: "120/120 @@gal@@"
+	icon: "international_lt/chs_6x4_m"
+
+	model: "/vehicle/truck/intnational_lt/chassis/chs_6x4_m.pmd"
+	collision: "/vehicle/truck/intnational_lt/chassis/chs_6x4_m.pmc"
+	variant: default
+	look: default
+
+	extended_shadow_texture: "/vehicle/truck/intnational_lt/ui_shadow_m.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/intnational_lt/ui_shadow/ui_shadow_m.pmd"
+
+	tank_size: 908.5
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+
+	air_resistance: 2.6
+	sway_bar_stiffness: 1.4
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	kerb_weight[]: 4629
+	kerb_weight[]: 1916
+	kerb_weight[]: 1916
+
+	defaults[]: "/def/vehicle/truck/intnational.lt/cabin/hirise.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lt/accessory/sideskirt/b_mid_fpl.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lt/accessory/tank/b_al_240.sii"
+
+	conflict_with[]: "day.intnational.lt.cabin"
+	conflict_with[]: "skyrise.intnational.lt.cabin"
+
+@include "/def/vehicle/truck/intnational.lt/chassis/sound.sui"
+}
+}

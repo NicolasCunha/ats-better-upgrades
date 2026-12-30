@@ -4,7 +4,7 @@ accessory_engine_data : bu_a26_525.intnational.lt.engine
 {
 	name: "International A26 525"
 	price: 50500
-	unlock: 13
+	unlock: 11
 	info[]: "525 @@hp@@ (391@@kw@@)"
 	info[]: "1@@dg@@850 @@lb_ft@@ (2508@@nm@@)"
 	info[]: "1@@dg@@000 @@rpm@@"

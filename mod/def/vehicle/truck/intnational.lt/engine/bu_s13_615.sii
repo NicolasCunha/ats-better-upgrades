@@ -3,8 +3,8 @@ SiiNunit
 accessory_engine_data : bu_s13_615.intnational.lt.engine
 {
 	name: "S13 Integrated Powertrain 615"
-	price: 61500
-	unlock: 18
+	price: 66000
+	unlock: 21
 	info[]: "615 @@hp@@ (459@@kw@@)"
 	info[]: "2@@dg@@200 @@lb_ft@@ (2983@@nm@@)"
 	info[]: "900 @@rpm@@"

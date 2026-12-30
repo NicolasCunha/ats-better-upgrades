@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_wheel_data : bu_vortex_2.rtire
+{
+	name: "@@rtire_vortex@@ LRR Stage 2"
+	price: 6800
+	unlock: 30
+	icon: "wheel/tire/r_285_75_vortex"
+	part_type: aftermarket
+
+	model: "/vehicle/truck/upgrade/wheel/tire/rear_1.pmd"
+	look: r_vortex
+
+	roll_resistance: 4.0
+	grip_factor: 1.32
+	wet_grip: 1.32
+
+	suitable_for[]: "*.double.rdisc"
+}
+}

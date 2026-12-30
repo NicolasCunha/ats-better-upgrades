@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : b_lng_fpl_ch.intnational.lt.sideskirt
+{
+	name: "@@sideskirt_duty_chromed@@"
+	price: 1560
+	unlock: 20
+	icon: "truck/intnational_lt/accessory/sideskirt/fender_plast_l_crm"
+
+	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskirt/fender_plast_l_crm.pmd"
+
+	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_3.intnational.lt.chassis"
+}
+}

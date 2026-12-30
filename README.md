@@ -6,21 +6,23 @@ O caminhão piloto é o **International LT**, o International novo mais barato d
 
 ## Peças
 
+Há pelo menos uma peça nova em cada nível, do 1 ao 36. O conjunto final chega a cerca de 250 km/h com 36 t (estimativa, ainda não medida no jogo).
+
 | Tipo | Jogo base | Com o mod |
 |---|---|---|
-| Cummins X15 Performance | até 565 hp | 605, 650, 700, 750 e 800 hp |
-| International A26 | até 475 hp | 525 e 575 hp |
+| Cummins X15 Efficiency | 400, 450 e 500 hp | 425 hp |
+| Cummins X15 Performance | até 565 hp | 605 a 1200 hp, em 9 níveis |
+| International A26 | até 475 hp | 500, 525 e 575 hp |
 | S13 Integrated Powertrain | até 515 hp | 565 e 615 hp |
-| Eaton UltraShift 18 marchas | diferencial 3.25 | 2.85 e 2.64 (velocidade), 3.91 (carga pesada) |
-| Eaton Endurant 12 marchas | diferencial 3.45 | 2.85 e 2.64 |
-| Tanque, chassi curto | até 200 galões | 240 galões |
-| Tanque, chassi médio e longo | até 280 galões | 300 galões |
-| Pneus Vortex | resistência 5.5, aderência 1.0 | LRR: resistência 4.5, aderência 1.15 |
+| Transmissões Eaton e T14 | diferencial 2.64 a 3.55 | mais opções, até 2.15 (velocidade) e 3.91 (carga pesada) |
+| Chassi | resistência do ar 3.0 | Stage 1, 2 e 3 de cada chassi, até 2.4 |
+| Tanque | até 280 galões | 160 e 240 no chassi curto, 300 no médio e longo |
+| Pneus | resistência 5.5, aderência 1.0 | 5 níveis, até resistência 3.5 e aderência 1.45 |
 
-- Os motores novos também têm freio motor mais forte, e os recalibrados consomem mais que o 605.
-- As transmissões novas trocam de marcha mais rápido.
+- Os chassis Stage também têm freio a disco, eixo dianteiro mais leve e suspensão mais firme.
+- Os motores e transmissões mais fortes também têm freio motor maior e trocas mais rápidas.
 - Os pneus aparecem em todos os caminhões, porque o jogo os guarda numa pasta comum.
-- As peças são liberadas entre os níveis 11 e 24. Nenhum arquivo original é substituído.
+- Nenhum arquivo original é substituído. Saias, tanques e para-barros do jogo ganham uma cópia que serve nos chassis Stage.
 
 ## Instalar
 

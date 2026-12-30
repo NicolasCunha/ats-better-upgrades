@@ -3,17 +3,17 @@ SiiNunit
 accessory_wheel_data : bu_vortex.rtire
 {
 	name: "@@rtire_vortex@@ LRR"
-	price: 5200
-	unlock: 16
+	price: 4600
+	unlock: 20
 	icon: "wheel/tire/r_285_75_vortex"
 	part_type: aftermarket
 
 	model: "/vehicle/truck/upgrade/wheel/tire/rear_1.pmd"
 	look: r_vortex
 
-	roll_resistance: 4.5
-	grip_factor: 1.15
-	wet_grip: 1.15
+	roll_resistance: 4.4
+	grip_factor: 1.22
+	wet_grip: 1.22
 
 	suitable_for[]: "*.double.rdisc"
 }

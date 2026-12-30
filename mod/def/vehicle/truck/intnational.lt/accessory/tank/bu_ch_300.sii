@@ -15,5 +15,17 @@ accessory_addon_tank_data : bu_ch_300.intnational.lt.tank
 	suitable_for[]: "6x4m.intnational.lt.chassis"
 	suitable_for[]: "6x2l.intnational.lt.chassis"
 	suitable_for[]: "6x4l.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4l_3.intnational.lt.chassis"
 }
 }

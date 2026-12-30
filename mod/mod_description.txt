@@ -1,10 +1,10 @@
 Better Upgrades
 
-Novos níveis de peças para o International LT:
-- Motores: Cummins X15 até 800 hp, International A26 até 575 hp, S13 até 615 hp
-- Transmissões Eaton com diferencial 2.64, 2.85 e 3.91
-- Tanques de 240 galões (chassi curto) e 300 galões (médio e longo)
-- Pneus Vortex LRR, com menos resistência e mais aderência (todos os caminhões)
+Peças novas para o International LT em todos os níveis, do 1 ao 36:
+- Motores: Cummins X15 até 1200 hp, International A26 até 575 hp, S13 até 615 hp
+- Transmissões com diferencial mais longo e trocas mais rápidas
+- Chassis Stage 1, 2 e 3: menos arrasto, freio a disco, suspensão mais firme
+- Tanques maiores
+- Pneus com menos resistência e mais aderência (todos os caminhões)
 
-As peças ficam na oficina e são liberadas entre os níveis 11 e 24.
 Para passar de 65 mph, desligue o limitador de velocidade nas opções de jogo.

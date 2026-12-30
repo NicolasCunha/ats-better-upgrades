@@ -4,7 +4,7 @@ accessory_transmission_data : bu_eeo12_285.intnational.lt.transmission
 {
 	name: "@@transmission_eaton_endurant_eeo_18f112c@@ 2.85"
 	price: 14200
-	unlock: 11
+	unlock: 10
 	icon: "transmission_eaton_endurant"
 
 	differential_ratio: 2.85

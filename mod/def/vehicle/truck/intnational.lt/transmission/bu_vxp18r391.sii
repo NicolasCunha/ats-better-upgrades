@@ -4,7 +4,7 @@ accessory_transmission_data : bu_vxp18r391.intnational.lt.transmission
 {
 	name: "@@transmission_eaton_ultrashift_fo_22e318b_vxp_r@@ 3.91"
 	price: 22500
-	unlock: 20
+	unlock: 26
 	icon: "transmission_eaton_ultrashift"
 
 	differential_ratio: 3.91
