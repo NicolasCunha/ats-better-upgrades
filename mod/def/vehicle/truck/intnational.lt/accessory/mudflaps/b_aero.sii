@@ -6,26 +6,24 @@ accessory_addon_data : b_aero.intnational.lt.mudflaps
 	price: 300
 	unlock: 9
 	icon: "international_lt/mudflap_aero"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/mudflaps/mudflap_aero.pmd"
-
-	suitable_for[]: "bu_6x2s_1.intnational.lt.chassis"
-	suitable_for[]: "bu_6x2s_2.intnational.lt.chassis"
-	suitable_for[]: "bu_6x2s_3.intnational.lt.chassis"
-	suitable_for[]: "bu_6x4s_1.intnational.lt.chassis"
-	suitable_for[]: "bu_6x4s_2.intnational.lt.chassis"
-	suitable_for[]: "bu_6x4s_3.intnational.lt.chassis"
-	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
-	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
-	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"
-	suitable_for[]: "bu_6x4m_1.intnational.lt.chassis"
-	suitable_for[]: "bu_6x4m_2.intnational.lt.chassis"
-	suitable_for[]: "bu_6x4m_3.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2s_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2s_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x2s_3.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4l_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4l_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4l_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4m_3.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4s_1.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4s_2.intnational.lt.chassis"
+	suitable_for[]: "bu_6x4s_3.intnational.lt.chassis"
 }
 }

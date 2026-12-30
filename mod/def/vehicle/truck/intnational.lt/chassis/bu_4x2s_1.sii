@@ -8,22 +8,29 @@ accessory_chassis_data : bu_4x2s_1.intnational.lt.chassis
 	info[]: "4x2"
 	info[]: "70/70 @@gal@@"
 	icon: "international_lt/chs_4x2_s"
-
 	model: "/vehicle/truck/intnational_lt/chassis/chs_4x2_s.pmd"
 	collision: "/vehicle/truck/intnational_lt/chassis/chs_4x2_s.pmc"
 	variant: default
 	look: default
-
 	extended_shadow_texture: "/vehicle/truck/intnational_lt/ui_shadow_4x2s.tobj"
 	extended_shadow_intensity: 1.0
 	extended_shadow_fadeout_start: 10
 	extended_shadow_fadeout_length: 0
 	ui_shadow: "/vehicle/truck/intnational_lt/ui_shadow/ui_shadow_4x2s.pmd"
-
 	tank_size: 530
 	air_tank_pressure: 8.5
 	nominal_voltage: 12
-
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	kerb_weight[]: 4506
+	kerb_weight[]: 1805
+	defaults[]: "/def/vehicle/truck/intnational.lt/cabin/day.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lt/accessory/sideskirt/b_shr_fpl.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lt/accessory/tank/b_al_140.sii"
+	conflict_with[]: "hirise.intnational.lt.cabin"
+	conflict_with[]: "skyrise.intnational.lt.cabin"
 	air_resistance: 2.8
 	sway_bar_stiffness: 1.2
 	suspension_damping_factor[]: 1.1
@@ -32,21 +39,6 @@ accessory_chassis_data : bu_4x2s_1.intnational.lt.chassis
 	disc_brake[]: true
 	brake_rotor_diameter[]: 0.41
 	brake_rotor_diameter[]: 0.41
-
-	residual_travel[]: 0.1
-	residual_travel[]: 0.088
-	powered_axle[]: false
-	powered_axle[]: true
-	kerb_weight[]: 4506
-	kerb_weight[]: 1805
-
-	defaults[]: "/def/vehicle/truck/intnational.lt/cabin/day.sii"
-	defaults[]: "/def/vehicle/truck/intnational.lt/accessory/sideskirt/b_shr_fpl.sii"
-	defaults[]: "/def/vehicle/truck/intnational.lt/accessory/tank/b_al_140.sii"
-
-	conflict_with[]: "hirise.intnational.lt.cabin"
-	conflict_with[]: "skyrise.intnational.lt.cabin"
-
 @include "/def/vehicle/truck/intnational.lt/chassis/sound.sui"
 }
 }

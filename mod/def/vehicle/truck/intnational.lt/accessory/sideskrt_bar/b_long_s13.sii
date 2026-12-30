@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_long_s13.intnational.lt.sideskrt_bar
+{
+	name: "@@sideskrt_bar_aero_s13@@"
+	price: 2000
+	unlock: 11
+	icon: "truck/intnational_lt/accessory/sideskrt_bar/bar_s13_long"
+	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskrt_bar/bar_s13_long.pmd"
+	suitable_for[]: "b_lng_pn_s13.intnational.lt.sideskirt"
+	suitable_for[]: "b_lng_pl_s13.intnational.lt.sideskirt"
+	suitable_for[]: "b_lng_pn.intnational.lt.sideskirt"
+	suitable_for[]: "b_lng_pl.intnational.lt.sideskirt"
+	suitable_for[]: "b_plast.intnational.lt.f_fender"
+	suitable_for[]: "b_closeout.intnational.lt.f_fender"
+}
+}

@@ -1,0 +1,28 @@
+SiiNunit
+{
+accessory_addon_trailer_cables_data : b_sl.volvo.vnl2025.trlr_cables
+{
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/trlr_cables/sleeper.pmd"
+	suitable_for[]: "bu_42185_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42185_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42185_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_3.volvo.vnl2025.chassis"
+@include "/def/vehicle/truck/common_trlr_cables.sui"
+}
+
+@include "/def/vehicle/truck/common_trlr_cables_data.sui"
+}

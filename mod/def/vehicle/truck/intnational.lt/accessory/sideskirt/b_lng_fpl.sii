@@ -6,9 +6,7 @@ accessory_addon_data : b_lng_fpl.intnational.lt.sideskirt
 	price: 1460
 	unlock: 20
 	icon: "truck/intnational_lt/accessory/sideskirt/fender_plast_l"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskirt/fender_plast_l.pmd"
-
 	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"

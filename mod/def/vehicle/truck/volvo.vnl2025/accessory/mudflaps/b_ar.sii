@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_ar.volvo.vnl2025.mudflaps
+{
+	name: "@@mudflap_standard@@"
+	price: 300
+	unlock: 7
+	icon: "truck/volvo_vnl2025/accessory/mudflaps/aero"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/mudflaps/aero.pmd"
+	suitable_for[]: "b_std.volvo.vnl2025.r_bumper"
+	suitable_for[]: "b_ar.volvo.vnl2025.r_bumper"
+	suitable_for[]: "b_fl_pla.volvo.vnl2025.r_bumper"
+	suitable_for[]: "b_fl_pnt.volvo.vnl2025.r_bumper"
+}
+}

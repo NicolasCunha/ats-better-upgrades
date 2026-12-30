@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_doubleh42.volvo.vnl2025.exhaust
+{
+	name: "@@exhaust_double_extended@@"
+	price: 10540
+	unlock: 10
+	icon: "truck/volvo_vnl2025/accessory/exhaust/double_h_42"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/exhaust/double_h_42.pmd"
+	suitable_for[]: "bu_42185_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42185_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42185_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_3.volvo.vnl2025.chassis"
+}
+}

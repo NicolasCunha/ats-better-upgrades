@@ -1,0 +1,56 @@
+SiiNunit
+{
+accessory_chassis_data : bu_74220_2.volvo.vnl2025.chassis
+{
+	name: "@@chassis_6x4_220in@@ Stage 2"
+	price: 49600
+	unlock: 28
+	info[]: "@@chassis_6x4@@"
+	icon: "truck/volvo_vnl2025/chassis/s74_220_6x4"
+	part_type: factory
+	model: "/vehicle/truck/volvo_vnl2025/chassis/s74_220_6x4.pmd"
+	collision: "/vehicle/truck/volvo_vnl2025/chassis/s74_220_6x4.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/volvo_vnl2025/ui_shadow_long.tobj"
+	extended_shadow_intensity: 1.5
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/volvo_vnl2025/ui_shadow/s74_246_6xx.pmd"
+	tank_size: 1045
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	kerb_weight[]: 4571
+	kerb_weight[]: 2082
+	kerb_weight[]: 2082
+	lamp_setup: "/def/vehicle/truck/volvo.vnl2025/lamp_setup.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/cabin/74m.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/exhaust/b_btm_74.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/r_bumper/modern.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/sideskirt/b_std_pla_74.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/tank/b_l275alusk.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/trlr_cables/b_sl.sii"
+	suitable_for[]: "74m.volvo.vnl2025.cabin"
+	suitable_for[]: "74h.volvo.vnl2025.cabin"
+	air_resistance: 2.6
+	sway_bar_stiffness: 1.4
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+	conflict_with[]: "42m.volvo.vnl2025.cabin"
+	conflict_with[]: "dc.volvo.vnl2025.cabin"
+@include "/def/vehicle/truck/volvo.vnl2025/chassis/sound.sui"
+}
+}

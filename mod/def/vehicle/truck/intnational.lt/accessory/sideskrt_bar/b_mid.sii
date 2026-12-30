@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : b_mid.intnational.lt.sideskrt_bar
+{
+	name: "@@sideskrt_bar_aero@@"
+	price: 1200
+	unlock: 8
+	icon: "truck/intnational_lt/accessory/sideskrt_bar/bar_mid"
+	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskrt_bar/bar_mid.pmd"
+	suitable_for[]: "b_mid_pn_s13.intnational.lt.sideskirt"
+	suitable_for[]: "b_mid_pl_s13.intnational.lt.sideskirt"
+	suitable_for[]: "b_mid_pn.intnational.lt.sideskirt"
+	suitable_for[]: "b_mid_pl.intnational.lt.sideskirt"
+}
+}

@@ -6,9 +6,7 @@ accessory_addon_data : b_mid_pn.intnational.lt.sideskirt
 	price: 2840
 	unlock: 14
 	icon: "international_lt/mid_paint"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskirt/cover_paint_m.pmd"
-
 	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"

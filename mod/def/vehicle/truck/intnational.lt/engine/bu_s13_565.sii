@@ -18,6 +18,7 @@ accessory_engine_data : bu_s13_565.intnational.lt.engine
 	torque_curve[]: (900, 1.0)
 	torque_curve[]: (1400, 1.0)
 	torque_curve[]: (1500, 0.966)
+	torque_curve[]: (1600, 0.906)
 	torque_curve[]: (1700, 0.852)
 	torque_curve[]: (1800, 0.765)
 	torque_curve[]: (2200, 0.0)

@@ -6,11 +6,8 @@ accessory_addon_tank_data : b_ch_280.intnational.lt.tank
 	price: 1730
 	unlock: 17
 	icon: "international_lt/chrome_280"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/tank/chrome_280.pmd"
-
-	fuel_tank_size: 1060
-
+	fuel_tank_size: 1060.0
 	suitable_for[]: "bu_6x2m_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2m_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2m_3.intnational.lt.chassis"

@@ -6,9 +6,7 @@ accessory_addon_data : b_lng_pl.intnational.lt.sideskirt
 	price: 3290
 	unlock: 22
 	icon: "international_lt/long_plast"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskirt/cover_plast_l.pmd"
-
 	suitable_for[]: "bu_6x2l_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2l_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x2l_3.intnational.lt.chassis"

@@ -6,9 +6,7 @@ accessory_addon_data : b_aero_6x4.intnational.lt.mudflaps
 	price: 300
 	unlock: 9
 	icon: "international_lt/mudflap_aero"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/mudflaps/mudflap_aero_daycab.pmd"
-
 	suitable_for[]: "bu_6x4s2_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4s2_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4s2_3.intnational.lt.chassis"

@@ -6,9 +6,7 @@ accessory_addon_data : b_shr_pl_s13.intnational.lt.sideskirt
 	price: 1940
 	unlock: 2
 	icon: "truck/intnational_lt/accessory/sideskirt/cover_plast_s13_s"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/sideskirt/cover_plast_s13_s.pmd"
-
 	suitable_for[]: "bu_4x2s_1.intnational.lt.chassis"
 	suitable_for[]: "bu_4x2s_2.intnational.lt.chassis"
 	suitable_for[]: "bu_4x2s_3.intnational.lt.chassis"

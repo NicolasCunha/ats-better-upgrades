@@ -1,0 +1,26 @@
+SiiNunit
+{
+accessory_addon_tank_data : bu_l_300.volvo.vnl2025.tank
+{
+	name: "@@tank_aluminium_300gal@@"
+	price: 2100
+	unlock: 24
+	icon: "truck/volvo_vnl2025/accessory/tank/long_275_aluminum_sideskirt"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/tank/long_275_aluminum_sideskirt.pmd"
+	fuel_tank_size: 1135.6
+	adblue_tank_size: 87.1
+	suitable_for[]: "74_211_4x2.volvo.vnl2025.chassis"
+	suitable_for[]: "74_220_6x4.volvo.vnl2025.chassis"
+	suitable_for[]: "74_246_6x2m.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_3.volvo.vnl2025.chassis"
+}
+}

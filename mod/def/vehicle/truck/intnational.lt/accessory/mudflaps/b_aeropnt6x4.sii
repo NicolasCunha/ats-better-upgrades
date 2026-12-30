@@ -1,15 +1,13 @@
 SiiNunit
 {
-accessory_addon_data : b_pnt_6x4.intnational.lt.mudflaps
+accessory_addon_data : b_aeropnt6x4.intnational.lt.mudflaps
 {
 	name: "@@mudflap_flowbelow_painted@@"
 	price: 350
 	unlock: 9
 	icon: "truck/intnational_lt/accessory/mudflaps/aero_paint"
 	part_type: licensed
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/mudflaps/aero_paint_daycab.pmd"
-
 	suitable_for[]: "bu_6x4s2_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4s2_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4s2_3.intnational.lt.chassis"

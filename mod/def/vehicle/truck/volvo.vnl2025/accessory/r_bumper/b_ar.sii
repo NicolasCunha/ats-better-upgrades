@@ -1,0 +1,31 @@
+SiiNunit
+{
+accessory_addon_data : b_ar.volvo.vnl2025.r_bumper
+{
+	name: "@@bumper_aero_ii@@"
+	price: 1300
+	unlock: 11
+	icon: "truck/volvo_vnl2025/accessory/r_bumper/aero"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/r_bumper/aero.pmd"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/mudflaps/b_ar.sii"
+	suitable_for[]: "bu_dc190_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc190_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc190_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc164_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc164_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc164_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42220_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_42194_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_3.volvo.vnl2025.chassis"
+}
+}

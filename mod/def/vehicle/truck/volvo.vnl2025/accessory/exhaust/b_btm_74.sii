@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_btm_74.volvo.vnl2025.exhaust
+{
+	name: "@@exhaust_bottom@@"
+	price: 3760
+	unlock: 0
+	icon: "truck/volvo_vnl2025/accessory/exhaust/bottom_74"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/exhaust/bottom_74.pmd"
+	suitable_for[]: "bu_74211_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_3.volvo.vnl2025.chassis"
+}
+}

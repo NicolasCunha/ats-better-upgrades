@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_singleh74.volvo.vnl2025.exhaust
+{
+	name: "@@exhaust_standard_extended@@"
+	price: 5340
+	unlock: 5
+	icon: "truck/volvo_vnl2025/accessory/exhaust/single_h_74"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/exhaust/single_h_74.pmd"
+	suitable_for[]: "bu_74211_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74211_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74220_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_74246_3.volvo.vnl2025.chassis"
+}
+}

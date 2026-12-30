@@ -1,0 +1,23 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_s150alusk.volvo.vnl2025.tank
+{
+	name: "@@tank_aluminium_150gal@@"
+	price: 950
+	unlock: 0
+	icon: "truck/volvo_vnl2025/accessory/tank/short_150_aluminum_sideskirt"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2025/accessory/tank/short_150_aluminum_sideskirt.pmd"
+	fuel_tank_size: 568
+	adblue_tank_size: 87.1
+	suitable_for[]: "bu_dc155_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc155_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc155_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc164_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc164_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc164_3.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc190_1.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc190_2.volvo.vnl2025.chassis"
+	suitable_for[]: "bu_dc190_3.volvo.vnl2025.chassis"
+}
+}

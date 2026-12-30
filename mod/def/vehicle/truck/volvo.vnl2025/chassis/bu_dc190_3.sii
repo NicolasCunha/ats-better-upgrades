@@ -1,0 +1,59 @@
+SiiNunit
+{
+accessory_chassis_data : bu_dc190_3.volvo.vnl2025.chassis
+{
+	name: "@@chassis_6x2_190in_midlift@@ Stage 3"
+	price: 46500
+	unlock: 26
+	info[]: "@@chassis_6x2_midlift@@"
+	icon: "truck/volvo_vnl2025/chassis/dc_190_6x2m"
+	part_type: factory
+	model: "/vehicle/truck/volvo_vnl2025/chassis/dc_190_6x2m.pmd"
+	collision: "/vehicle/truck/volvo_vnl2025/chassis/dc_190_6x2m.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/volvo_vnl2025/ui_shadow_short.tobj"
+	extended_shadow_intensity: 1.5
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/volvo_vnl2025/ui_shadow/dc_190_6xx.pmd"
+	tank_size: 570
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: false
+	powered_axle[]: true
+	liftable_axle[]: false
+	liftable_axle[]: true
+	liftable_axle[]: false
+	kerb_weight[]: 4377
+	kerb_weight[]: 2082
+	kerb_weight[]: 2082
+	lamp_setup: "/def/vehicle/truck/volvo.vnl2025/lamp_setup.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/cabin/dc.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/exhaust/b_btm_dc.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/r_bumper/modern.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/sideskirt/b_std_pla_dc.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/tank/b_s150alusk.sii"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2025/accessory/trlr_cables/b_dc.sii"
+	suitable_for[]: "dc.volvo.vnl2025.cabin"
+	air_resistance: 2.4
+	sway_bar_stiffness: 1.6
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+	conflict_with[]: "42m.volvo.vnl2025.cabin"
+	conflict_with[]: "74h.volvo.vnl2025.cabin"
+	conflict_with[]: "74m.volvo.vnl2025.cabin"
+@include "/def/vehicle/truck/volvo.vnl2025/chassis/sound.sui"
+}
+}

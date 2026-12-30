@@ -6,11 +6,8 @@ accessory_addon_tank_data : b_ch2_140.intnational.lt.tank
 	price: 950
 	unlock: 4
 	icon: "truck/intnational_lt/accessory/tank/crm_daycab"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/tank/crm_daycab.pmd"
-
-	fuel_tank_size: 530
-
+	fuel_tank_size: 530.0
 	suitable_for[]: "bu_6x4s2_1.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4s2_2.intnational.lt.chassis"
 	suitable_for[]: "bu_6x4s2_3.intnational.lt.chassis"

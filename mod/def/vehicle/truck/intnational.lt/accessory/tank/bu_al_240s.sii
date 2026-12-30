@@ -6,11 +6,8 @@ accessory_addon_tank_data : bu_al_240s.intnational.lt.tank
 	price: 1650
 	unlock: 13
 	icon: "international_lt/alu_200"
-
 	exterior_model: "/vehicle/truck/intnational_lt/accessory/tank/alu_200.pmd"
-
 	fuel_tank_size: 908.5
-
 	suitable_for[]: "4x2s.intnational.lt.chassis"
 	suitable_for[]: "6x2s.intnational.lt.chassis"
 	suitable_for[]: "6x4s.intnational.lt.chassis"
