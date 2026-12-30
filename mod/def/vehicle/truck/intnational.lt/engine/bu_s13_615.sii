@@ -1,0 +1,45 @@
+SiiNunit
+{
+accessory_engine_data : bu_s13_615.intnational.lt.engine
+{
+	name: "S13 Integrated Powertrain 615"
+	price: 61500
+	unlock: 18
+	info[]: "615 @@hp@@ (459@@kw@@)"
+	info[]: "2@@dg@@200 @@lb_ft@@ (2983@@nm@@)"
+	info[]: "900 @@rpm@@"
+	icon: "engine_scania_s13"
+
+	torque: 2983
+	volume: 12.7
+
+	torque_curve[]: (0, 0.0)
+	torque_curve[]: (500, 0.5)
+	torque_curve[]: (900, 1.0)
+	torque_curve[]: (1450, 1.0)
+	torque_curve[]: (1500, 0.98)
+	torque_curve[]: (1700, 0.864)
+	torque_curve[]: (1800, 0.775)
+	torque_curve[]: (2200, 0.0)
+
+	rpm_idle: 600
+	rpm_limit: 1800
+	rpm_limit_neutral: 1600
+	rpm_range_low_gear: (830, 1550)
+	rpm_range_high_gear: (900, 1260)
+	rpm_range_power: (1350, 1800)
+	rpm_range_engine_brake: (1400, 2000)
+
+	engine_brake: 2.2
+	engine_brake_downshift: 0
+	engine_brake_positions: 3
+
+	consumption_coef: 1.0
+	adblue_consumption: 0.05
+	no_adblue_power_limit: 0.6
+
+@include "/def/vehicle/truck/intnational.lt/engine/sound_s13.sui"
+
+	overrides[]: "/def/vehicle/truck/intnational.lt/accessory/badge/s13.sii"
+}
+}
