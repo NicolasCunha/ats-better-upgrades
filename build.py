@@ -12,6 +12,7 @@ import zlib
 from collections import Counter
 from pathlib import Path
 
+import rules
 from trucks import (
     freightliner_cascadia2019, freightliner_cascadia2024, international_9900i, international_lonestar,
     international_lt, kenworth_t680, kenworth_t680_2022, kenworth_w900, mack_anthem, mack_pinnacle,
@@ -19,7 +20,7 @@ from trucks import (
     westernstar_5700xe, westernstar_57x,
 )
 
-VERSION = "0.4.0"
+VERSION = "0.5.0"
 GAME_VERSION = "1.62.*"
 TRUCKS = [
     international_lt, volvo_vnl2025, freightliner_cascadia2019, freightliner_cascadia2024, international_9900i,
@@ -323,6 +324,13 @@ class Truck:
                 unit(p["cls"], self.copies[p["unit"]][0], fields_body(self.for_stages(p["fields"])), p["tail"])
                 for p in self.linked}
 
+    def head_lights(self):
+        """The visible lamps point to these files, so the longer range goes into the stock files themselves."""
+        return {p["file"].lstrip("/"): unit(p["cls"], p["unit"], fields_body(
+                    [[k, scaled(v, rules.HEADLIGHTS[k]) if k in rules.HEADLIGHTS else v] for k, v in p["fields"]]),
+                    p["tail"])
+                for p in self.stock["head_lights"]}
+
     def cabins(self):
         """Cabins tied to certain chassis: the game file is replaced by itself plus the Stage chassis."""
         return {p["file"].lstrip("/"): unit(p["cls"], p["unit"], fields_body(self.with_stages(p["fields"])), p["tail"])
@@ -353,6 +361,28 @@ def tire_file(ident, tire, suffix, resistance, grip, price, level, axle):
     return f"def/vehicle/{axle}_tire/{ident}.sii", unit("accessory_wheel_data", f"{ident}.{axle}tire", body)
 
 
+def scaled(value, factor):
+    return f"{float(value) * factor:.6g}"
+
+
+def rule_files():
+    """Game-wide settings: the stock files with some values multiplied."""
+    stock = json.loads((ROOT / "rules" / "stock.json").read_text(encoding="utf-8"))
+    files = {}
+    for name, fields in rules.MULTIPLIERS.items():
+        lines = list(stock[name])
+        for pattern, factor in fields.items():
+            hits = 0
+            for i, line in enumerate(lines):
+                m = re.fullmatch(rf"(\s*(?:{pattern})\s*:\s*)([\d.e-]+)", line)
+                if m:
+                    lines[i] = m[1] + scaled(m[m.lastindex], factor)
+                    hits += 1
+            assert hits, f"{name}: no field matches {pattern}"
+        files[name] = "\n".join(lines) + "\n"
+    return files
+
+
 def unlock_levels(files):
     return {int(n) for text in files.values() for n in re.findall(r"^\tunlock: (\d+)$", text, re.M)}
 
@@ -361,7 +391,7 @@ def package_files():
     tires = dict(tire_file(i, tire, suffix, rr, grip, price, level, axle)
                  for i, tire, suffix, rr, grip, price, front, rear in TIRES
                  for axle, level in (("f", front), ("r", rear)))
-    files, levels = dict(tires), set()
+    files, levels = {**tires, **rule_files()}, set()
     for tables in TRUCKS:
         truck = Truck(tables)
         upgrades = truck.upgrades()
@@ -369,7 +399,7 @@ def package_files():
         gaps = set(range(1, max(covered) + 1)) - covered
         assert not gaps, f"{truck.name}: levels without a new part: {sorted(gaps)}"
         levels |= covered
-        for new in (upgrades, truck.linked_copies(), truck.cabins()):
+        for new in (upgrades, truck.linked_copies(), truck.cabins(), truck.head_lights()):
             assert not files.keys() & new.keys(), "two files at the same path"
             files.update(new)
     # Levels at which the game announces new parts in the shop.
@@ -380,6 +410,8 @@ def package_files():
         'display_name: "Better Upgrades"',
         'author: "NicolasCunha"',
         'category[]: "tuning_parts"',
+        'category[]: "other"',
+        'category[]: "physics"',
         'icon: "mod_icon.jpg"',
         'description_file: "mod_description.txt"',
         f'compatible_versions[]: "{GAME_VERSION}"',

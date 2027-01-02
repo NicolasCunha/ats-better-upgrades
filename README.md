@@ -1,6 +1,6 @@
 # ATS Better Upgrades
 
-American Truck Simulator mod that adds part levels above what the game offers, so you don't have to switch trucks to get more performance. It only uses brands and parts that already exist in the game.
+American Truck Simulator mod that adds part levels above what the game offers, so you don't have to switch trucks to get more performance. It also retunes XP, fines, wear, brakes and headlights. It only uses brands and parts that already exist in the game.
 
 It covers the 18 trucks sold at the in-game dealers, new or used. The Volvo VNR Electric is left out because it only appears in quick jobs.
 
@@ -53,22 +53,37 @@ Where there is no separate tank, it is part of the chassis and keeps the game's 
 - The stronger engines have more engine braking, and the better transmissions shift faster.
 - The tires show up on every truck because the game keeps them in a shared folder.
 - Each transmission in the mod shows its top gear speed at 2000 rpm in the shop. That is its ceiling with any engine: a stock direct-drive gearbox with a 2.85 final drive tops out at 83 mph, even with 1200 hp.
-- On the Western Star 49X, the game's 6 cabins are replaced by themselves plus the Stage chassis. No original file is replaced on the other trucks.
+- On the Western Star 49X, the game's 6 cabins are replaced by themselves plus the Stage chassis.
 - Chassis-specific parts from the W900 Tuning DLC don't fit the W900 Stage chassis. Copying them would hand paid content to people who don't own the DLC.
 - Base game parts that only fit certain chassis (side skirts, tanks, exhausts) get a copy that fits the Stage chassis.
+
+## Game-wide changes
+
+| Setting | Base game | With the mod |
+|---|---|---|
+| XP from deliveries, free roam and parking | 1x | 5x |
+| Fines | $200 to $3,000 before the level, overspeed and nearby police factors | 3x |
+| Wear per km, truck and trailer | 1x | half, for every part (the game has no wear setting per part) |
+| Truck speed limiter, when it is on | 65 mph | 155 mph (250 km/h) |
+| Brake torque and cooling | 1x | 1.5x |
+| Headlight range | low 80 to 90, high 180 to 220 | low 1.25x, high and auxiliary lamps 1.5x |
+
+Job pay, fuel, repair prices and collision damage stay as in the base game. The values are in `rules/__init__.py`.
+
+These changes replace `economy_data.sii`, `police_data.sii`, `damage_data.sii`, `game_data.sii`, `vehicle/physics.sii` and the headlight files of each truck. If another mod changes the same file, only the one higher in the Mod Manager list counts for that file. Turn off other XP mods.
 
 ## Install
 
 1. Run `python build.py`, which creates `dist/better_upgrades.scs`.
 2. Copy the file to `Documents\American Truck Simulator\mod` (the folder appears after you open the game once).
 3. Enable the mod in the Mod Manager.
-4. Turn off the truck speed limiter in the gameplay options. It caps the truck at 65 mph.
 
 ## Develop
 
 - `trucks/<truck>.py`: upgrade tables of each truck.
 - `trucks/common.py`: engine and transmission ladders shared by several trucks.
 - `trucks/stock/`: summary of the stock parts, created by the tools below.
+- `rules/`: game-wide changes and the stock values they start from.
 - `build.py`: generates `mod/` and the package. It fails if any level has no new part.
 
 To add another truck, or update one after a new game version:
@@ -78,4 +93,6 @@ python tools/scs.py "<game folder>/dlc_volvo_vnl2025.scs" extracted
 python tools/import_truck.py volvo.vnl2025 extracted
 ```
 
-Then create its table in `trucks/` and add the module to `TRUCKS` in `build.py`. The extracted folder contains SCS files and must not be committed.
+After a new game version, also extract `def.scs` and run `python tools/import_rules.py extracted`.
+
+For a new truck, create its table in `trucks/` and add the module to `TRUCKS` in `build.py`. The extracted folder contains SCS files and must not be committed.

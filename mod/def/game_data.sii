@@ -1,0 +1,47 @@
+SiiNunit
+{
+game_data : .game.data {
+	version: 1
+	interior_sound_volume:	0.25
+	interior_sound_pitch:	0.8
+	blinker_auto_off_limit: 0.2
+	blinker_auto_off_trigger: 0.05
+	hud_bright_att:		0.7
+	hud_bright_att_start:	1200
+	hud_bright_att_end:	360
+	hud_bright_att_delay:	90
+	mirror_fov[]:		30.0f
+	mirror_fov[]:		90.0f
+	mirror_fov[]:		30.0f
+	mirror_fov[]:		90.0f
+	mirror_fov[]:		60.0f
+	mirror_fov[]:		45.0f
+	mirror_fov[]:		45.0f
+	tiny_garages[]: prefab.poor_garage
+	tiny_garages[]: prefab.43002
+	small_garages[]: prefab.81
+	small_garages[]: prefab.43001
+	large_garages[]: prefab.82
+	large_garages[]: prefab.43000
+	truck_speed_limit:	250
+	leaves_lod_start: (240.0, 410.0, 50.0)
+	leaves_lod_end:   (300.0, 460.0, 100.0)
+	rain_cube_strength: 0.9
+	rain_planar_strength: 0.9
+	rain_specular_strength: 0.9
+	rain_fake_shadow_scale: 1.25
+	no_hdr_truck_light_boost: 3.3
+	cargo_groups[]: machinery
+	cargo_groups[]: adr
+	cargo_groups[]: containers
+	cargo_groups[]: refrigerated
+	cargo_groups[]: liquid
+	cargo_groups[]: fragile
+	cargo_groups[]: construction
+	cargo_groups[]: bulk
+	cargo_groups[]: gooseneck
+	cargo_groups[]: inloader
+	cargo_groups[]: livestock
+	cargo_groups[]: oversize
+}
+}

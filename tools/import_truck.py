@@ -65,6 +65,7 @@ def main():
         chassis=chassis,
         linked=linked,
         cabins=[p for p in parts if p["cls"] == "accessory_cabin_data" and names & set(values(p, "suitable_for"))],
+        head_lights=[p for p in parts if p["cls"] == "accessory_head_lights_data"],
         engines=[p for p in parts if p["cls"] == "accessory_engine_data"],
         transmissions=[p for p in parts if p["cls"] == "accessory_transmission_data"],
         # chassis -> parts that declare a conflict with it
