@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Gera os arquivos do mod em mod/ e o pacote dist/better_upgrades.scs.
+"""Generate the mod files in mod/ and the package dist/better_upgrades.scs.
 
-Uso: python build.py
-Os upgrades de cada caminhão ficam em trucks/. As tabelas abaixo valem para todos.
+Usage: python build.py
+The upgrades of each truck are in trucks/. The tables below apply to all of them.
 """
 import json
 import re
@@ -34,30 +34,30 @@ PACKAGE = ROOT / "dist" / "better_upgrades.scs"
 LBFT_TO_NM = 1.35582
 HP_TO_KW = 0.7457
 NM_RPM_PER_HP = 7127  # hp = Nm * rpm / 7127
-MPH_PER_RPM = 39.9 / 336.1355  # com a relação total 1:1 e o pneu de 39,9 polegadas do jogo
+MPH_PER_RPM = 39.9 / 336.1355  # at a 1:1 overall ratio with the game's 39.9 inch tire
 
-# A partir desta potência o motor gira até 2100 rpm e segura a potência até lá.
+# From this power up, the engine revs to 2100 rpm and holds its power until there.
 HIGH_REV_HP = 900
 HIGH_REV = dict(limit=2100, zero=2400, power_to=2050)
 
-# Chassi com nível de desbloqueio acima disto não é vendido na oficina.
+# A chassis with an unlock level above this is not sold in the shop.
 MAX_LEVEL = 100
 
-# nível do chassi de fábrica -> níveis dos estágios 1, 2 e 3
+# highest stock chassis level -> levels of stages 1, 2 and 3
 STAGE_LEVELS = [(9, (8, 16, 26)), (16, (14, 21, 29)), (23, (24, 28, 32)), (MAX_LEVEL, (27, 30, 33))]
 
-# O jogo usa 3.0 de resistência do ar e freio a tambor em todos os chassis.
-# resistência do ar, peso no eixo dianteiro, barra estabilizadora, amortecimento, disco de freio (m), preço
+# The game uses an air resistance of 3.0 and drum brakes on every chassis.
+# air resistance, front axle weight, sway bar, damping, brake rotor (m), price
 STAGES = {
     1: (2.8, 0.97, 1.2, 1.1, 0.41, 1.3),
     2: (2.6, 0.94, 1.4, 1.2, 0.43, 1.7),
     3: (2.4, 0.90, 1.6, 1.3, 0.45, 2.3),
 }
 
-# Os pneus ficam numa pasta comum do jogo, então aparecem em todos os caminhões.
-# LRR = low rolling resistance, termo genérico do setor.
-# id, pneu do jogo, sufixo do nome, resistência (kg/t), aderência, preço do dianteiro,
-# nível do dianteiro, nível do traseiro
+# The game keeps tires in a shared folder, so they show up on every truck.
+# LRR = low rolling resistance, a generic industry term.
+# id, game tire, name suffix, rolling resistance (kg/t), grip, front tire price,
+# front tire level, rear tire level
 TIRES = [
     ("bu_dynamix", "dynamix", "LRR", 5.0, 1.08, 1300, 6, 7),
     ("bu_roadm", "roadm", "LRR", 4.7, 1.15, 1700, 12, 13),
@@ -74,31 +74,31 @@ TIRE_AXLES = {
 
 def unit(kind, name, body, tail=()):
     for token in name.lstrip(".").split("."):
-        assert name.startswith(".") or re.fullmatch(r"[a-z0-9_]{1,12}", token), f"nome inválido para o jogo: {name}"
+        assert name.startswith(".") or re.fullmatch(r"[a-z0-9_]{1,12}", token), f"invalid name for the game: {name}"
     lines = "\n".join(line if line.startswith("@include") else "\t" + line if line else "" for line in body)
     end = "".join(f'\n@include "{path}"\n' for path in tail)
     return f"SiiNunit\n{{\n{kind} : {name}\n{{\n{lines}\n}}\n{end}}}\n"
 
 
 def fields_body(fields):
-    """Campos no formato do json de fábrica -> linhas do .sii, com os includes no fim."""
+    """Fields in the stock json format -> .sii lines, with the includes last."""
     return ([f"{k}: {v}" for k, v in fields if k != "@include"]
             + [f'@include "{v}"' for k, v in fields if k == "@include"])
 
 
 def replaced(fields, **new):
-    """Troca o valor de campos existentes; valor None remove o campo."""
+    """Replace the values of existing fields; a value of None removes the field."""
     out = [[k, new[k] if k in new else v] for k, v in fields if new.get(k, v) is not None]
     missing = {k for k, v in new.items() if v is not None} - {k for k, _ in fields}
-    assert not missing, f"campos ausentes na peça de fábrica: {missing}"
+    assert not missing, f"fields missing from the stock part: {missing}"
     return out
 
 
-# ---------------------------------------------------------------- motores
+# ---------------------------------------------------------------- engines
 
 
 def torque_curve(fam, hp, nm):
-    """Curva (rpm, fração do torque): platô de torque e depois `hp` constante até power_to."""
+    """(rpm, torque fraction) curve: a torque plateau, then constant `hp` up to power_to."""
     plateau_end = int(hp * NM_RPM_PER_HP / nm // 50 * 50)
     step = (fam["power_to"] - plateau_end) / 3
     rpms = [round(plateau_end + step * i, -1) for i in (1, 2, 3)]
@@ -114,15 +114,15 @@ def torque_curve(fam, hp, nm):
 
 
 def thousands(value):
-    """1850 -> 1@@dg@@850: o jogo troca @@dg@@ pelo separador do idioma."""
+    """1850 -> 1@@dg@@850: the game replaces @@dg@@ with the language's digit separator."""
     return f"{value // 1000}@@dg@@{value % 1000:03d}" if value >= 1000 else str(value)
 
 
-# --------------------------------------------------------------- caminhão
+# --------------------------------------------------------------- truck
 
 
 def auto_chassis(chassis):
-    """Nome curto e níveis dos estágios de cada chassi à venda, a partir das peças de fábrica."""
+    """Short name and stage levels of each chassis on sale, derived from the stock parts."""
     table = {}
     for ident, part in chassis.items():
         unlock = int(dict(part["fields"])["unlock"])
@@ -132,12 +132,12 @@ def auto_chassis(chassis):
         alias = re.sub("_|x|chs", "", alias.replace("sb", "b").replace("_bl", "b"))
         table[ident] = (alias, next(levels for top, levels in STAGE_LEVELS if unlock <= top))
     aliases = [a for a, _ in table.values()]
-    assert len(set(aliases)) == len(aliases), f"nomes curtos repetidos: {sorted(aliases)}"
+    assert len(set(aliases)) == len(aliases), f"repeated short names: {sorted(aliases)}"
     return table
 
 
 def stock_family(label, base, part, suffix=""):
-    """Características de uma família de motor copiadas do motor de fábrica `base`."""
+    """Traits of an engine family, copied from the stock engine `base`."""
     f = dict(part["fields"])
     curve = [tuple(float(x) for x in v.strip("()").split(",")) for k, v in part["fields"] if k == "torque_curve[]"]
     limit = int(f["rpm_limit"])
@@ -154,7 +154,7 @@ def stock_family(label, base, part, suffix=""):
 
 
 class Truck:
-    """Gera as peças de um caminhão a partir das tabelas e das peças de fábrica."""
+    """Generates the parts of a truck from its tables and the stock parts."""
 
     def __init__(self, tables):
         self.t = tables
@@ -164,9 +164,9 @@ class Truck:
         self.chassis = {self.short(p): p for p in self.stock["chassis"]}
         self.stages = auto_chassis(self.chassis)
         if hasattr(tables, "CHASSIS"):
-            assert set(self.chassis) == set(tables.CHASSIS), "tabela de chassis diferente da do jogo"
+            assert set(self.chassis) == set(tables.CHASSIS), "the chassis table does not match the game"
             self.stages = tables.CHASSIS
-        # nome de fábrica -> nomes que ocupam o lugar dele num chassi Stage
+        # stock name -> names that take its place on a Stage chassis
         self.copies = {self.chassis[i]["unit"]: [f"bu_{alias}_{s}.{self.name}.chassis" for s in STAGES]
                        for i, (alias, _) in self.stages.items()}
         self.linked = []
@@ -176,7 +176,7 @@ class Truck:
                 self.linked.append(part)
                 self.copies[part["unit"]] = [self.copy_name(part)]
         names = [n for p in self.linked for n in self.copies[p["unit"]]]
-        assert len(set(names)) == len(names), "duas cópias com o mesmo nome"
+        assert len(set(names)) == len(names), "two copies share a name"
         self.copy_files = {p["file"]: self.copy_path(p) for p in self.linked}
         self.families = {}
         for fam_id, fam in tables.FAMILIES.items():
@@ -211,7 +211,7 @@ class Truck:
         return f"{part['file'].rsplit('/', 1)[0]}/{ident}.sii".lstrip("/")
 
     def for_stages(self, fields):
-        """Reaponta uma peça de fábrica para os chassis Stage e para as cópias que eles usam."""
+        """Repoint a stock part to the Stage chassis and to the copies they use."""
         out = []
         for key, value in fields:
             bare = str(value).strip('"')
@@ -226,7 +226,7 @@ class Truck:
         return out
 
     def with_stages(self, fields):
-        """Mantém os chassis de fábrica de uma peça e acrescenta os Stage."""
+        """Keep the stock chassis of a part and add the Stage ones."""
         return fields + self.for_stages([f for f in fields if f[0] == "suitable_for[]" and f[1].strip('"') in self.copies])
 
     def engine(self, fam_id, hp, lbft, price, level, brake, consumption):
@@ -275,10 +275,10 @@ class Truck:
         name = dict(part["fields"])["name"].strip('"')
         fields = replaced(part["fields"], name=f'"{name} {diff}"', price=price, unlock=level, differential_ratio=diff)
         fields.append(["shift_time", shift])
-        # Velocidade na última marcha a 2000 rpm: é o teto do câmbio, qualquer que seja o motor.
+        # Top gear speed at 2000 rpm: the gearbox sets this ceiling whatever the engine.
         last = min(float(v) for k, v in part["fields"] if k.startswith("ratios_forward"))
         fields.append(["info[]", f'"{2000 * MPH_PER_RPM / (diff * last):.0f} mph @ 2@@dg@@000 @@rpm@@"'])
-        # Câmbio restrito a certos motores aceita também as versões do mod desses motores.
+        # A gearbox restricted to certain engines also accepts the mod versions of those engines.
         suited = {v.strip('"') for k, v in fields if k == "suitable_for[]"}
         fields += [["suitable_for[]", f'"bu_{e[0]}_{e[1]}.{self.name}.engine"'] for e in self.t.ENGINES
                    if self.families[e[0]].get("base") in suited]
@@ -306,7 +306,7 @@ class Truck:
         for key, value in (("suspension_damping_factor[]", damping), ("disc_brake[]", "true"),
                            ("brake_rotor_diameter[]", rotor)):
             fields += [[key, value] for _ in kerb]
-        # As cabines e escapamentos do jogo não conhecem os chassis Stage, então o aviso parte daqui.
+        # Stock cabins and exhausts do not know the Stage chassis, so the conflict is declared here.
         declared = {v.strip('"') for k, v in fields if k == "conflict_with[]"}
         fields += [["conflict_with[]", f'"{u}"'] for u in self.stock["conflicts"][part["unit"]] if u not in declared]
         return self.path(part, ident), unit(part["cls"], f"{ident}.{self.name}.chassis", fields_body(fields))
@@ -318,13 +318,13 @@ class Truck:
                     + [self.stage(c, s) for c in self.stages for s in STAGES])
 
     def linked_copies(self):
-        """O jogo liga saias, tanques etc. ao nome exato do chassi, então os Stage precisam de cópias."""
+        """The game ties side skirts, tanks etc. to the exact chassis name, so Stage chassis need copies."""
         return {self.copy_files[p["file"]].lstrip("/"):
                 unit(p["cls"], self.copies[p["unit"]][0], fields_body(self.for_stages(p["fields"])), p["tail"])
                 for p in self.linked}
 
     def cabins(self):
-        """Cabines presas a certos chassis: o arquivo do jogo é substituído por ele mesmo mais os chassis Stage."""
+        """Cabins tied to certain chassis: the game file is replaced by itself plus the Stage chassis."""
         return {p["file"].lstrip("/"): unit(p["cls"], p["unit"], fields_body(self.with_stages(p["fields"])), p["tail"])
                 for p in self.stock["cabins"]}
 
@@ -367,12 +367,12 @@ def package_files():
         upgrades = truck.upgrades()
         covered = unlock_levels(upgrades) | unlock_levels(tires)
         gaps = set(range(1, max(covered) + 1)) - covered
-        assert not gaps, f"{truck.name}: níveis sem peça nova: {sorted(gaps)}"
+        assert not gaps, f"{truck.name}: levels without a new part: {sorted(gaps)}"
         levels |= covered
         for new in (upgrades, truck.linked_copies(), truck.cabins()):
-            assert not files.keys() & new.keys(), "dois arquivos no mesmo caminho"
+            assert not files.keys() & new.keys(), "two files at the same path"
             files.update(new)
-    # Níveis em que o jogo avisa que há peças novas na oficina.
+    # Levels at which the game announces new parts in the shop.
     files["def/vehicle/truck/unlock_levels.better_upgrades.sii"] = unit(
         "unlock_levels", ".levels", [f"level[]: {n}" for n in sorted(levels)])
     files["manifest.sii"] = unit("mod_package", ".package_name", [
@@ -402,7 +402,7 @@ def main():
     with zipfile.ZipFile(PACKAGE, "w", zipfile.ZIP_DEFLATED) as z:
         for path in sorted(p for p in MOD.rglob("*") if p.is_file()):
             z.write(path, path.relative_to(MOD).as_posix())
-    print(f"{PACKAGE} pronto, {len(files)} arquivos")
+    print(f"{PACKAGE} ready, {len(files)} files")
 
 
 if __name__ == "__main__":

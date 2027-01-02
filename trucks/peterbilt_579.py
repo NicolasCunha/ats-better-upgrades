@@ -13,5 +13,5 @@ ENGINES = fill(("mx13", 480), ("mx13", 530), ("mx13", 565), ("isx", 625)) + ladd
 
 TRANSMISSIONS = eaton()
 
-# O jogo não vende tanque separado neste caminhão: ele faz parte do chassi.
+# The game sells no separate tank for this truck: it is part of the chassis.
 TANKS = []

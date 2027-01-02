@@ -2,7 +2,7 @@
 
 TRUCK = "intnational.lt"
 
-# Características de cada família de motor, iguais às do jogo base.
+# Traits of each engine family, same as in the base game.
 FAMILIES = {
     "x15e": dict(
         label="Cummins X15 Efficiency", icon="engine_cummins_x15_efficiency", badge="cummins",
@@ -26,8 +26,8 @@ FAMILIES = {
     ),
 }
 
-# família, hp, torque (lb-ft), preço, nível, freio motor, consumo
-# O X15 605 existe de fábrica (o jogo já o oferece no LoneStar); os demais são recalibrações.
+# family, hp, torque (lb-ft), price, level, engine brake, consumption
+# The X15 605 is a real factory rating (the game already offers it on the LoneStar); the others are recalibrations.
 ENGINES = [
     ("x15e", 425, 1750, 41500, 3, 2.0, 0.90),
     ("a26", 500, 1800, 47800, 9, 2.0, 1.00),
@@ -46,9 +46,9 @@ ENGINES = [
     ("x15", 1200, 3850, 160000, 36, 3.0, 1.25),
 ]
 
-# id, câmbio de fábrica usado como base, diferencial, troca (s), preço, nível
-# Os diferenciais são relações reais: 2.64 a 3.91 estão citados pela SCS nos arquivos do
-# jogo, 2.28 é oferecido pela Cummins-Meritor e 2.15 é recomendado pela Navistar.
+# id, stock gearbox used as base, final drive ratio, shift time (s), price, level
+# The final drives are real ratios: 2.64 to 3.91 are quoted by SCS in the game files,
+# 2.28 is offered by Cummins-Meritor and 2.15 is recommended by Navistar.
 TRANSMISSIONS = [
     ("bu_fam10_264", "fam15810b", 2.64, 0.9, 10200, 1),
     ("bu_ee11_264", "ee17f111b", 2.64, 0.9, 11300, 4),
@@ -64,7 +64,7 @@ TRANSMISSIONS = [
     ("bu_vxp18r215", "18_speed_r", 2.15, 0.4, 38000, 35),
 ]
 
-# id, tanque de fábrica usado como base, nome no jogo, litros, preço, nível
+# id, stock tank used as base, in-game name key, litres, price, level
 TANKS = [
     ("bu_al_160s", "al_140", "tank_aluminium_160gal", 605.7, 860, 2),
     ("bu_ch_160s", "ch_140", "tank_chromed_160gal", 605.7, 1040, 4),
@@ -74,7 +74,7 @@ TANKS = [
     ("bu_ch_300", "ch_280", "tank_chromed_300gal", 1135.6, 2150, 20),
 ]
 
-# chassi de fábrica: (nome curto, níveis dos estágios 1, 2 e 3)
+# stock chassis: (short name, levels of stages 1, 2 and 3)
 SHORT, MEDIUM, LONG = (8, 16, 26), (14, 21, 29), (24, 28, 32)
 CHASSIS = {
     "4x2s": ("4x2s", SHORT), "6x2s": ("6x2s", SHORT), "6x4s": ("6x4s", SHORT), "6x4s2": ("6x4s2", SHORT),

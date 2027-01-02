@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Extrai as definições de texto (.sii/.sui) de um arquivo .scs do jogo (HashFS v2).
+"""Extract the text definitions (.sii/.sui) from a game .scs archive (HashFS v2).
 
-Uso: python tools/scs.py <arquivo.scs> <pasta de destino>
-Os arquivos extraídos são da SCS: não os coloque no repositório.
+Usage: python tools/scs.py <archive.scs> <target folder>
+The extracted files belong to SCS: do not commit them.
 """
 import struct
 import sys
@@ -35,7 +35,7 @@ def _weak(s, i, a, b):
 
 
 def city64(s):
-    """CityHash64 1.0.3, a versão que o jogo usa. A 1.1 dá resultados diferentes."""
+    """CityHash64 1.0.3, the version the game uses. Version 1.1 gives different results."""
     n = len(s)
     if n == 0:
         return K2
@@ -85,7 +85,7 @@ class Archive:
         magic, version, salt, _, count, entries_len, _, meta_len, entries_at, meta_at = struct.unpack(
             "<4sHH4sIIIIQQ", self.file.read(44))
         if magic != b"SCS#" or version != 2 or salt:
-            sys.exit(f"{path}: não é um HashFS v2 sem salt")
+            sys.exit(f"{path}: not an unsalted HashFS v2 archive")
         self.file.seek(entries_at)
         table = zlib.decompress(self.file.read(entries_len))
         self.file.seek(meta_at)
@@ -96,11 +96,11 @@ class Archive:
             self.entries[name] = entry
 
     def read(self, path):
-        """Conteúdo de um arquivo ou pasta, ou None se não existir."""
+        """Contents of a file or folder, or None if it does not exist."""
         first, count, _ = self.entries.get(city64(path.encode()), (0, 0, 0))
         for i in range(count):
             word = struct.unpack_from("<I", self.meta, (first + i) * 4)[0]
-            if word >> 24 in (128, 129):  # arquivo comum, pasta
+            if word >> 24 in (128, 129):  # plain file, folder
                 packed, _, _, block = struct.unpack_from("<4I", self.meta, (word & 0xffffff) * 4)
                 self.file.seek(block * 16)
                 data = self.file.read(packed & 0xfffffff)
@@ -136,7 +136,7 @@ def main():
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
             total += 1
-    print(f"{total} arquivos em {target}")
+    print(f"{total} files in {target}")
 
 
 if __name__ == "__main__":

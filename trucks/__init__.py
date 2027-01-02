@@ -1,1 +1,1 @@
-"""Um módulo por caminhão, com as tabelas de upgrades. As peças de fábrica ficam em stock/."""
+"""One module per truck with its upgrade tables. The stock parts are in stock/."""

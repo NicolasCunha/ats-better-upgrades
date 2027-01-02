@@ -12,7 +12,7 @@ ENGINES = fill(("mp8", 430), ("mp8", 475), ("mp8", 535), ("mp8", 580)) + ladder(
 
 TRANSMISSIONS = eaton("ato2612f_r")
 
-# id, tanque de fábrica usado como base, nome no jogo, litros, preço, nível
+# id, stock tank used as base, in-game name key, litres, price, level
 TANKS = [
     ("bu_al_234s", "al_72_50", "tank_aluminium_234gal", 885.8, 1310, 13),
     ("bu_cr_234s", "cr_72_50", "tank_chromed_234gal", 885.8, 1410, 13),

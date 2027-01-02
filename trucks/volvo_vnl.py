@@ -13,5 +13,5 @@ ENGINES = fill(("d13", 455), ("d13", 500), ("d13", 540), ("d16", 625)) + ladder(
 
 TRANSMISSIONS = eaton("ato3112d_r")
 
-# O jogo não vende tanque separado neste caminhão: ele faz parte do chassi.
+# The game sells no separate tank for this truck: it is part of the chassis.
 TANKS = []

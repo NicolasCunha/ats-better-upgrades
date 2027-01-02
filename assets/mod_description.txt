@@ -1,11 +1,11 @@
 Better Upgrades
 
-Peças novas em todos os níveis, do 1 ao 36, para os 18 caminhões das concessionárias:
-- Motores: cada caminhão tem um motor da própria linha em versões de até 1200 hp
-- Transmissões com diferencial mais longo e trocas mais rápidas
-- Chassis Stage 1, 2 e 3: menos arrasto, freio a disco, suspensão mais firme
-- Tanques maiores nos caminhões com tanque separado
-- Pneus com menos resistência e mais aderência (todos os caminhões)
+New parts at every level from 1 to 36 for the 18 trucks sold at the dealers:
+- Engines: every truck gets an engine from its own lineup with up to 1200 hp
+- Transmissions with taller final drives and faster shifts
+- Stage 1, 2 and 3 chassis: less drag, disc brakes, firmer suspension
+- Larger tanks on trucks with a separate tank
+- Tires with less rolling resistance and more grip (all trucks)
 
-Para passar de 65 mph, desligue o limitador de velocidade nas opções de jogo.
-O teto de velocidade vem do câmbio: escolha um com mph alto na descrição.
+To go past 65 mph, turn off the truck speed limiter in the gameplay options.
+The gearbox sets the speed ceiling: pick one with a high mph figure in its description.

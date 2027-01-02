@@ -14,7 +14,7 @@ ENGINES = fill(("dd13", 430), ("dd13", 480), ("dd15", 530), ("dd15", 580)) + lad
 
 TRANSMISSIONS = eaton("dt12_oa")
 
-# id, tanque de fábrica usado como base, nome no jogo, litros, preço, nível
+# id, stock tank used as base, in-game name key, litres, price, level
 TANKS = [
     ("bu_s_240", "ch_200", "tank_chromed_240gal", 908.5, 1410, 13),
     ("bu_s_300", "ch_200", "tank_chromed_300gal", 1135.6, 1780, 18),

@@ -1,9 +1,9 @@
-"""Escadas de upgrades compartilhadas pelos caminhões.
+"""Upgrade ladders shared by the trucks.
 
-Família de motor: (nome, motor de fábrica usado como base[, sufixo]). Som, giros e emblema vêm da base.
+Engine family: (name, stock engine used as base[, suffix]). Sound, rpm ranges and badge come from the base.
 """
 
-# nível: torque (lb-ft), preço, freio motor, consumo
+# level: torque (lb-ft), price, engine brake, consumption
 FILL = {
     3: (1700, 41500, 2.0, 0.92),
     9: (1800, 47800, 2.0, 0.94),
@@ -11,7 +11,7 @@ FILL = {
     15: (2050, 57000, 2.1, 0.96),
 }
 
-# hp, torque (lb-ft), preço, nível, freio motor, consumo
+# hp, torque (lb-ft), price, level, engine brake, consumption
 LADDER = [
     (650, 2200, 58500, 18, 2.1, 0.96),
     (700, 2350, 66000, 20, 2.2, 1.00),
@@ -25,20 +25,20 @@ LADDER = [
 
 
 def fill(*engines):
-    """Motores dos primeiros níveis, um par (família, hp) para cada nível de FILL."""
+    """Early-level engines, one (family, hp) pair for each level in FILL."""
     return [(fam, hp, lbft, price, level, brake, use)
             for (fam, hp), (level, (lbft, price, brake, use)) in zip(engines, FILL.items(), strict=True)]
 
 
 def ladder(family):
-    """Motores de 650 a 1200 hp da família mais forte do caminhão."""
+    """650 to 1200 hp engines of a truck's strongest family."""
     return [(family, *step) for step in LADDER]
 
 
 def eaton(brand=None):
-    """Câmbios UltraShift de 10, 13 e 18 marchas e, se houver, o automatizado overdrive da marca.
+    """10, 13 and 18-speed UltraShift gearboxes plus, if given, the brand's own automated overdrive.
 
-    id, câmbio de fábrica usado como base, diferencial, troca (s), preço, nível
+    id, stock gearbox used as base, final drive ratio, shift time (s), price, level
     """
     steps = [
         ("bu_t10_264", "10_speed", 2.64, 0.9, 9800, 1),

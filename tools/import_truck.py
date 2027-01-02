@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Resume em trucks/stock/<caminhão>.json o que o gerador precisa saber das peças de fábrica.
+"""Summarize in trucks/stock/<truck>.json what the generator needs to know about the stock parts.
 
-Uso: python tools/import_truck.py <caminhão, ex.: volvo.vnl2025> <pasta extraída com tools/scs.py>...
-Não inclua DLCs pagas de peças (ex.: dlc_w900_tuning): o mod distribuiria cópias delas.
-Rode de novo quando uma atualização do jogo mudar o caminhão.
+Usage: python tools/import_truck.py <truck, e.g. volvo.vnl2025> <folder extracted with tools/scs.py>...
+Leave out paid parts DLCs (e.g. dlc_w900_tuning): the mod would distribute copies of them.
+Run it again when a game update changes the truck.
 """
 import json
 import re
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def parse(path, game_dir):
-    """Lê um .sii de peça: classe, nome da unidade, campos em ordem e includes finais."""
+    """Read a part .sii: class, unit name, fields in order and trailing includes."""
     text = path.read_text(encoding="utf-8-sig")
     unit, fields, tail, closed = None, [], [], False
     for raw in text.splitlines():
@@ -49,8 +49,8 @@ def main():
     chassis = [p for p in parts if p["cls"] == "accessory_chassis_data"]
     names = {p["unit"] for p in chassis}
 
-    # Peças que só servem em certos chassis e, em cadeia, as que só servem nessas peças.
-    # As cabines ficam fora: pinturas, interiores e acessórios de outras DLCs apontam para elas.
+    # Parts that only fit certain chassis and, in turn, parts that only fit those parts.
+    # Cabins are kept apart: paint jobs, interiors and accessories from other DLCs point to them.
     linked, targets = [], set(names)
     while True:
         new = [p for p in parts if p not in linked and p not in chassis
@@ -67,13 +67,13 @@ def main():
         cabins=[p for p in parts if p["cls"] == "accessory_cabin_data" and names & set(values(p, "suitable_for"))],
         engines=[p for p in parts if p["cls"] == "accessory_engine_data"],
         transmissions=[p for p in parts if p["cls"] == "accessory_transmission_data"],
-        # chassi -> peças que se declaram incompatíveis com ele
+        # chassis -> parts that declare a conflict with it
         conflicts={n: [p["unit"] for p in parts if n in values(p, "conflict_with")] for n in sorted(names)},
     )
     out = ROOT / "trucks" / "stock" / f"{truck}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-    print(f"{out}: {len(chassis)} chassis, {len(linked)} peças ligadas a eles")
+    print(f"{out}: {len(chassis)} chassis, {len(linked)} linked parts")
 
 
 if __name__ == "__main__":

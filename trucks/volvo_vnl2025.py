@@ -10,8 +10,8 @@ FAMILIES = {
     ),
 }
 
-# família, hp, torque (lb-ft), preço, nível, freio motor, consumo
-# O jogo para em 500 hp nesta geração; todos aqui são recalibrações do D13 TC.
+# family, hp, torque (lb-ft), price, level, engine brake, consumption
+# The game stops at 500 hp for this generation; all of these are recalibrations of the D13 TC.
 ENGINES = [
     ("d13", 440, 1800, 46400, 3, 2.0, 0.90),
     ("d13", 475, 1900, 48000, 9, 2.0, 0.90),
@@ -27,8 +27,8 @@ ENGINES = [
     ("d13", 1200, 3900, 161000, 36, 3.0, 1.24),
 ]
 
-# id, câmbio de fábrica usado como base, diferencial, troca (s), preço, nível
-# 2.17 e 2.47 já são usados pelo jogo neste caminhão; a Volvo também oferece 2.05.
+# id, stock gearbox used as base, final drive ratio, shift time (s), price, level
+# The game already uses 2.17 and 2.47 on this truck; Volvo also offers 2.05.
 TRANSMISSIONS = [
     ("bu_at12_228", "at2612g", 2.28, 0.9, 10900, 1),
     ("bu_at12_217", "at2612g", 2.17, 0.9, 12200, 4),
@@ -41,7 +41,7 @@ TRANSMISSIONS = [
     ("bu_ulc12_205", "ato2612g_au", 2.05, 0.4, 38000, 35),
 ]
 
-# id, tanque de fábrica usado como base, nome no jogo, litros, preço, nível
+# id, stock tank used as base, in-game name key, litres, price, level
 TANKS = [
     ("bu_s_200", "s_150_alu_sk", "tank_aluminium_200gal", 757.1, 1250, 2),
     ("bu_s_240", "s_150_alu_sk", "tank_aluminium_240gal", 908.5, 1650, 11),
@@ -50,7 +50,7 @@ TANKS = [
     ("bu_l_300", "l_275_alu_sk", "tank_aluminium_300gal", 1135.6, 2100, 24),
 ]
 
-# chassi de fábrica: (nome curto, níveis dos estágios 1, 2 e 3)
+# stock chassis: (short name, levels of stages 1, 2 and 3)
 DAY_CAB, SLEEPER_42, SLEEPER_74 = (5, 17, 26), (15, 22, 29), (24, 28, 32)
 CHASSIS = {
     "dc_155_4x2": ("dc155", DAY_CAB), "dc_164_6x4": ("dc164", DAY_CAB), "dc_190_6x2m": ("dc190", DAY_CAB),

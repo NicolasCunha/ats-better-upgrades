@@ -11,7 +11,7 @@ FAMILIES = {
 
 ENGINES = fill(("dd13", 440), ("dd13", 480), ("dd15", 530), ("dd15", 580)) + ladder("dd15")
 
-# id, câmbio de fábrica usado como base, diferencial, troca (s), preço, nível
+# id, stock gearbox used as base, final drive ratio, shift time (s), price, level
 TRANSMISSIONS = [
     ("bu_he_216", "dt12_he", 2.16, 0.9, 11900, 1),
     ("bu_ohe_285", "dt12_ohe", 2.85, 0.9, 12500, 2),
@@ -28,5 +28,5 @@ TRANSMISSIONS = [
     ("bu_ohe_205", "dt12_ohe", 2.05, 0.4, 38000, 35),
 ]
 
-# O jogo não vende tanque separado neste caminhão: ele faz parte do chassi.
+# The game sells no separate tank for this truck: it is part of the chassis.
 TANKS = []

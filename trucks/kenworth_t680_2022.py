@@ -11,7 +11,7 @@ FAMILIES = {
 
 ENGINES = fill(("mx13", 470), ("mx13", 530), ("mx13", 565), ("mx13", 600)) + ladder("mx13") + ladder("x15")
 
-# id, câmbio de fábrica usado como base, diferencial, troca (s), preço, nível
+# id, stock gearbox used as base, final drive ratio, shift time (s), price, level
 TRANSMISSIONS = [
     ("bu_t10_247", "10_speed", 2.47, 0.9, 9800, 1),
     ("bu_t13_285", "13_speed", 2.85, 0.9, 10800, 2),
@@ -28,7 +28,7 @@ TRANSMISSIONS = [
     ("bu_tx12_205", "tx12", 2.05, 0.4, 38000, 35),
 ]
 
-# id, tanque de fábrica usado como base, nome no jogo, litros, preço, nível
+# id, stock tank used as base, in-game name key, litres, price, level
 TANKS = [
     ("bu_s_200", "s_165_alu_sk", "tank_aluminium_200gal", 757.1, 1250, 2),
     ("bu_s_240", "s_165_alu_sk", "tank_aluminium_240gal", 908.5, 1650, 13),

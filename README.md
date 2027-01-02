@@ -1,81 +1,81 @@
 # ATS Better Upgrades
 
-Mod de American Truck Simulator que adiciona níveis de peças acima dos que o jogo oferece, para não ser preciso trocar de caminhão em busca de desempenho. Só usa marcas e peças que já existem no jogo.
+American Truck Simulator mod that adds part levels above what the game offers, so you don't have to switch trucks to get more performance. It only uses brands and parts that already exist in the game.
 
-Funciona nos 18 caminhões que as concessionárias do jogo vendem, novos ou usados. O Volvo VNR Electric fica de fora: ele só aparece em trabalhos rápidos.
+It covers the 18 trucks sold at the in-game dealers, new or used. The Volvo VNR Electric is left out because it only appears in quick jobs.
 
-## Peças
+## Parts
 
-Cada caminhão tem pelo menos uma peça nova em cada nível, do 1 ao 36. O conjunto final chega a cerca de 250 km/h com 36 t (estimativa, ainda não medida no jogo).
+Every truck gets at least one new part at each level from 1 to 36. The top setup reaches about 250 km/h (155 mph) with 36 t (an estimate, not yet measured in the game).
 
-| International LT | Jogo base | Com o mod |
+| International LT | Base game | With the mod |
 |---|---|---|
-| Cummins X15 Efficiency | 400, 450 e 500 hp | 425 hp |
-| Cummins X15 Performance | até 565 hp | 605 a 1200 hp, em 9 níveis |
-| International A26 | até 475 hp | 500, 525 e 575 hp |
-| S13 Integrated Powertrain | até 515 hp | 565 e 615 hp |
-| Transmissões Eaton e T14 | diferencial 2.64 a 3.55 | até 2.15 (velocidade) e 3.91 (carga pesada) |
-| Tanque | até 280 galões | 160 e 240 no chassi curto, 300 no médio e longo |
+| Cummins X15 Efficiency | 400, 450 and 500 hp | 425 hp |
+| Cummins X15 Performance | up to 565 hp | 605 to 1200 hp, in 9 steps |
+| International A26 | up to 475 hp | 500, 525 and 575 hp |
+| S13 Integrated Powertrain | up to 515 hp | 565 and 615 hp |
+| Eaton and T14 transmissions | 2.64 to 3.55 final drive | down to 2.15 (speed) and up to 3.91 (heavy haul) |
+| Tank | up to 280 gal | 160 and 240 on the short chassis, 300 on the medium and long |
 
-| Volvo VNL 2025 | Jogo base | Com o mod |
+| Volvo VNL 2025 | Base game | With the mod |
 |---|---|---|
-| Volvo D13 TC | até 500 hp | 440 a 1200 hp, em 12 níveis |
-| I-Shift | diferencial 2.17 a 2.79 | até 2.05 (velocidade) e 3.08 (carga pesada) |
-| Tanque | até 275 galões | 200 e 240 (day cab), 225 e 260 (médio), 300 (longo) |
+| Volvo D13 TC | up to 500 hp | 440 to 1200 hp, in 12 steps |
+| I-Shift | 2.17 to 2.79 final drive | down to 2.05 (speed) and up to 3.08 (heavy haul) |
+| Tank | up to 275 gal | 200 and 240 (day cab), 225 and 260 (medium), 300 (long) |
 
-| Outros caminhões | Motores do mod | Diferencial mais longo | Tanque separado |
+| Other trucks | Mod engines | Tallest final drive | Separate tank |
 |---|---|---|---|
-| Freightliner Cascadia 2019 | Detroit DD13 430 a 480, Detroit DD15 530 a 580, Detroit DD16 650 a 1200 hp | 2.05 | não |
-| Freightliner Cascadia 2024 | Detroit DD13 440 a 480, Detroit DD15 530 a 1200 hp | 2.05 | não |
-| International 9900i | Cummins ISX15 475 a 1200 hp | 2.15 | até 300 galões |
-| International LoneStar | Cummins ISX15 475 a 575, Cummins X15 Performance 625 a 1200 hp | 2.05 | não |
-| Kenworth T680 | Paccar MX-13 480 a 565, Cummins ISX15 625 a 1200 hp | 2.15 | não |
-| Kenworth T680 2022 | Paccar MX-13 470 a 1200, Cummins X15 Productivity 650 a 1200 hp | 2.05 | até 300 galões |
-| Kenworth W900 | Paccar MX-13 480 a 530, Cummins ISX15 575 a 625, Caterpillar C15 650 a 1200 hp | 2.15 | até 260 galões |
-| Mack Anthem | Mack MP7 425, Mack MP8 475 a 1200 hp | 2.05 | não |
-| Mack Pinnacle | Mack MP8 430 a 1200 hp | 2.05 | até 300 galões |
-| Peterbilt 389 | Paccar MX-13 480 a 530, Cummins ISX15 575 a 625, Caterpillar C15 650 a 1200 hp | 2.15 | não |
-| Peterbilt 579 | Paccar MX-13 480 a 565, Cummins ISX15 625 a 1200 hp | 2.15 | não |
-| Volvo VNL | Volvo D13 455 a 540, Volvo D16 625 a 1200 hp | 2.05 | não |
-| Volvo VNL 2018 | Volvo D13 475 a 1200, Cummins X15 Performance 605 a 1200 hp | 2.05 | até 300 galões |
-| Western Star 49X | Detroit DD13 430 a 480, Detroit DD15 530 a 580, Detroit DD16 650 a 1200 hp | 2.05 | não |
-| Western Star 5700XE | Detroit DD13 430 a 480, Detroit DD15 530 a 580, Detroit DD16 650 a 1200 hp | 2.05 | até 300 galões |
-| Western Star 57X | Detroit DD13 430 a 480, Detroit DD15 530 a 580, Detroit DD16 650 a 1200 hp | 2.05 | até 300 galões |
+| Freightliner Cascadia 2019 | Detroit DD13 430 to 480, Detroit DD15 530 to 580, Detroit DD16 650 to 1200 hp | 2.05 | no |
+| Freightliner Cascadia 2024 | Detroit DD13 440 to 480, Detroit DD15 530 to 1200 hp | 2.05 | no |
+| International 9900i | Cummins ISX15 475 to 1200 hp | 2.15 | up to 300 gal |
+| International LoneStar | Cummins ISX15 475 to 575, Cummins X15 Performance 625 to 1200 hp | 2.05 | no |
+| Kenworth T680 | Paccar MX-13 480 to 565, Cummins ISX15 625 to 1200 hp | 2.15 | no |
+| Kenworth T680 2022 | Paccar MX-13 470 to 1200, Cummins X15 Productivity 650 to 1200 hp | 2.05 | up to 300 gal |
+| Kenworth W900 | Paccar MX-13 480 to 530, Cummins ISX15 575 to 625, Caterpillar C15 650 to 1200 hp | 2.15 | up to 260 gal |
+| Mack Anthem | Mack MP7 425, Mack MP8 475 to 1200 hp | 2.05 | no |
+| Mack Pinnacle | Mack MP8 430 to 1200 hp | 2.05 | up to 300 gal |
+| Peterbilt 389 | Paccar MX-13 480 to 530, Cummins ISX15 575 to 625, Caterpillar C15 650 to 1200 hp | 2.15 | no |
+| Peterbilt 579 | Paccar MX-13 480 to 565, Cummins ISX15 625 to 1200 hp | 2.15 | no |
+| Volvo VNL | Volvo D13 455 to 540, Volvo D16 625 to 1200 hp | 2.05 | no |
+| Volvo VNL 2018 | Volvo D13 475 to 1200, Cummins X15 Performance 605 to 1200 hp | 2.05 | up to 300 gal |
+| Western Star 49X | Detroit DD13 430 to 480, Detroit DD15 530 to 580, Detroit DD16 650 to 1200 hp | 2.05 | no |
+| Western Star 5700XE | Detroit DD13 430 to 480, Detroit DD15 530 to 580, Detroit DD16 650 to 1200 hp | 2.05 | up to 300 gal |
+| Western Star 57X | Detroit DD13 430 to 480, Detroit DD15 530 to 580, Detroit DD16 650 to 1200 hp | 2.05 | up to 300 gal |
 
-Onde não há tanque separado, ele faz parte do chassi e fica com a capacidade do jogo.
+Where there is no separate tank, it is part of the chassis and keeps the game's capacity.
 
-| Todos | Jogo base | Com o mod |
+| All trucks | Base game | With the mod |
 |---|---|---|
-| Chassi | resistência do ar 3.0 | Stage 1, 2 e 3 de cada chassi, até 2.4 |
-| Pneus | resistência 5.5, aderência 1.0 | 5 níveis, até resistência 3.5 e aderência 1.45 |
+| Chassis | air resistance 3.0 | Stage 1, 2 and 3 of each chassis, down to 2.4 |
+| Tires | rolling resistance 5.5, grip 1.0 | 5 levels, down to 3.5 resistance and up to 1.45 grip |
 
-- Os chassis Stage também têm freio a disco, eixo dianteiro mais leve e suspensão mais firme.
-- Os motores e transmissões mais fortes também têm freio motor maior e trocas mais rápidas.
-- Os pneus aparecem em todos os caminhões, porque o jogo os guarda numa pasta comum.
-- Cada transmissão do mod mostra na oficina a velocidade da última marcha a 2000 rpm. É o teto dela com qualquer motor: a caixa direta de fábrica com diferencial 2.85 para em 83 mph, mesmo com 1200 hp.
-- No Western Star 49X, as 6 cabines do jogo são substituídas por elas mesmas mais os chassis Stage. Nos outros caminhões nenhum arquivo original é substituído.
-- As peças da DLC W900 Tuning presas ao chassi não servem nos chassis Stage do W900. Copiá-las daria conteúdo pago a quem não tem a DLC.
-- As peças do jogo que só servem em certos chassis (saias, tanques, escapamentos) ganham uma cópia que serve nos chassis Stage.
+- Stage chassis also have disc brakes, a lighter front axle and firmer suspension.
+- The stronger engines have more engine braking, and the better transmissions shift faster.
+- The tires show up on every truck because the game keeps them in a shared folder.
+- Each transmission in the mod shows its top gear speed at 2000 rpm in the shop. That is its ceiling with any engine: a stock direct-drive gearbox with a 2.85 final drive tops out at 83 mph, even with 1200 hp.
+- On the Western Star 49X, the game's 6 cabins are replaced by themselves plus the Stage chassis. No original file is replaced on the other trucks.
+- Chassis-specific parts from the W900 Tuning DLC don't fit the W900 Stage chassis. Copying them would hand paid content to people who don't own the DLC.
+- Base game parts that only fit certain chassis (side skirts, tanks, exhausts) get a copy that fits the Stage chassis.
 
-## Instalar
+## Install
 
-1. Rode `python build.py`, que gera `dist/better_upgrades.scs`.
-2. Copie o arquivo para `Documentos\American Truck Simulator\mod` (a pasta aparece depois de abrir o jogo uma vez).
-3. Ative o mod no Gerenciador de Mods.
-4. Desligue o limitador de velocidade do caminhão nas opções de jogo. Ele trava em 65 mph.
+1. Run `python build.py`, which creates `dist/better_upgrades.scs`.
+2. Copy the file to `Documents\American Truck Simulator\mod` (the folder appears after you open the game once).
+3. Enable the mod in the Mod Manager.
+4. Turn off the truck speed limiter in the gameplay options. It caps the truck at 65 mph.
 
-## Desenvolver
+## Develop
 
-- `trucks/<caminhão>.py`: tabelas de upgrades de cada caminhão.
-- `trucks/common.py`: escadas de motores e transmissões que vários caminhões usam.
-- `trucks/stock/`: resumo das peças de fábrica, gerado pelas ferramentas abaixo.
-- `build.py`: gera `mod/` e o pacote. Falha se algum nível ficar sem peça nova.
+- `trucks/<truck>.py`: upgrade tables of each truck.
+- `trucks/common.py`: engine and transmission ladders shared by several trucks.
+- `trucks/stock/`: summary of the stock parts, created by the tools below.
+- `build.py`: generates `mod/` and the package. It fails if any level has no new part.
 
-Para incluir outro caminhão, ou atualizar um depois de uma versão nova do jogo:
+To add another truck, or update one after a new game version:
 
 ```
-python tools/scs.py "<pasta do jogo>/dlc_volvo_vnl2025.scs" extraido
-python tools/import_truck.py volvo.vnl2025 extraido
+python tools/scs.py "<game folder>/dlc_volvo_vnl2025.scs" extracted
+python tools/import_truck.py volvo.vnl2025 extracted
 ```
 
-Depois crie a tabela dele em `trucks/` e inclua o módulo em `TRUCKS`, no `build.py`. A pasta extraída contém arquivos da SCS e não deve ir para o repositório.
+Then create its table in `trucks/` and add the module to `TRUCKS` in `build.py`. The extracted folder contains SCS files and must not be committed.
