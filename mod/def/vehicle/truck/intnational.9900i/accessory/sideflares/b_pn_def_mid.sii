@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : b_pn_def_mid.intnational.9900i.sideflares
+{
+	name: "@@sideflares_painted_ii@@"
+	price: 300
+	unlock: 0
+	icon: "international_9900i/sideflares_b_defl_pn"
+	part_type: factory
+	exterior_model: "/vehicle/truck/intnational_9900i/accessory/sideflares/sideflares_b_defl_pn.pmd"
+	suitable_for[]: "bu_64m_1.intnational.9900i.chassis"
+	suitable_for[]: "bu_64m_2.intnational.9900i.chassis"
+	suitable_for[]: "bu_64m_3.intnational.9900i.chassis"
+}
+}

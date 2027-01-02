@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_lng142_ub.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_aluminium_tank@@"
+	price: 5000
+	unlock: 23
+	icon: "mack_anthem/sdskrt_uncvrd_bsc_rtnk"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_7_2.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_7_2.pmc"
+	suitable_for[]: "bu_64l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_3.mack.anthem.chassis"
+}
+}

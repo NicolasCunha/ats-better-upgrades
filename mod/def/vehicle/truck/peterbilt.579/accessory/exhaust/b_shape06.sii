@@ -1,0 +1,30 @@
+SiiNunit
+{
+accessory_addon_data : b_shape06.peterbilt.579.exhaust
+{
+	name: "@@exhaust_scr_eco@@"
+	price: 3760
+	unlock: 0
+	icon: "peterbilt_579/exhaust_03"
+	part_type: factory
+	exterior_model: "/vehicle/truck/upgrade/exhaust/peterbilt_579/exhaust06.pmd"
+	suitable_for[]: "bu_l_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62m_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62m_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62m_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l2_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l2_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l2_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262m_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262m_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262m_3.peterbilt.579.chassis"
+}
+}

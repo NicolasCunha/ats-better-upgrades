@@ -1,0 +1,5890 @@
+{
+ "truck": "kenworth.t680_2022",
+ "chassis": [
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "dc_157_4x2.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_4x2_157in_mx_optimized@@\""
+    ],
+    [
+     "price",
+     "17200"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "info[]",
+     "\"4x2\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/dc_157_4x2\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_157_4x2.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_157_4x2.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_dc_157_4x2.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/dc_157_4x2.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "4645"
+    ],
+    [
+     "kerb_weight[]",
+     "1805"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/day.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/short.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/day_short_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/day_157_4x2.sii"
+  },
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "dc_163_4x2.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_4x2_163in@@\""
+    ],
+    [
+     "price",
+     "18900"
+    ],
+    [
+     "unlock",
+     "3"
+    ],
+    [
+     "info[]",
+     "\"4x2\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/dc_163_4x2\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_163_4x2.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_163_4x2.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_dc_163_4x2.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/dc_163_4x2.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "4645"
+    ],
+    [
+     "kerb_weight[]",
+     "1805"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/day.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/long.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/day_long_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/day_163_4x2.sii"
+  },
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "dc_179_6x4.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_6x4_179in_mx_optimized@@\""
+    ],
+    [
+     "price",
+     "21200"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "info[]",
+     "\"6x4\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/dc_179_6x4\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_179_6x4.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_179_6x4.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_dc_179_6x4.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/dc_179_6x4.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "4645"
+    ],
+    [
+     "kerb_weight[]",
+     "1805"
+    ],
+    [
+     "kerb_weight[]",
+     "1805"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/day.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/short.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/day_short_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/day_179_6x4.sii"
+  },
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "dc_185_6x4.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_6x4_185in@@\""
+    ],
+    [
+     "price",
+     "22900"
+    ],
+    [
+     "unlock",
+     "5"
+    ],
+    [
+     "info[]",
+     "\"6x4\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/dc_185_6x4\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_185_6x4.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/dc_185_6x4.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_dc_185_6x4.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/dc_185_6x4.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "4645"
+    ],
+    [
+     "kerb_weight[]",
+     "1805"
+    ],
+    [
+     "kerb_weight[]",
+     "1805"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/day.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/long.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/day_long_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/day_185_6x4.sii"
+  },
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "52_200_6x4.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_6x4_200in_mx_optimized@@\""
+    ],
+    [
+     "price",
+     "26200"
+    ],
+    [
+     "unlock",
+     "10"
+    ],
+    [
+     "info[]",
+     "\"6x4\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/s52_200_6x4\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s52_200_6x4.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s52_200_6x4.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_s52_200_6x4.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/s52_200_6x4.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "4924"
+    ],
+    [
+     "kerb_weight[]",
+     "1916"
+    ],
+    [
+     "kerb_weight[]",
+     "1916"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/s52m.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/short.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s52_short_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52m.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/s52_200_6x4.sii"
+  },
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "52_206_6x4.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_6x4_206in@@\""
+    ],
+    [
+     "price",
+     "27900"
+    ],
+    [
+     "unlock",
+     "15"
+    ],
+    [
+     "info[]",
+     "\"6x4\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/s52_206_6x4\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s52_206_6x4.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s52_206_6x4.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_s52_206_6x4.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/s52_206_6x4.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "4924"
+    ],
+    [
+     "kerb_weight[]",
+     "1916"
+    ],
+    [
+     "kerb_weight[]",
+     "1916"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/s52m.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/long.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s52_long_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52m.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/s52_206_6x4.sii"
+  },
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "76_224_6x4.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_6x4_224in_mx_optimized@@\""
+    ],
+    [
+     "price",
+     "30200"
+    ],
+    [
+     "unlock",
+     "20"
+    ],
+    [
+     "info[]",
+     "\"6x4\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/s76_224_6x4\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s76_224_6x4.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s76_224_6x4.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_s76_224_6x4.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/s76_224_6x4.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "5202"
+    ],
+    [
+     "kerb_weight[]",
+     "2027"
+    ],
+    [
+     "kerb_weight[]",
+     "2027"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/s76h.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/short.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s76_short_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76h.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/s76_224_6x4.sii"
+  },
+  {
+   "cls": "accessory_chassis_data",
+   "unit": "76_230_6x4.kenworth.t680_2022.chassis",
+   "fields": [
+    [
+     "name",
+     "\"@@chassis_6x4_230in@@\""
+    ],
+    [
+     "price",
+     "31900"
+    ],
+    [
+     "unlock",
+     "25"
+    ],
+    [
+     "info[]",
+     "\"6x4\""
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/chassis/s76_230_6x4\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "model",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s76_230_6x4.pmd\""
+    ],
+    [
+     "collision",
+     "\"/vehicle/truck/kenworth_t680_2022/chassis/s76_230_6x4.pmc\""
+    ],
+    [
+     "variant",
+     "default"
+    ],
+    [
+     "look",
+     "default"
+    ],
+    [
+     "extended_shadow_texture",
+     "\"/vehicle/truck/kenworth_t680_2022/shadow_s76_230_6x4.tobj\""
+    ],
+    [
+     "extended_shadow_intensity",
+     "1.5"
+    ],
+    [
+     "extended_shadow_fadeout_start",
+     "10"
+    ],
+    [
+     "extended_shadow_fadeout_length",
+     "0"
+    ],
+    [
+     "ui_shadow",
+     "\"/vehicle/truck/kenworth_t680_2022/ui_shadow/s76_230_6x4.pmd\""
+    ],
+    [
+     "air_tank_pressure",
+     "8.5"
+    ],
+    [
+     "nominal_voltage",
+     "12"
+    ],
+    [
+     "residual_travel[]",
+     "0.1"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "residual_travel[]",
+     "0.088"
+    ],
+    [
+     "powered_axle[]",
+     "false"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "powered_axle[]",
+     "true"
+    ],
+    [
+     "kerb_weight[]",
+     "5202"
+    ],
+    [
+     "kerb_weight[]",
+     "2027"
+    ],
+    [
+     "kerb_weight[]",
+     "2027"
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/cabin/s76h.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/hood/long.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s76_long_paint.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76h.kenworth.t680_2022.cabin\""
+    ],
+    [
+     "lamp_setup",
+     "\"/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/chassis/s76_230_6x4.sii"
+  }
+ ],
+ "linked": [
+  {
+   "cls": "accessory_addon_data",
+   "unit": "long.kenworth.t680_2022.hood",
+   "fields": [
+    [
+     "name",
+     "\"@@hood_standard@@\""
+    ],
+    [
+     "price",
+     "1500"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/hood/long\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/hood/long.pmd\""
+    ],
+    [
+     "coll",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/hood/long.pmc\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_turn_light/standard.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/filters/long_standard_chrome.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/grill/standard_chrome.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/hood/long.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/hood/long.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "short.kenworth.t680_2022.hood",
+   "fields": [
+    [
+     "name",
+     "\"@@hood_mx_optimized@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/hood/short\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/hood/short.pmd\""
+    ],
+    [
+     "coll",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/hood/short.pmc\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/f_turn_light/standard.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/filters/short_standard_chrome.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/grill/standard_chrome.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_200_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_224_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_157_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_179_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/hood/short.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/hood/short.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "std_led_a.kenworth.t680_2022.r_bumper",
+   "fields": [
+    [
+     "name",
+     "\"@@bumper_led_aero@@\""
+    ],
+    [
+     "price",
+     "1300"
+    ],
+    [
+     "unlock",
+     "9"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/r_bumper/standard_led_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/r_bumper/standard_led_aero.pmd\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/mudflaps/round_kw_white.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_200_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_224_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_179_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_l_pnt.kenworth.t680_2022.sideskirt",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskirt_painted@@\""
+    ],
+    [
+     "price",
+     "3280"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskirt/day_paint_long\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/day_paint_long.pmd\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/tank/short_165_aluminum_sideskirt.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/day_long_paint.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_s_pnt.kenworth.t680_2022.sideskirt",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskirt_painted@@\""
+    ],
+    [
+     "price",
+     "3100"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskirt/day_paint_short\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/day_paint_short.pmd\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/tank/short_165_aluminum_sideskirt.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_157_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_179_6x4.kenworth.t680_2022.chassis\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/day_short_paint.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_l_pnt.kenworth.t680_2022.sideskirt",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskirt_painted@@\""
+    ],
+    [
+     "price",
+     "4610"
+    ],
+    [
+     "unlock",
+     "15"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskirt/s52_paint_long\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/s52_paint_long.pmd\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/tank/mid_200_aluminum_sideskirt.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s52_long_paint.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_s_pnt.kenworth.t680_2022.sideskirt",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskirt_painted@@\""
+    ],
+    [
+     "price",
+     "4360"
+    ],
+    [
+     "unlock",
+     "10"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskirt/s52_paint_short\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/s52_paint_short.pmd\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/tank/mid_200_aluminum_sideskirt.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_200_6x4.kenworth.t680_2022.chassis\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s52_short_paint.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_l_pnt.kenworth.t680_2022.sideskirt",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskirt_painted@@\""
+    ],
+    [
+     "price",
+     "5330"
+    ],
+    [
+     "unlock",
+     "25"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskirt/s76_paint_long\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/s76_paint_long.pmd\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/tank/long_220_aluminum_sideskirt.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s76_long_paint.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_s_pnt.kenworth.t680_2022.sideskirt",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskirt_painted@@\""
+    ],
+    [
+     "price",
+     "5160"
+    ],
+    [
+     "unlock",
+     "20"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskirt/s76_paint_short\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/s76_paint_short.pmd\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii\""
+    ],
+    [
+     "defaults[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/tank/long_220_aluminum_sideskirt.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_224_6x4.kenworth.t680_2022.chassis\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/s76_short_paint.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_450.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_efficiency_450@@\""
+    ],
+    [
+     "price",
+     "43230"
+    ],
+    [
+     "unlock",
+     "6"
+    ],
+    [
+     "info[]",
+     "\"450 @@hp@@ (336@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@750 @@lb_ft@@ (2373@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"900 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_efficiency\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2373"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.49)"
+    ],
+    [
+     "torque_curve[]",
+     "(800, 0.82)"
+    ],
+    [
+     "torque_curve[]",
+     "(950, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1325, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 0.97)"
+    ],
+    [
+     "torque_curve[]",
+     "(1600, 0.84)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1700"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1500)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1250, 1650)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_450.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_500.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_efficiency_500@@\""
+    ],
+    [
+     "price",
+     "46750"
+    ],
+    [
+     "unlock",
+     "10"
+    ],
+    [
+     "info[]",
+     "\"500 @@hp@@ (373@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@850 @@lb_ft@@ (2508@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"900 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_efficiency\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2508"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.49)"
+    ],
+    [
+     "torque_curve[]",
+     "(950, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 0.95)"
+    ],
+    [
+     "torque_curve[]",
+     "(1700, 0.83)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1700"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(850, 1550)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(900, 1300)"
+    ],
+    [
+     "rpm_range_power",
+     "(1250, 1700)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_500.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_565.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_performance_565@@\""
+    ],
+    [
+     "price",
+     "50270"
+    ],
+    [
+     "unlock",
+     "14"
+    ],
+    [
+     "info[]",
+     "\"565 @@hp@@ (421@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"2@@dg@@050 @@lb_ft@@ (2779@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_performance\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2779"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.44)"
+    ],
+    [
+     "torque_curve[]",
+     "(1000, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 0.96)"
+    ],
+    [
+     "torque_curve[]",
+     "(1800, 0.80)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.74)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1900"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(850, 1600)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1400, 1900)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_565.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_605.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_productivity_605@@\""
+    ],
+    [
+     "price",
+     "52030"
+    ],
+    [
+     "unlock",
+     "16"
+    ],
+    [
+     "info[]",
+     "\"605 @@hp@@ (451@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"2@@dg@@050 @@lb_ft@@ (2779@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_performance\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2779"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.44)"
+    ],
+    [
+     "torque_curve[]",
+     "(1000, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1600, 0.97)"
+    ],
+    [
+     "torque_curve[]",
+     "(2000, 0.77)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "2000"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(900, 1600)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1400, 2000)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_605.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "l_std_chr.kenworth.t680_2022.filters",
+   "fields": [
+    [
+     "name",
+     "\"@@filters_chromed@@\""
+    ],
+    [
+     "price",
+     "380"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/filters/long_standard_chrome\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/filters/long_standard_chrome.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"long.kenworth.t680_2022.hood\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/filters/long_standard_chrome.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "l_std_onx.kenworth.t680_2022.filters",
+   "fields": [
+    [
+     "name",
+     "\"@@filters_onyx@@\""
+    ],
+    [
+     "price",
+     "600"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/filters/long_standard_onyx\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/filters/long_standard_onyx.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"long.kenworth.t680_2022.hood\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/filters/long_standard_onyx.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s_std_chr.kenworth.t680_2022.filters",
+   "fields": [
+    [
+     "name",
+     "\"@@filters_chromed@@\""
+    ],
+    [
+     "price",
+     "380"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/filters/short_standard_chrome\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/filters/short_standard_chrome.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"short.kenworth.t680_2022.hood\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/filters/short_standard_chrome.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s_std_onx.kenworth.t680_2022.filters",
+   "fields": [
+    [
+     "name",
+     "\"@@filters_onyx@@\""
+    ],
+    [
+     "price",
+     "600"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/filters/short_standard_onyx\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/filters/short_standard_onyx.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"short.kenworth.t680_2022.hood\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/filters/short_standard_onyx.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "l_std_chr.kenworth.t680_2022.fl_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_chromed@@\""
+    ],
+    [
+     "price",
+     "390"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_chrome\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_chrome.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"long.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_chrome_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fl_mirror/long_standard_chrome.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "l_std_pla.kenworth.t680_2022.fl_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_standard@@\""
+    ],
+    [
+     "price",
+     "280"
+    ],
+    [
+     "unlock",
+     "3"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_plastic\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_plastic.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"long.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_plastic_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fl_mirror/long_standard_plastic.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s_std_chr.kenworth.t680_2022.fl_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_chromed@@\""
+    ],
+    [
+     "price",
+     "390"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fl_mirror/short_standard_chrome\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/short_standard_chrome.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"short.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/short_standard_chrome_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fl_mirror/short_standard_chrome.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s_std_pla.kenworth.t680_2022.fl_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_standard@@\""
+    ],
+    [
+     "price",
+     "280"
+    ],
+    [
+     "unlock",
+     "3"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fl_mirror/short_standard_plastic\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/short_standard_plastic.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"short.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/short_standard_plastic_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fl_mirror/short_standard_plastic.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "l_std_chr.kenworth.t680_2022.fr_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_chromed@@\""
+    ],
+    [
+     "price",
+     "390"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fr_mirror/long_standard_chrome\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/long_standard_chrome.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"long.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/long_standard_chrome_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fr_mirror/long_standard_chrome.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "l_std_pla.kenworth.t680_2022.fr_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_standard@@\""
+    ],
+    [
+     "price",
+     "280"
+    ],
+    [
+     "unlock",
+     "3"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fr_mirror/long_standard_plastic\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/long_standard_plastic.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"long.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/long_standard_plastic_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fr_mirror/long_standard_plastic.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s_std_chr.kenworth.t680_2022.fr_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_chromed@@\""
+    ],
+    [
+     "price",
+     "390"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fr_mirror/short_standard_chrome\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/short_standard_chrome.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"short.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/short_standard_chrome_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fr_mirror/short_standard_chrome.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s_std_pla.kenworth.t680_2022.fr_mirror",
+   "fields": [
+    [
+     "name",
+     "\"@@mirror_standard@@\""
+    ],
+    [
+     "price",
+     "280"
+    ],
+    [
+     "unlock",
+     "3"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/fr_mirror/short_standard_plastic\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/short_standard_plastic.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"short.kenworth.t680_2022.hood\""
+    ],
+    [
+     "interior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/fr_mirror/short_standard_plastic_int.pmd\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/fr_mirror/short_standard_plastic.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "rnd_kw_bw.kenworth.t680_2022.mudflaps",
+   "fields": [
+    [
+     "name",
+     "\"@@mudflap_kenworth@@\""
+    ],
+    [
+     "price",
+     "110"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/mudflaps/round_mf_kw_bw\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/mudflaps/round.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"std_led.kenworth.t680_2022.r_bumper\""
+    ],
+    [
+     "suitable_for[]",
+     "\"std_led_a.kenworth.t680_2022.r_bumper\""
+    ],
+    [
+     "look",
+     "mf_kw_bw"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/mudflaps/round_kw_bw.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "rnd_kw_wh.kenworth.t680_2022.mudflaps",
+   "fields": [
+    [
+     "name",
+     "\"@@mudflap_kenworth_white@@\""
+    ],
+    [
+     "price",
+     "110"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/mudflaps/round_mf_kw_wh\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/mudflaps/round.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"std_led.kenworth.t680_2022.r_bumper\""
+    ],
+    [
+     "suitable_for[]",
+     "\"std_led_a.kenworth.t680_2022.r_bumper\""
+    ],
+    [
+     "look",
+     "mf_kw_wh"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/mudflaps/round_kw_white.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_l_mod.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_modern\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_modern.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_long_modern.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_l_mod_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_modern_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_modern_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_long_modern_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_l_std.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_standard@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_standard\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_standard.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_long_standard.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_l_std_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_standard_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_long_standard_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_long_standard_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_s_mod.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_modern\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_modern.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_short_modern.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_s_mod_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_modern_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_modern_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_short_modern_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_s_std.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_standard@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_standard\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_standard.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_short_standard.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "day_s_std_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_standard_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/day_short_standard_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/day_short_standard_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_l_mod.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_modern\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_modern.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_long_modern.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_l_mod_ar.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern_aero@@\""
+    ],
+    [
+     "price",
+     "1"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_modern_aero\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_modern_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_long_modern_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_l_std.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_standard@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_standard\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_standard.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_long_standard.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_l_std_ar.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_aero@@\""
+    ],
+    [
+     "price",
+     "1"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_standard_aero\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_standard_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_long_standard_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_s_mod.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_modern\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_modern.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_short_modern.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_s_mod_ar.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern_aero@@\""
+    ],
+    [
+     "price",
+     "1"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_modern_aero\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_modern_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_short_modern_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_s_std.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_standard@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_standard\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_standard.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_short_standard.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s52_s_std_ar.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_aero@@\""
+    ],
+    [
+     "price",
+     "1"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_standard_aero\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_standard_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s52_short_standard_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_l_mod.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_modern\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_modern.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_long_modern.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_l_mod_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_modern_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_modern_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_long_modern_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_l_std.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_standard@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_standard\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_standard.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_long_standard.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_l_std_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_standard_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_standard_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_l_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_long_standard_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_s_mod.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_modern\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_modern.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_short_modern.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_s_mod_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_modern_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_modern_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_modern_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_short_modern_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_s_std.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_standard@@\""
+    ],
+    [
+     "price",
+     "900"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_standard\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_standard.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_short_standard.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "s76_s_std_a.kenworth.t680_2022.sideskrt_bar",
+   "fields": [
+    [
+     "name",
+     "\"@@sideskrt_bar_aero@@\""
+    ],
+    [
+     "price",
+     "1200"
+    ],
+    [
+     "unlock",
+     "11"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_standard_aero\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_short_standard_aero.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskrt_bar/s76_short_standard_aero.sii"
+  },
+  {
+   "cls": "accessory_addon_tank_data",
+   "unit": "l_220_alu_sk.kenworth.t680_2022.tank",
+   "fields": [
+    [
+     "name",
+     "\"@@tank_aluminium_220gal@@\""
+    ],
+    [
+     "price",
+     "1410"
+    ],
+    [
+     "unlock",
+     "12"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/tank/long_220_aluminum_sideskirt\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/tank/long_220_aluminum_sideskirt.pmd\""
+    ],
+    [
+     "fuel_tank_size",
+     "832.8"
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_l_pnt.kenworth.t680_2022.sideskirt\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/long_220_aluminum_sideskirt.sii"
+  },
+  {
+   "cls": "accessory_addon_tank_data",
+   "unit": "l_260_alu_sk.kenworth.t680_2022.tank",
+   "fields": [
+    [
+     "name",
+     "\"@@tank_aluminium_260gal@@\""
+    ],
+    [
+     "price",
+     "1550"
+    ],
+    [
+     "unlock",
+     "15"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/tank/long_260_aluminum_sideskirt\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/tank/long_260_aluminum_sideskirt.pmd\""
+    ],
+    [
+     "fuel_tank_size",
+     "984.3"
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_l_pnt.kenworth.t680_2022.sideskirt\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s76_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/long_260_aluminum_sideskirt.sii"
+  },
+  {
+   "cls": "accessory_addon_tank_data",
+   "unit": "m_200_alu_sk.kenworth.t680_2022.tank",
+   "fields": [
+    [
+     "name",
+     "\"@@tank_aluminium_200gal@@\""
+    ],
+    [
+     "price",
+     "1090"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/tank/mid_200_aluminum_sideskirt\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/tank/mid_200_aluminum_sideskirt.pmd\""
+    ],
+    [
+     "fuel_tank_size",
+     "757.1"
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_l_pnt.kenworth.t680_2022.sideskirt\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/mid_200_aluminum_sideskirt.sii"
+  },
+  {
+   "cls": "accessory_addon_tank_data",
+   "unit": "m_230_alu_sk.kenworth.t680_2022.tank",
+   "fields": [
+    [
+     "name",
+     "\"@@tank_aluminium_230gal@@\""
+    ],
+    [
+     "price",
+     "1310"
+    ],
+    [
+     "unlock",
+     "10"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/tank/mid_230_aluminum_sideskirt\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/tank/mid_230_aluminum_sideskirt.pmd\""
+    ],
+    [
+     "fuel_tank_size",
+     "870.6"
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_l_pnt.kenworth.t680_2022.sideskirt\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s52_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/mid_230_aluminum_sideskirt.sii"
+  },
+  {
+   "cls": "accessory_addon_tank_data",
+   "unit": "s_165_alu_sk.kenworth.t680_2022.tank",
+   "fields": [
+    [
+     "name",
+     "\"@@tank_aluminium_165gal@@\""
+    ],
+    [
+     "price",
+     "1045"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/tank/short_165_aluminum_sideskirt\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/tank/short_165_aluminum_sideskirt.pmd\""
+    ],
+    [
+     "fuel_tank_size",
+     "624.6"
+    ],
+    [
+     "suitable_for[]",
+     "\"day_l_pnt.kenworth.t680_2022.sideskirt\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/short_165_aluminum_sideskirt.sii"
+  },
+  {
+   "cls": "accessory_addon_tank_data",
+   "unit": "s_165_chr_sk.kenworth.t680_2022.tank",
+   "fields": [
+    [
+     "name",
+     "\"@@tank_chromed_165gal@@\""
+    ],
+    [
+     "price",
+     "1160"
+    ],
+    [
+     "unlock",
+     "4"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/tank/short_165_chrome_sideskirt\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/tank/short_165_chrome_sideskirt.pmd\""
+    ],
+    [
+     "fuel_tank_size",
+     "624.6"
+    ],
+    [
+     "suitable_for[]",
+     "\"day_l_pnt.kenworth.t680_2022.sideskirt\""
+    ],
+    [
+     "suitable_for[]",
+     "\"day_s_pnt.kenworth.t680_2022.sideskirt\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/short_165_chrome_sideskirt.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "std_double.kenworth.t680_2022.rearstep",
+   "fields": [
+    [
+     "name",
+     "\"@@rearstep_double@@\""
+    ],
+    [
+     "price",
+     "840"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/rearstep/standard_double\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/rearstep/standard_double.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"l_220_alu_sk.kenworth.t680_2022.tank\""
+    ],
+    [
+     "suitable_for[]",
+     "\"m_200_alu_sk.kenworth.t680_2022.tank\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/rearstep/standard_double.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "std_left.kenworth.t680_2022.rearstep",
+   "fields": [
+    [
+     "name",
+     "\"@@rearstep_left@@\""
+    ],
+    [
+     "price",
+     "420"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/rearstep/standard_left\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/rearstep/standard_left.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"l_220_alu_sk.kenworth.t680_2022.tank\""
+    ],
+    [
+     "suitable_for[]",
+     "\"l_260_alu_sk.kenworth.t680_2022.tank\""
+    ],
+    [
+     "suitable_for[]",
+     "\"m_200_alu_sk.kenworth.t680_2022.tank\""
+    ],
+    [
+     "suitable_for[]",
+     "\"m_230_alu_sk.kenworth.t680_2022.tank\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/rearstep/standard_left.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "std_right.kenworth.t680_2022.rearstep",
+   "fields": [
+    [
+     "name",
+     "\"@@rearstep_right@@\""
+    ],
+    [
+     "price",
+     "420"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/rearstep/standard_right\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/rearstep/standard_right.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"l_220_alu_sk.kenworth.t680_2022.tank\""
+    ],
+    [
+     "suitable_for[]",
+     "\"m_200_alu_sk.kenworth.t680_2022.tank\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/rearstep/standard_right.sii"
+  },
+  {
+   "cls": "accessory_addon_data",
+   "unit": "tnk_left.kenworth.t680_2022.rearstep",
+   "fields": [
+    [
+     "name",
+     "\"@@rearstep_left@@\""
+    ],
+    [
+     "price",
+     "420"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"truck/kenworth_t680_2022/accessory/rearstep/tankstep_left\""
+    ],
+    [
+     "exterior_model",
+     "\"/vehicle/truck/kenworth_t680_2022/accessory/rearstep/tankstep_left.pmd\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s_165_chr_sk.kenworth.t680_2022.tank\""
+    ],
+    [
+     "suitable_for[]",
+     "\"s_165_alu_sk.kenworth.t680_2022.tank\""
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/accessory/rearstep/tankstep_left.sii"
+  }
+ ],
+ "cabins": [],
+ "engines": [
+  {
+   "cls": "accessory_engine_data",
+   "unit": "mx13_430.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_paccar_mx_13_430@@\""
+    ],
+    [
+     "price",
+     "41170"
+    ],
+    [
+     "unlock",
+     "4"
+    ],
+    [
+     "info[]",
+     "\"430 @@hp@@ (321@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@550 @@lb_ft@@ (2102@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"900 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_paccar_mx13\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2102"
+    ],
+    [
+     "volume",
+     "12.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.5)"
+    ],
+    [
+     "torque_curve[]",
+     "(900, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1700, 0.85)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.4)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "2200"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1500)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(900, 1300)"
+    ],
+    [
+     "rpm_range_power",
+     "(1350, 1850)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "0"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/paccar.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/mx13_430.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "mx13_455.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_paccar_mx_13_455@@\""
+    ],
+    [
+     "price",
+     "42930"
+    ],
+    [
+     "unlock",
+     "6"
+    ],
+    [
+     "info[]",
+     "\"455 @@hp@@ (340@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@650 @@lb_ft@@ (2237@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"900 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_paccar_mx13\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2237"
+    ],
+    [
+     "volume",
+     "12.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.5)"
+    ],
+    [
+     "torque_curve[]",
+     "(900, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1700, 0.85)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.4)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "2200"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1500)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(900, 1300)"
+    ],
+    [
+     "rpm_range_power",
+     "(1350, 1850)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "0"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/paccar.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/mx13_455.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "mx13_485.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_paccar_mx_13_485@@\""
+    ],
+    [
+     "price",
+     "44690"
+    ],
+    [
+     "unlock",
+     "8"
+    ],
+    [
+     "info[]",
+     "\"485 @@hp@@ (360@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@650 @@lb_ft@@ (2237@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_paccar_mx13\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2237"
+    ],
+    [
+     "volume",
+     "12.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.5)"
+    ],
+    [
+     "torque_curve[]",
+     "(900, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1700, 0.91)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.4)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "2200"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1500)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(900, 1300)"
+    ],
+    [
+     "rpm_range_power",
+     "(1350, 1850)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "0"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/paccar.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/mx13_485.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "mx13_510.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_paccar_mx_13_510@@\""
+    ],
+    [
+     "price",
+     "48210"
+    ],
+    [
+     "unlock",
+     "12"
+    ],
+    [
+     "info[]",
+     "\"510 @@hp@@ (380@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@850 @@lb_ft@@ (2508@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_paccar_mx13\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2508"
+    ],
+    [
+     "volume",
+     "12.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.5)"
+    ],
+    [
+     "torque_curve[]",
+     "(1000, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1700, 0.85)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.4)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "2200"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1500)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1350, 1850)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "0"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/paccar.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/mx13_510.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x12_350.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x12_efficiency_350@@\""
+    ],
+    [
+     "price",
+     "37950"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "info[]",
+     "\"350 @@hp@@ (261@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@350 @@lb_ft@@ (1830@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_isx12\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "1830"
+    ],
+    [
+     "volume",
+     "11.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.67)"
+    ],
+    [
+     "torque_curve[]",
+     "(920, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1300, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 0.97)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.71)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1800"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1600)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(950, 1300)"
+    ],
+    [
+     "rpm_range_power",
+     "(1400, 1900)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x12_350.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x12_410.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x12_efficiency_410@@\""
+    ],
+    [
+     "price",
+     "39710"
+    ],
+    [
+     "unlock",
+     "2"
+    ],
+    [
+     "info[]",
+     "\"410 @@hp@@ (306@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@450 @@lb_ft@@ (1966@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"900 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_isx12\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "1966"
+    ],
+    [
+     "volume",
+     "11.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.62)"
+    ],
+    [
+     "torque_curve[]",
+     "(1000, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 0.99)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.78)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "2000"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1600)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1400, 1900)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x12_410.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x12_455.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x12_efficiency_455@@\""
+    ],
+    [
+     "price",
+     "43230"
+    ],
+    [
+     "unlock",
+     "6"
+    ],
+    [
+     "info[]",
+     "\"455 @@hp@@ (339@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@700 @@lb_ft@@ (2305@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_isx12\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2305"
+    ],
+    [
+     "volume",
+     "11.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.53)"
+    ],
+    [
+     "torque_curve[]",
+     "(1000, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 0.94)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.74)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1800"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(850, 1600)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1300, 1800)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x12_455.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_450.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_efficiency_450@@\""
+    ],
+    [
+     "price",
+     "43230"
+    ],
+    [
+     "unlock",
+     "6"
+    ],
+    [
+     "info[]",
+     "\"450 @@hp@@ (336@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@750 @@lb_ft@@ (2373@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"900 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_efficiency\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2373"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.49)"
+    ],
+    [
+     "torque_curve[]",
+     "(800, 0.82)"
+    ],
+    [
+     "torque_curve[]",
+     "(950, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1325, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 0.97)"
+    ],
+    [
+     "torque_curve[]",
+     "(1600, 0.84)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1700"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(800, 1500)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1250, 1650)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_450.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_500.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_efficiency_500@@\""
+    ],
+    [
+     "price",
+     "46750"
+    ],
+    [
+     "unlock",
+     "10"
+    ],
+    [
+     "info[]",
+     "\"500 @@hp@@ (373@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@850 @@lb_ft@@ (2508@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"900 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_efficiency\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2508"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.49)"
+    ],
+    [
+     "torque_curve[]",
+     "(950, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 0.95)"
+    ],
+    [
+     "torque_curve[]",
+     "(1700, 0.83)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1700"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(850, 1550)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(900, 1300)"
+    ],
+    [
+     "rpm_range_power",
+     "(1250, 1700)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_500.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_565.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_performance_565@@\""
+    ],
+    [
+     "price",
+     "50270"
+    ],
+    [
+     "unlock",
+     "14"
+    ],
+    [
+     "info[]",
+     "\"565 @@hp@@ (421@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"2@@dg@@050 @@lb_ft@@ (2779@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_performance\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2779"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.44)"
+    ],
+    [
+     "torque_curve[]",
+     "(1000, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1400, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 0.96)"
+    ],
+    [
+     "torque_curve[]",
+     "(1800, 0.80)"
+    ],
+    [
+     "torque_curve[]",
+     "(1900, 0.74)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "1900"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(850, 1600)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1400, 1900)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_565.sii"
+  },
+  {
+   "cls": "accessory_engine_data",
+   "unit": "x15_605.kenworth.t680_2022.engine",
+   "fields": [
+    [
+     "name",
+     "\"@@engine_cummins_x15_productivity_605@@\""
+    ],
+    [
+     "price",
+     "52030"
+    ],
+    [
+     "unlock",
+     "16"
+    ],
+    [
+     "info[]",
+     "\"605 @@hp@@ (451@@kw@@)\""
+    ],
+    [
+     "info[]",
+     "\"2@@dg@@050 @@lb_ft@@ (2779@@nm@@)\""
+    ],
+    [
+     "info[]",
+     "\"1@@dg@@000 @@rpm@@\""
+    ],
+    [
+     "icon",
+     "\"engine_cummins_x15_performance\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "torque",
+     "2779"
+    ],
+    [
+     "volume",
+     "14.9"
+    ],
+    [
+     "torque_curve[]",
+     "(0, 0.0)"
+    ],
+    [
+     "torque_curve[]",
+     "(500, 0.44)"
+    ],
+    [
+     "torque_curve[]",
+     "(1000, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1500, 1)"
+    ],
+    [
+     "torque_curve[]",
+     "(1600, 0.97)"
+    ],
+    [
+     "torque_curve[]",
+     "(2000, 0.77)"
+    ],
+    [
+     "torque_curve[]",
+     "(2400, 0)"
+    ],
+    [
+     "rpm_idle",
+     "650"
+    ],
+    [
+     "rpm_limit",
+     "2000"
+    ],
+    [
+     "rpm_range_low_gear",
+     "(900, 1600)"
+    ],
+    [
+     "rpm_range_high_gear",
+     "(1000, 1400)"
+    ],
+    [
+     "rpm_range_power",
+     "(1400, 2000)"
+    ],
+    [
+     "engine_brake",
+     "2.0"
+    ],
+    [
+     "engine_brake_downshift",
+     "1"
+    ],
+    [
+     "engine_brake_positions",
+     "3"
+    ],
+    [
+     "overrides[]",
+     "\"/def/vehicle/truck/kenworth.t680_2022/accessory/badge/cummins.sii\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_163_4x2.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"dc_185_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"52_206_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "suitable_for[]",
+     "\"76_230_6x4.kenworth.t680_2022.chassis\""
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/engine/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/engine/x15_605.sii"
+  }
+ ],
+ "transmissions": [
+  {
+   "cls": "accessory_transmission_data",
+   "unit": "10_speed.kenworth.t680_2022.transmission",
+   "fields": [
+    [
+     "name",
+     "\"@@transmission_eaton_ultrashift_fm_15e310b_las@@\""
+    ],
+    [
+     "price",
+     "8750"
+    ],
+    [
+     "unlock",
+     "0"
+    ],
+    [
+     "icon",
+     "\"transmission_eaton_ultrashift\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "differential_ratio",
+     "2.64"
+    ],
+    [
+     "ratios_reverse[0]",
+     "-18.18"
+    ],
+    [
+     "ratios_reverse[1]",
+     "-3.89"
+    ],
+    [
+     "ratios_forward[0]",
+     "15.42"
+    ],
+    [
+     "ratios_forward[1]",
+     "11.52"
+    ],
+    [
+     "ratios_forward[2]",
+     "8.55"
+    ],
+    [
+     "ratios_forward[3]",
+     "6.28"
+    ],
+    [
+     "ratios_forward[4]",
+     "4.67"
+    ],
+    [
+     "ratios_forward[5]",
+     "3.3"
+    ],
+    [
+     "ratios_forward[6]",
+     "2.46"
+    ],
+    [
+     "ratios_forward[7]",
+     "1.83"
+    ],
+    [
+     "ratios_forward[8]",
+     "1.34"
+    ],
+    [
+     "ratios_forward[9]",
+     "1.0"
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/transmission/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/transmission/10_speed.sii"
+  },
+  {
+   "cls": "accessory_transmission_data",
+   "unit": "13_speed.kenworth.t680_2022.transmission",
+   "fields": [
+    [
+     "name",
+     "\"@@transmission_eaton_ultrashift_fo_20e313a_mhp@@\""
+    ],
+    [
+     "price",
+     "9510"
+    ],
+    [
+     "unlock",
+     "4"
+    ],
+    [
+     "icon",
+     "\"transmission_eaton_ultrashift\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "differential_ratio",
+     "3.08"
+    ],
+    [
+     "ratios_reverse[0]",
+     "-15.06"
+    ],
+    [
+     "ratios_reverse[1]",
+     "-12.85"
+    ],
+    [
+     "ratios_reverse[2]",
+     "-4.03"
+    ],
+    [
+     "ratios_forward[0]",
+     "12.29"
+    ],
+    [
+     "ratios_forward[1]",
+     "8.51"
+    ],
+    [
+     "ratios_forward[2]",
+     "6.05"
+    ],
+    [
+     "ratios_forward[3]",
+     "4.38"
+    ],
+    [
+     "ratios_forward[4]",
+     "3.2"
+    ],
+    [
+     "ratios_forward[5]",
+     "2.29"
+    ],
+    [
+     "ratios_forward[6]",
+     "1.95"
+    ],
+    [
+     "ratios_forward[7]",
+     "1.62"
+    ],
+    [
+     "ratios_forward[8]",
+     "1.38"
+    ],
+    [
+     "ratios_forward[9]",
+     "1.17"
+    ],
+    [
+     "ratios_forward[10]",
+     "1.0"
+    ],
+    [
+     "ratios_forward[11]",
+     "0.86"
+    ],
+    [
+     "ratios_forward[12]",
+     "0.73"
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/transmission/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/transmission/13_speed.sii"
+  },
+  {
+   "cls": "accessory_transmission_data",
+   "unit": "18_speed.kenworth.t680_2022.transmission",
+   "fields": [
+    [
+     "name",
+     "\"@@transmission_eaton_ultrashift_fo_22e318b_vxp@@\""
+    ],
+    [
+     "price",
+     "11120"
+    ],
+    [
+     "unlock",
+     "9"
+    ],
+    [
+     "icon",
+     "\"transmission_eaton_ultrashift\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "differential_ratio",
+     "3.42"
+    ],
+    [
+     "ratios_reverse[0]",
+     "-15.06"
+    ],
+    [
+     "ratios_reverse[1]",
+     "-12.85"
+    ],
+    [
+     "ratios_reverse[2]",
+     "-4.03"
+    ],
+    [
+     "ratios_reverse[3]",
+     "-3.43"
+    ],
+    [
+     "ratios_forward[0]",
+     "14.40"
+    ],
+    [
+     "ratios_forward[1]",
+     "12.29"
+    ],
+    [
+     "ratios_forward[2]",
+     "8.51"
+    ],
+    [
+     "ratios_forward[3]",
+     "7.26"
+    ],
+    [
+     "ratios_forward[4]",
+     "6.05"
+    ],
+    [
+     "ratios_forward[5]",
+     "5.16"
+    ],
+    [
+     "ratios_forward[6]",
+     "4.38"
+    ],
+    [
+     "ratios_forward[7]",
+     "3.74"
+    ],
+    [
+     "ratios_forward[8]",
+     "3.2"
+    ],
+    [
+     "ratios_forward[9]",
+     "2.73"
+    ],
+    [
+     "ratios_forward[10]",
+     "2.28"
+    ],
+    [
+     "ratios_forward[11]",
+     "1.94"
+    ],
+    [
+     "ratios_forward[12]",
+     "1.62"
+    ],
+    [
+     "ratios_forward[13]",
+     "1.38"
+    ],
+    [
+     "ratios_forward[14]",
+     "1.17"
+    ],
+    [
+     "ratios_forward[15]",
+     "1.0"
+    ],
+    [
+     "ratios_forward[16]",
+     "0.86"
+    ],
+    [
+     "ratios_forward[17]",
+     "0.73"
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/transmission/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/transmission/18_speed.sii"
+  },
+  {
+   "cls": "accessory_transmission_data",
+   "unit": "allison.kenworth.t680_2022.transmission",
+   "fields": [
+    [
+     "name",
+     "\"@@transmission_allison_4500_rds@@\""
+    ],
+    [
+     "price",
+     "12430"
+    ],
+    [
+     "unlock",
+     "14"
+    ],
+    [
+     "icon",
+     "\"transmission_allison_4000rds\""
+    ],
+    [
+     "stall_torque_ratio",
+     "2.42"
+    ],
+    [
+     "differential_ratio",
+     "3.42"
+    ],
+    [
+     "ratios_reverse[0]",
+     "-5.55"
+    ],
+    [
+     "ratios_forward[0]",
+     "4.7"
+    ],
+    [
+     "ratios_forward[1]",
+     "2.21"
+    ],
+    [
+     "ratios_forward[2]",
+     "1.53"
+    ],
+    [
+     "ratios_forward[3]",
+     "1.0"
+    ],
+    [
+     "ratios_forward[4]",
+     "0.76"
+    ],
+    [
+     "ratios_forward[5]",
+     "0.67"
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/transmission/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/transmission/allison.sii"
+  },
+  {
+   "cls": "accessory_transmission_data",
+   "unit": "allison_r.kenworth.t680_2022.transmission",
+   "fields": [
+    [
+     "name",
+     "\"@@transmission_allison_4500_rds_r@@\""
+    ],
+    [
+     "price",
+     "15770"
+    ],
+    [
+     "unlock",
+     "18"
+    ],
+    [
+     "icon",
+     "transmission_allison_4000rds"
+    ],
+    [
+     "stall_torque_ratio",
+     "2.42"
+    ],
+    [
+     "differential_ratio",
+     "3.42"
+    ],
+    [
+     "ratios_reverse[0]",
+     "-5.55"
+    ],
+    [
+     "ratios_forward[0]",
+     "4.7"
+    ],
+    [
+     "ratios_forward[1]",
+     "2.21"
+    ],
+    [
+     "ratios_forward[2]",
+     "1.53"
+    ],
+    [
+     "ratios_forward[3]",
+     "1.0"
+    ],
+    [
+     "ratios_forward[4]",
+     "0.76"
+    ],
+    [
+     "ratios_forward[5]",
+     "0.67"
+    ],
+    [
+     "retarder",
+     "3"
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/transmission/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/transmission/allison_retarder.sii"
+  },
+  {
+   "cls": "accessory_transmission_data",
+   "unit": "tx12.kenworth.t680_2022.transmission",
+   "fields": [
+    [
+     "name",
+     "\"@@transmission_paccar_tx_12@@\""
+    ],
+    [
+     "price",
+     "11100"
+    ],
+    [
+     "unlock",
+     "4"
+    ],
+    [
+     "icon",
+     "\"transmission_generic\""
+    ],
+    [
+     "part_type",
+     "factory"
+    ],
+    [
+     "differential_ratio",
+     "2.64"
+    ],
+    [
+     "ratios_reverse[0]",
+     "-16.92"
+    ],
+    [
+     "ratios_reverse[1]",
+     "-12.95"
+    ],
+    [
+     "ratios_forward[0]",
+     "14.43"
+    ],
+    [
+     "ratios_forward[1]",
+     "11.05"
+    ],
+    [
+     "ratios_forward[2]",
+     "8.44"
+    ],
+    [
+     "ratios_forward[3]",
+     "6.46"
+    ],
+    [
+     "ratios_forward[4]",
+     "4.95"
+    ],
+    [
+     "ratios_forward[5]",
+     "3.79"
+    ],
+    [
+     "ratios_forward[6]",
+     "2.91"
+    ],
+    [
+     "ratios_forward[7]",
+     "2.23"
+    ],
+    [
+     "ratios_forward[8]",
+     "1.7"
+    ],
+    [
+     "ratios_forward[9]",
+     "1.3"
+    ],
+    [
+     "ratios_forward[10]",
+     "1.0"
+    ],
+    [
+     "ratios_forward[11]",
+     "0.77"
+    ],
+    [
+     "@include",
+     "/def/vehicle/truck/kenworth.t680_2022/transmission/sound.sui"
+    ]
+   ],
+   "tail": [],
+   "file": "/def/vehicle/truck/kenworth.t680_2022/transmission/tx12.sii"
+  }
+ ],
+ "conflicts": {
+  "52_200_6x4.kenworth.t680_2022.chassis": [
+   "day.kenworth.t680_2022.cabin",
+   "s76h.kenworth.t680_2022.cabin"
+  ],
+  "52_206_6x4.kenworth.t680_2022.chassis": [
+   "day.kenworth.t680_2022.cabin",
+   "s76h.kenworth.t680_2022.cabin"
+  ],
+  "76_224_6x4.kenworth.t680_2022.chassis": [
+   "day.kenworth.t680_2022.cabin",
+   "s52m.kenworth.t680_2022.cabin"
+  ],
+  "76_230_6x4.kenworth.t680_2022.chassis": [
+   "day.kenworth.t680_2022.cabin",
+   "s52m.kenworth.t680_2022.cabin"
+  ],
+  "dc_157_4x2.kenworth.t680_2022.chassis": [
+   "s52m.kenworth.t680_2022.cabin",
+   "s76h.kenworth.t680_2022.cabin"
+  ],
+  "dc_163_4x2.kenworth.t680_2022.chassis": [
+   "s52m.kenworth.t680_2022.cabin",
+   "s76h.kenworth.t680_2022.cabin"
+  ],
+  "dc_179_6x4.kenworth.t680_2022.chassis": [
+   "s52m.kenworth.t680_2022.cabin",
+   "s76h.kenworth.t680_2022.cabin"
+  ],
+  "dc_185_6x4.kenworth.t680_2022.chassis": [
+   "s52m.kenworth.t680_2022.cabin",
+   "s76h.kenworth.t680_2022.cabin"
+  ]
+ }
+}

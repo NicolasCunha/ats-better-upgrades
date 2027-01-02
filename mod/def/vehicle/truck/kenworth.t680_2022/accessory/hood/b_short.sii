@@ -1,0 +1,29 @@
+SiiNunit
+{
+accessory_addon_data : b_short.kenworth.t680_2022.hood
+{
+	name: "@@hood_mx_optimized@@"
+	price: 1200
+	unlock: 0
+	icon: "truck/kenworth_t680_2022/accessory/hood/short"
+	part_type: factory
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/hood/short.pmd"
+	coll: "/vehicle/truck/kenworth_t680_2022/accessory/hood/short.pmc"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/f_turn_light/standard.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/filters/b_s_std_chr.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/grill/standard_chrome.sii"
+	suitable_for[]: "bu_5220064_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220064_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220064_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc15742_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc15742_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc15742_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc17964_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc17964_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc17964_3.kenworth.t680_2022.chassis"
+	interior_model: "/vehicle/truck/kenworth_t680_2022/accessory/hood/short.pmd"
+}
+}

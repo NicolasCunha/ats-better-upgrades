@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : b_mid_aerox.freightliner.cascadia2024.sideskrt_bar
+{
+	name: "@@sideskrt_bar_aerox@@"
+	price: 1600
+	unlock: 11
+	icon: "truck/freightliner_cascadia2024/accessory/sideskrt_bar/sl48_aerox"
+	part_type: factory
+	exterior_model: "/vehicle/truck/freightliner_cascadia2024/accessory/sideskrt_bar/sl48_aerox.pmd"
+	suitable_for[]: "b_mid220pta.freightliner.cascadia2024.sideskirt"
+	suitable_for[]: "b_mid200pta.freightliner.cascadia2024.sideskirt"
+}
+}

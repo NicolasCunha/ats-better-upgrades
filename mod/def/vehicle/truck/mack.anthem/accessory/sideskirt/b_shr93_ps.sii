@@ -1,0 +1,24 @@
+SiiNunit
+{
+accessory_addon_data : b_shr93_ps.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_painted_steps@@"
+	price: 3360
+	unlock: 7
+	icon: "mack_anthem/sdskrt_cvrd_plstc_rtnk_stp"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_3_5_2.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_3_5_2.pmc"
+	suitable_for[]: "bu_64s93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64s93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64s93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62s93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62s93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62s93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_42s93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_42s93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_42s93_3.mack.anthem.chassis"
+}
+}

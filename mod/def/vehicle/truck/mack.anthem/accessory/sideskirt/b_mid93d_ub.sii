@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_mid93d_ub.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_aluminium_tank_d_shape@@"
+	price: 3150
+	unlock: 10
+	icon: "mack_anthem/sdskrt_uncvrd_bsc_dtnk"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_2_4_2.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_2_4_2.pmc"
+	suitable_for[]: "bu_64m93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64m93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64m93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62m93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62m93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62m93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62ml93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62ml93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62ml93_3.mack.anthem.chassis"
+}
+}

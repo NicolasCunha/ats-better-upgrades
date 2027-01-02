@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_chr_150.kenworth.w900.doorstep
+{
+	name: "@@doorstep_chromed@@"
+	price: 520
+	unlock: 7
+	icon: "truck/kenworth_w900/accessory/doorstep/chrome_150"
+	exterior_model: "/vehicle/truck/kenworth_w900/accessory/doorstep/chrome_150.pmd"
+	coll: "/vehicle/truck/kenworth_w900/accessory/doorstep/chrome_150.pmc"
+	suitable_for[]: "b_alu_sh150n.kenworth.w900.tank"
+	suitable_for[]: "b_chr_sh150n.kenworth.w900.tank"
+	suitable_for[]: "pnt_sh150n.kenworth.w900.tank"
+	suitable_for[]: "pnt2_sh150n.kenworth.w900.tank"
+}
+}

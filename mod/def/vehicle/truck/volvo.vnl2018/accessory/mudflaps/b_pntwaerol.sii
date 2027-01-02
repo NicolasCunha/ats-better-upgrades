@@ -1,0 +1,40 @@
+SiiNunit
+{
+accessory_addon_data : b_pntwaerol.volvo.vnl2018.mudflaps
+{
+	name: "@@mudflap_aero_painted@@"
+	price: 410
+	unlock: 10
+	icon: "truck/volvo_vnl2018/accessory/mudflaps/aero_paint_lgo"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/mudflaps/aero_paint.pmd"
+	look: logo
+	suitable_for[]: "bu_62s_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62s_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62s_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ls_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ls_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ls_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64s_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64s_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64s_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62m_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62m_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62m_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62lm_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62lm_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62lm_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64m_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64m_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64m_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_3.volvo.vnl2018.chassis"
+}
+}

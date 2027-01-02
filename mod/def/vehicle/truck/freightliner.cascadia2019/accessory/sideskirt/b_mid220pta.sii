@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : b_mid220pta.freightliner.cascadia2019.sideskirt
+{
+	name: "@@sideskirt_aero_painted@@"
+	price: 4610
+	unlock: 18
+	icon: "truck/freightliner_cascadia2019/accessory/sideskirt/sl48_big_s_aero"
+	exterior_model: "/vehicle/truck/freightliner_cascadia2019/accessory/sideskirt/sl48_big_s_aero.pmd"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/doorstep/b_plastic.sii"
+	suitable_for[]: "bu_62m220_1.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_62m220_2.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_62m220_3.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64m220_1.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64m220_2.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64m220_3.freightliner.cascadia2019.chassis"
+	overrides[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/sideflares/mid_aero.sii"
+}
+}

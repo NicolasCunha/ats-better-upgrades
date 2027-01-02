@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_metal.freightliner.cascadia2024.doorstep
+{
+	name: "@@doorstep_chromed@@"
+	price: 520
+	unlock: 0
+	icon: "truck/freightliner_cascadia2024/accessory/doorstep/metal"
+	part_type: factory
+	exterior_model: "/vehicle/truck/freightliner_cascadia2024/accessory/doorstep/metal.pmd"
+	suitable_for[]: "b_shr160_pt.freightliner.cascadia2024.sideskirt"
+	suitable_for[]: "b_mid200pta.freightliner.cascadia2024.sideskirt"
+	suitable_for[]: "b_mid220pta.freightliner.cascadia2024.sideskirt"
+	suitable_for[]: "b_lng200pta.freightliner.cascadia2024.sideskirt"
+	suitable_for[]: "b_lng240pta.freightliner.cascadia2024.sideskirt"
+}
+}

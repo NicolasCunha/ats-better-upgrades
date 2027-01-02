@@ -1,0 +1,52 @@
+SiiNunit
+{
+accessory_chassis_data : bu_s262_3.kenworth.t680.chassis
+{
+	name: "@@chassis_short_6x2_200gal@@ Stage 3"
+	price: 49100
+	unlock: 26
+	info[]: "6x2"
+	info[]: "100/100 @@gal@@"
+	icon: "kenworth_t680/frame_short"
+	model: "/vehicle/truck/kenworth_t680/truck.pmd"
+	collision: "/vehicle/truck/kenworth_t680/truck.pmc"
+	variant: chs_6x2_sh
+	look: default
+	extended_shadow_texture: "/vehicle/truck/kenworth_t680/shadow_s.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/kenworth_t680/ui_shadow_short.pmd"
+	tank_size: 758
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: false
+	kerb_weight[]: 4180
+	kerb_weight[]: 1805
+	kerb_weight[]: 1405
+	defaults[]: "/def/vehicle/truck/kenworth.t680/cabin/duty.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680/accessory/sideskirt/b_shape04.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680/accessory/exhaust/b_shape05.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680/accessory/trlr_cables/stock.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680/accessory/mudflaps/shape01.sii"
+	conflict_with[]: "standard.kenworth.t680.cabin"
+	conflict_with[]: "exclusive.kenworth.t680.cabin"
+	air_resistance: 2.4
+	sway_bar_stiffness: 1.6
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+@include "/def/vehicle/truck/kenworth.t680/chassis/sound.sui"
+}
+}

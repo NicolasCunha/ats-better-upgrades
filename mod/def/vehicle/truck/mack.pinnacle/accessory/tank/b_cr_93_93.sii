@@ -1,0 +1,31 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_cr_93_93.mack.pinnacle.tank
+{
+	name: "@@tank_chromed_186gal@@"
+	price: 1160
+	unlock: 7
+	icon: "mack_pinnacle/cr_93_93"
+	part_type: factory
+	exterior_model: "/vehicle/truck/mack_pinnacle/accessory/tank/chrome_93_93.pmd"
+	fuel_tank_size: 704.1
+	suitable_for[]: "bu_62m_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62m_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62m_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ml_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ml_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ml_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64m_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64m_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64m_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62l_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62l_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62l_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ll_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ll_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ll_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64l_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64l_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64l_3.mack.pinnacle.chassis"
+}
+}

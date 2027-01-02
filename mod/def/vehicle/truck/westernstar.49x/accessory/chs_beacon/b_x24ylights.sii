@@ -1,0 +1,9 @@
+SiiNunit
+{
+accessory_addon_data : b_x24ylights.westernstar.49x.chs_beacon
+{
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/chs_beacon/xmas_lights.pmd"
+	look: "yellow"
+	suitable_for[]: "b_x24ylights.westernstar.49x.beacon"
+}
+}

@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : b_lng117_bl.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_black_anthem_edition@@"
+	price: 4300
+	unlock: 20
+	icon: "mack_anthem/black/sdskrt_cvrd_black"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_1_1_black.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_1_1_black.pmc"
+	suitable_for[]: "bu_64l117b_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64l117b_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64l117b_3.mack.anthem.chassis"
+}
+}

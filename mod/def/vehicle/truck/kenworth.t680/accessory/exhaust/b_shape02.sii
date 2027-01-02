@@ -1,0 +1,37 @@
+SiiNunit
+{
+accessory_addon_data : b_shape02.kenworth.t680.exhaust
+{
+	name: "@@exhaust_dual@@"
+	price: 11540
+	unlock: 10
+	icon: "kenworth_t680/exhaust_02"
+	part_type: factory
+	exterior_model: "/vehicle/truck/upgrade/exhaust/kenworth_t680/exhaust02.pmd"
+	interior_model: "/vehicle/truck/upgrade/exhaust/kenworth_t680/exhaust02.pmd"
+	suitable_for[]: "bu_s_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62m_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62m_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62m_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s42_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s42_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s42_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s2_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s2_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s2_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262m_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262m_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262m_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s242_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s242_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s242_3.kenworth.t680.chassis"
+}
+}

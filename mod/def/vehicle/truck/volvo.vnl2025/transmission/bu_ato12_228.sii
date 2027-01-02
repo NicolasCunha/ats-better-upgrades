@@ -26,6 +26,7 @@ accessory_transmission_data : bu_ato12_228.volvo.vnl2025.transmission
 	ratios_forward[11]: 0.78
 	auto_mode_name: "D"
 	shift_time: 0.8
+	info[]: "133 mph @ 2@@dg@@000 @@rpm@@"
 @include "/def/vehicle/truck/volvo.vnl2025/transmission/sound_ishift.sui"
 }
 }

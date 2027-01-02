@@ -1,0 +1,30 @@
+SiiNunit
+{
+accessory_addon_data : b_shape04.kenworth.t680.sideskirt
+{
+	name: "@@sideskirt_standard_plastic@@"
+	price: 3640
+	unlock: 0
+	icon: "kenworth_t680/sideskirt_04"
+	part_type: factory
+	exterior_model: "/vehicle/truck/upgrade/sideskirt/kenworth_t680/sideskirt04.pmd"
+	suitable_for[]: "bu_s_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62m_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62m_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s62m_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s2_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s2_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s2_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262m_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262m_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s262m_3.kenworth.t680.chassis"
+}
+}

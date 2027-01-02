@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_addon_data : b_s76lmoda.kenworth.t680_2022.sideskrt_bar
+{
+	name: "@@sideskrt_bar_modern_aero@@"
+	price: 1200
+	unlock: 11
+	icon: "truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_modern_aero"
+	part_type: factory
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s76_long_modern_aero.pmd"
+	suitable_for[]: "b_s76_l_pnt.kenworth.t680_2022.sideskirt"
+}
+}

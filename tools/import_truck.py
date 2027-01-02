@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Resume em trucks/stock/<caminhão>.json o que o gerador precisa saber das peças de fábrica.
 
-Uso: python tools/import_truck.py <pasta extraída com tools/scs.py> <caminhão, ex.: volvo.vnl2025>
+Uso: python tools/import_truck.py <caminhão, ex.: volvo.vnl2025> <pasta extraída com tools/scs.py>...
+Não inclua DLCs pagas de peças (ex.: dlc_w900_tuning): o mod distribuiria cópias delas.
 Rode de novo quando uma atualização do jogo mudar o caminhão.
 """
 import json
@@ -40,18 +41,20 @@ def values(part, key):
 
 
 def main():
-    if len(sys.argv) != 3:
+    if len(sys.argv) < 3:
         sys.exit(__doc__)
-    game_dir, truck = Path(sys.argv[1]).resolve(), sys.argv[2]
-    parts = [p for f in sorted((game_dir / "def/vehicle/truck" / truck).rglob("*.sii")) if (p := parse(f, game_dir))]
+    truck, game_dirs = sys.argv[1], [Path(a).resolve() for a in sys.argv[2:]]
+    parts = [p for d in game_dirs for f in sorted((d / "def/vehicle/truck" / truck).rglob("*.sii"))
+             if (p := parse(f, d))]
     chassis = [p for p in parts if p["cls"] == "accessory_chassis_data"]
     names = {p["unit"] for p in chassis}
 
     # Peças que só servem em certos chassis e, em cadeia, as que só servem nessas peças.
+    # As cabines ficam fora: pinturas, interiores e acessórios de outras DLCs apontam para elas.
     linked, targets = [], set(names)
     while True:
         new = [p for p in parts if p not in linked and p not in chassis
-               and targets & set(values(p, "suitable_for"))]
+               and p["cls"] != "accessory_cabin_data" and targets & set(values(p, "suitable_for"))]
         if not new:
             break
         linked += new
@@ -61,6 +64,8 @@ def main():
         truck=truck,
         chassis=chassis,
         linked=linked,
+        cabins=[p for p in parts if p["cls"] == "accessory_cabin_data" and names & set(values(p, "suitable_for"))],
+        engines=[p for p in parts if p["cls"] == "accessory_engine_data"],
         transmissions=[p for p in parts if p["cls"] == "accessory_transmission_data"],
         # chassi -> peças que se declaram incompatíveis com ele
         conflicts={n: [p["unit"] for p in parts if n in values(p, "conflict_with")] for n in sorted(names)},

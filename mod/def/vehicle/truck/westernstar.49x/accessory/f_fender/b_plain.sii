@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : b_plain.westernstar.49x.f_fender
+{
+	name: "@@fender_basic@@"
+	price: 250
+	unlock: 0
+	icon: "truck/westernstar_49x/accessory/f_fender/plain"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/f_fender/plain.pmd"
+	suitable_for[]: "b_stock.westernstar.49x.hood"
+	suitable_for[]: "b_power.westernstar.49x.hood"
+}
+}

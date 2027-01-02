@@ -1,0 +1,56 @@
+SiiNunit
+{
+accessory_chassis_data : bu_64l125_2.westernstar.49x.chassis
+{
+	name: "@@chassis_long_6x4_sfa_250gal@@ Stage 2"
+	price: 51300
+	unlock: 28
+	info[]: "6x4 SFA"
+	info[]: "125/125 @@gal@@"
+	icon: "truck/westernstar_49x/chassis/icon_6x4_125lng"
+	part_type: factory
+	model: "/vehicle/truck/westernstar_49x/chassis/chs_6x4l_jost.pmd"
+	collision: "/vehicle/truck/westernstar_49x/chassis/chs_6x4l_jost.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/westernstar_49x/ui_shadow_l.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/westernstar_49x/ui_shadow/ui_shadow_l.pmd"
+	tank_size: 947
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	kerb_weight[]: 4366
+	kerb_weight[]: 1805
+	kerb_weight[]: 1805
+	defaults[]: "/def/vehicle/truck/westernstar.49x/cabin/s72.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/bumper/b_stock.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/f_light_chs/stock.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/hood/b_stock.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/sideskirt/b_lng125_al.sii"
+	conflict_with[]: "day.westernstar.49x.cabin"
+	conflict_with[]: "daysb.westernstar.49x.cabin"
+	conflict_with[]: "s48.westernstar.49x.cabin"
+	conflict_with[]: "s48sb.westernstar.49x.cabin"
+	conflict_with[]: "s72sb.westernstar.49x.cabin"
+	air_resistance: 2.6
+	sway_bar_stiffness: 1.4
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+@include "/def/vehicle/truck/westernstar.49x/chassis/sound.sui"
+}
+}

@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_shr16fndpt.westernstar.57x.sideskirt
+{
+	name: "@@sideskirt_duty_painted@@"
+	price: 1550
+	unlock: 7
+	icon: "truck/westernstar_57x/accessory/sideskirt/short_fender"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/sideskirt/short_fender.pmd"
+	overrides[]: "/def/vehicle/truck/westernstar.57x/accessory/sideflares/short_standard.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.57x/accessory/doorstep/b_alu.sii"
+	suitable_for[]: "b_shralu160.westernstar.57x.tank"
+	suitable_for[]: "b_shrchr160.westernstar.57x.tank"
+}
+}

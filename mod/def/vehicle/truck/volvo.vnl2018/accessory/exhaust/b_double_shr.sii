@@ -1,0 +1,24 @@
+SiiNunit
+{
+accessory_addon_data : b_double_shr.volvo.vnl2018.exhaust
+{
+	name: "@@exhaust_double_extended@@"
+	price: 10540
+	unlock: 10
+	icon: "truck/volvo_vnl2018/accessory/exhaust/double_day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/exhaust/double_day.pmd"
+	suitable_for[]: "bu_42s_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_42s_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_42s_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62s_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62s_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62s_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ls_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ls_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ls_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64s_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64s_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64s_3.volvo.vnl2018.chassis"
+}
+}

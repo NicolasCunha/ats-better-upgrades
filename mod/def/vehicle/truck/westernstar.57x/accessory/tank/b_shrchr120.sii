@@ -1,0 +1,23 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_shrchr120.westernstar.57x.tank
+{
+	name: "@@tank_chromed_120gal@@"
+	price: 950
+	unlock: 4
+	icon: "truck/westernstar_57x/accessory/tank/dc_big_120"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/tank/dc_big_120.pmd"
+	fuel_tank_size: 454.3
+	defaults[]: "/def/vehicle/truck/westernstar.57x/accessory/sideskirt/b_shr12fndpl.sii"
+	suitable_for[]: "bu_62s_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_42s_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_42s_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_42s_3.westernstar.57x.chassis"
+}
+}

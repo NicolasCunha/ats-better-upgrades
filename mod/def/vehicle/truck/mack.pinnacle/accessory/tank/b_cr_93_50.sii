@@ -1,0 +1,22 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_cr_93_50.mack.pinnacle.tank
+{
+	name: "@@tank_chromed_143gal@@"
+	price: 1045
+	unlock: 6
+	icon: "mack_pinnacle/cr_93_50"
+	part_type: factory
+	exterior_model: "/vehicle/truck/mack_pinnacle/accessory/tank/chrome_93_50.pmd"
+	fuel_tank_size: 541.4
+	suitable_for[]: "bu_62s_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62s_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62s_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62sl_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62sl_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62sl_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64s_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64s_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64s_3.mack.pinnacle.chassis"
+}
+}

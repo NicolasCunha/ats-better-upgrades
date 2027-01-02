@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : b_mid220_e.freightliner.cascadia2019.sideskirt
+{
+	name: "@@sideskirt_chromed_tank@@"
+	price: 4180
+	unlock: 16
+	icon: "truck/freightliner_cascadia2019/accessory/sideskirt/sl48_big_e"
+	part_type: factory
+	exterior_model: "/vehicle/truck/freightliner_cascadia2019/accessory/sideskirt/sl48_big_e.pmd"
+	suitable_for[]: "bu_62m220_1.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_62m220_2.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_62m220_3.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64m220_1.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64m220_2.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64m220_3.freightliner.cascadia2019.chassis"
+	overrides[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/sideflares/mid_standard.sii"
+}
+}

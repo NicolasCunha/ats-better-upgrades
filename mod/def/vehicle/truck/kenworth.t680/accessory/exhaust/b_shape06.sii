@@ -1,0 +1,30 @@
+SiiNunit
+{
+accessory_addon_data : b_shape06.kenworth.t680.exhaust
+{
+	name: "@@exhaust_scr@@"
+	price: 3760
+	unlock: 0
+	icon: "kenworth_t680/exhaust_03"
+	part_type: factory
+	exterior_model: "/vehicle/truck/upgrade/exhaust/kenworth_t680/exhaust06.pmd"
+	suitable_for[]: "bu_l_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_l_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_l_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_l62_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_l62_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_l62_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_l62m_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_l62m_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_l62m_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_l2_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_l2_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_l2_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_l262_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_l262_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_l262_3.kenworth.t680.chassis"
+	suitable_for[]: "bu_l262m_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_l262m_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_l262m_3.kenworth.t680.chassis"
+}
+}

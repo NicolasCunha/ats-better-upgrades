@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_lng24_pl.westernstar.57x.sideskirt
+{
+	name: "@@sideskirt_standard@@"
+	price: 3290
+	unlock: 22
+	icon: "truck/westernstar_57x/accessory/sideskirt/sl72_sideskirt_big_pl"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/sideskirt/sl72_sideskirt_big_pl.pmd"
+	overrides[]: "/def/vehicle/truck/westernstar.57x/accessory/sideflares/long_240_aero.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.57x/accessory/doorstep/b_plastic.sii"
+	suitable_for[]: "b_lngalu240.westernstar.57x.tank"
+	suitable_for[]: "b_lngchr240.westernstar.57x.tank"
+}
+}

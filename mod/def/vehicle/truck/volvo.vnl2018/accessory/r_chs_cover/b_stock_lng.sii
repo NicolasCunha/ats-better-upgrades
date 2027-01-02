@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_stock_lng.volvo.vnl2018.r_chs_cover
+{
+	name: "@@r_chs_cover_stock@@"
+	price: 500
+	unlock: 0
+	icon: "truck/volvo_vnl2018/accessory/r_chs_cover/stock_day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/r_chs_cover/stock_860.pmd"
+	suitable_for[]: "bu_62l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_3.volvo.vnl2018.chassis"
+}
+}

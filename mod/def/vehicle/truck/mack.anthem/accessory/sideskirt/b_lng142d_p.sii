@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_lng142d_p.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_painted_d_shape@@"
+	price: 5230
+	unlock: 23
+	icon: "mack_anthem/sdskrt_cvrd_plstc_dtnk"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_6_1.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_6_1.pmc"
+	suitable_for[]: "bu_64l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_3.mack.anthem.chassis"
+}
+}

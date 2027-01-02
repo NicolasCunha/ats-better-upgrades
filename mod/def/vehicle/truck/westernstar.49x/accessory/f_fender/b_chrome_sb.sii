@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_addon_data : b_chrome_sb.westernstar.49x.f_fender
+{
+	name: "@@fender_chromed@@"
+	price: 1250
+	unlock: 7
+	icon: "truck/westernstar_49x/accessory/f_fender/chrmc_sb"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/f_fender/chrmc_sb.pmd"
+	suitable_for[]: "b_stock_sb.westernstar.49x.hood"
+}
+}

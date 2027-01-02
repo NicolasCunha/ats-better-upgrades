@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_s76_s_pnt.kenworth.t680_2022.sideskirt
+{
+	name: "@@sideskirt_painted@@"
+	price: 5160
+	unlock: 20
+	icon: "truck/kenworth_t680_2022/accessory/sideskirt/s76_paint_short"
+	part_type: factory
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/s76_paint_short.pmd"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/b_l220alusk.sii"
+	suitable_for[]: "bu_7622464_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_3.kenworth.t680_2022.chassis"
+}
+}

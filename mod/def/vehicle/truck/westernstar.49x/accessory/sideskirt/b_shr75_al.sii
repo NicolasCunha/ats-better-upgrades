@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_shr75_al.westernstar.49x.sideskirt
+{
+	name: "@@sideskirt_aluminium@@"
+	price: 2410
+	unlock: 0
+	icon: "truck/westernstar_49x/accessory/sideskirt/alu75day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/sideskirt/alu75day.pmd"
+	suitable_for[]: "bu_62s75_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_62s75_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_62s75_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_64s75_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_64s75_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_64s75_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_84s75_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_84s75_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_84s75_3.westernstar.49x.chassis"
+}
+}

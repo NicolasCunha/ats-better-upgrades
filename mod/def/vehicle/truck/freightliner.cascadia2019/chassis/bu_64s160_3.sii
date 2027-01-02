@@ -1,0 +1,54 @@
+SiiNunit
+{
+accessory_chassis_data : bu_64s160_3.freightliner.cascadia2019.chassis
+{
+	name: "@@chassis_short_6x4_160gal@@ Stage 3"
+	price: 54200
+	unlock: 26
+	info[]: "6x4"
+	info[]: "80/80 @@gal@@"
+	icon: "truck/freightliner_cascadia2019/chassis/dc_6x4"
+	part_type: factory
+	model: "/vehicle/truck/freightliner_cascadia2019/chassis/dc_6x4.pmd"
+	collision: "/vehicle/truck/freightliner_cascadia2019/chassis/dc_6x4.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/freightliner_cascadia2019/ui_shadow_s.tobj"
+	extended_shadow_intensity: 1
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/freightliner_cascadia2019/ui_shadow/ui_shadow_s.pmd"
+	tank_size: 606
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	kerb_weight[]: 3674
+	kerb_weight[]: 1615
+	kerb_weight[]: 1615
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/cabin/day.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/hood/stock.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/mudflaps/standard.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/sideskirt/b_shr160_eal.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/trlr_cables/stock.sii"
+	conflict_with[]: "s48.freightliner.cascadia2019.cabin"
+	conflict_with[]: "s72_rr.freightliner.cascadia2019.cabin"
+	conflict_with[]: "s72_xt.freightliner.cascadia2019.cabin"
+	air_resistance: 2.4
+	sway_bar_stiffness: 1.6
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+@include "/def/vehicle/truck/freightliner.cascadia2019/chassis/sound.sui"
+}
+}

@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : b_alu.westernstar.57x.doorstep
+{
+	name: "@@doorstep_aluminium@@"
+	price: 150
+	unlock: 0
+	icon: "truck/westernstar_57x/accessory/doorstep/alu"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/doorstep/alu.pmd"
+	suitable_for[]: "b_lng_fnd_pt.westernstar.57x.sideskirt"
+	suitable_for[]: "b_shr16fndpt.westernstar.57x.sideskirt"
+	suitable_for[]: "b_shr16fndpl.westernstar.57x.sideskirt"
+}
+}

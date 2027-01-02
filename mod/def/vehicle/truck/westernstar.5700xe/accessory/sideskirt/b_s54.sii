@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_s54.westernstar.5700xe.sideskirt
+{
+	name: "@@sideskirt_standard@@"
+	price: 2840
+	unlock: 14
+	icon: "westernstar_5700xe/sskirt_s54"
+	exterior_model: "/vehicle/truck/westernstar_5700xe/accessory/sideskirt/s54.pmd"
+	suitable_for[]: "bu_62m_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62m_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62m_3.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64m_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64m_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64m_3.westernstar.5700xe.chassis"
+}
+}

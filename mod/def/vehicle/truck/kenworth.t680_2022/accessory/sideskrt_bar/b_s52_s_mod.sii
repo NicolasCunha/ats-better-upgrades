@@ -1,0 +1,12 @@
+SiiNunit
+{
+accessory_addon_data : b_s52_s_mod.kenworth.t680_2022.sideskrt_bar
+{
+	name: "@@sideskrt_bar_modern@@"
+	price: 900
+	unlock: 8
+	icon: "truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_modern"
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_short_modern.pmd"
+	suitable_for[]: "b_s52_s_pnt.kenworth.t680_2022.sideskirt"
+}
+}

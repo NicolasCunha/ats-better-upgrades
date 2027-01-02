@@ -1,0 +1,25 @@
+SiiNunit
+{
+accessory_addon_data : b_aerox.westernstar.57x.mudflaps
+{
+	name: "@@mudflap_aerox@@"
+	price: 300
+	unlock: 9
+	icon: "truck/westernstar_57x/accessory/mudflaps/aero"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/mudflaps/aero.pmd"
+	coll: "/vehicle/truck/westernstar_57x/accessory/mudflaps/aero.pmc"
+	suitable_for[]: "bu_62l_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_62l_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_62l_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_3.westernstar.57x.chassis"
+}
+}

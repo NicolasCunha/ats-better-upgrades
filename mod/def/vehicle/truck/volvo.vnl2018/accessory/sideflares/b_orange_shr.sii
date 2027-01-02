@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : b_orange_shr.volvo.vnl2018.sideflares
+{
+	name: "@@sideflares_orange@@"
+	price: 440
+	unlock: 12
+	icon: "truck/volvo_vnl2018/accessory/sideflares/orange_day"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideflares/orange_day.pmd"
+	suitable_for[]: "b_bs_s125c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_bs_s175c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s125c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s175c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s125c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s175c.volvo.vnl2018.sideskirt"
+}
+}

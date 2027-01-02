@@ -1,10 +1,11 @@
 Better Upgrades
 
-Peças novas em todos os níveis, do 1 ao 36, para o International LT e o Volvo VNL 2025:
-- Motores: Cummins X15 e Volvo D13 até 1200 hp, International A26 até 575 hp, S13 até 615 hp
+Peças novas em todos os níveis, do 1 ao 36, para os 18 caminhões das concessionárias:
+- Motores: cada caminhão tem um motor da própria linha em versões de até 1200 hp
 - Transmissões com diferencial mais longo e trocas mais rápidas
 - Chassis Stage 1, 2 e 3: menos arrasto, freio a disco, suspensão mais firme
-- Tanques maiores
+- Tanques maiores nos caminhões com tanque separado
 - Pneus com menos resistência e mais aderência (todos os caminhões)
 
 Para passar de 65 mph, desligue o limitador de velocidade nas opções de jogo.
+O teto de velocidade vem do câmbio: escolha um com mph alto na descrição.

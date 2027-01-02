@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_stock_mid.volvo.vnl2018.exhaust
+{
+	name: "@@exhaust_standard@@"
+	price: 5340
+	unlock: 5
+	icon: "truck/volvo_vnl2018/accessory/exhaust/stock_day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/exhaust/stock_740.pmd"
+	suitable_for[]: "bu_62m_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62m_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62m_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62lm_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62lm_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62lm_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64m_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64m_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64m_3.volvo.vnl2018.chassis"
+}
+}

@@ -1,0 +1,49 @@
+SiiNunit
+{
+accessory_addon_data : b_aerox20.freightliner.cascadia2024.mudflaps
+{
+	name: "@@mudflap_aerox@@"
+	price: 300
+	unlock: 9
+	icon: "truck/freightliner_cascadia2024/accessory/mudflaps/aerox_2020"
+	part_type: factory
+	exterior_model: "/vehicle/truck/freightliner_cascadia2024/accessory/mudflaps/aerox_2020.pmd"
+	coll: "/vehicle/truck/freightliner_cascadia2024/accessory/mudflaps/aerox_2020.pmc"
+	suitable_for[]: "bu_64l200_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64l200_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64l200_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64s160_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64s160_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64s160_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62l240_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62l240_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62l240_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62s120_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62s120_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62s120_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62m220_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62m220_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62m220_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62s160_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62s160_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62s160_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62l200_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62l200_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62l200_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64l240_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64l240_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64l240_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62m200_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62m200_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_62m200_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64m200_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64m200_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64m200_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64m220_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64m220_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64m220_3.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64s120_1.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64s120_2.freightliner.cascadia2024.chassis"
+	suitable_for[]: "bu_64s120_3.freightliner.cascadia2024.chassis"
+}
+}

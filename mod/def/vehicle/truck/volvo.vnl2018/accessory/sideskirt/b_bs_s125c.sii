@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_bs_s125c.volvo.vnl2018.sideskirt
+{
+	name: "@@sideskirt_basic@@"
+	price: 3640
+	unlock: 0
+	icon: "truck/volvo_vnl2018/accessory/sideskirt/basic_day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideskirt/basic_day.pmd"
+	suitable_for[]: "b_alu125shr.volvo.vnl2018.tank"
+	suitable_for[]: "b_chr125shr.volvo.vnl2018.tank"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2018/accessory/doorstep/b_stock_shr.sii"
+	overrides[]: "/def/vehicle/truck/volvo.vnl2018/accessory/sideskrt_hld/short_125_circular.sii"
+}
+}

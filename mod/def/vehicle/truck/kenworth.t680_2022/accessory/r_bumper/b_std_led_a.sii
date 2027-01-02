@@ -1,0 +1,31 @@
+SiiNunit
+{
+accessory_addon_data : b_std_led_a.kenworth.t680_2022.r_bumper
+{
+	name: "@@bumper_led_aero@@"
+	price: 1300
+	unlock: 9
+	icon: "truck/kenworth_t680_2022/accessory/r_bumper/standard_led_aero"
+	part_type: factory
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/r_bumper/standard_led_aero.pmd"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/mudflaps/b_rnd_kw_wh.sii"
+	suitable_for[]: "bu_5220064_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220064_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220064_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220664_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220664_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220664_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7622464_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7623064_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7623064_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_7623064_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc17964_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc17964_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc17964_3.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc18564_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc18564_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_dc18564_3.kenworth.t680_2022.chassis"
+}
+}

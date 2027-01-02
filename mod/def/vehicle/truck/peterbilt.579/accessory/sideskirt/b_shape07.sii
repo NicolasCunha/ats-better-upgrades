@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : b_shape07.peterbilt.579.sideskirt
+{
+	name: "@@sideskirt_duty_sideskirts@@"
+	price: 0
+	unlock: 0
+	icon: "peterbilt_579/sideskirt_01"
+	exterior_model: "/vehicle/truck/upgrade/sideskirt/peterbilt_579/sideskirt07.pmd"
+	suitable_for[]: "bu_s242_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_s242_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_s242_3.peterbilt.579.chassis"
+}
+}

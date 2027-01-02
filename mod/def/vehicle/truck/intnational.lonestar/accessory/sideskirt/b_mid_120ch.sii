@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : b_mid_120ch.intnational.lonestar.sideskirt
+{
+	name: "@@sideskirt_side_steps_120gal_chromed_tank@@"
+	price: 3860
+	unlock: 12
+	icon: "international_lonestar/sskirt_tank_cr"
+	exterior_model: "/vehicle/truck/intnational_lonestar/accessory/sideskirt/sskirt_t120_cr_m.pmd"
+	suitable_for[]: "bu_62m120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62m120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62m120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m120_3.intnational.lonestar.chassis"
+}
+}

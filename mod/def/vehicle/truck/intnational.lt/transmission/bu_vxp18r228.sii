@@ -31,6 +31,7 @@ accessory_transmission_data : bu_vxp18r228.intnational.lt.transmission
 	ratios_forward[17]: 0.73
 	retarder: 3
 	shift_time: 0.5
+	info[]: "143 mph @ 2@@dg@@000 @@rpm@@"
 @include "/def/vehicle/truck/intnational.lt/transmission/sound.sui"
 }
 }

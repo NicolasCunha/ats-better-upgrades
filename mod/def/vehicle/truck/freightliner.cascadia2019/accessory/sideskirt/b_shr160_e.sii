@@ -1,0 +1,22 @@
+SiiNunit
+{
+accessory_addon_data : b_shr160_e.freightliner.cascadia2019.sideskirt
+{
+	name: "@@sideskirt_chromed_tank@@"
+	price: 2560
+	unlock: 7
+	icon: "truck/freightliner_cascadia2019/accessory/sideskirt/dc_small_e"
+	part_type: factory
+	exterior_model: "/vehicle/truck/freightliner_cascadia2019/accessory/sideskirt/dc_small_e.pmd"
+	overrides[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/sideflares/short_standard.sii"
+	suitable_for[]: "bu_42s160_1.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_42s160_2.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_42s160_3.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_62s160_1.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_62s160_2.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_62s160_3.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64s160_1.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64s160_2.freightliner.cascadia2019.chassis"
+	suitable_for[]: "bu_64s160_3.freightliner.cascadia2019.chassis"
+}
+}

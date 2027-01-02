@@ -1,0 +1,33 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_chr_sh220n.kenworth.w900.tank
+{
+	name: "@@tank_chromed_220gal@@"
+	price: 1220
+	unlock: 10
+	icon: "truck/kenworth_w900/accessory/tank/chrome_220_nodef"
+	exterior_model: "/vehicle/truck/kenworth_w900/accessory/tank/chrome_220_nodef.pmd"
+	coll: "/vehicle/truck/kenworth_w900/accessory/tank/chrome_220_nodef.pmc"
+	fuel_tank_size: 832.79
+	suitable_for[]: "bu_64s_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_64s_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_64s_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_62s_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_62s_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_62s_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_62sml_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_62sml_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_62sml_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_84sml_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_84sml_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_84sml_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_86s_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_86s_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_86s_3.kenworth.w900.chassis"
+	suitable_for[]: "c15_435.kenworth.w900.engine"
+	suitable_for[]: "c15_500.kenworth.w900.engine"
+	suitable_for[]: "c15_550.kenworth.w900.engine"
+	suitable_for[]: "c15_625.kenworth.w900.engine"
+	defaults[]: "/def/vehicle/truck/kenworth.w900/accessory/doorstep/b_chr_180b.sii"
+}
+}

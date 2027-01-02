@@ -1,0 +1,31 @@
+SiiNunit
+{
+accessory_addon_data : b_small_1.intnational.lonestar.exhaust
+{
+	name: "@@exhaust_single@@"
+	price: 5340
+	unlock: 5
+	icon: "international_lonestar/exh_a_b"
+	exterior_model: "/vehicle/truck/intnational_lonestar/accessory/exhaust/exhaust_a_b.pmd"
+	interior_model: "/vehicle/truck/intnational_lonestar/accessory/exhaust/exhaust_a_b.pmd"
+	suitable_for[]: "bu_62s70_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62s70_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62s70_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64s70_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64s70_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64s70_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62s100_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62s100_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62s100_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64s100_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64s100_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64s100_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84s70_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84s70_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84s70_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84s100_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84s100_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84s100_3.intnational.lonestar.chassis"
+	overrides[]: "/def/vehicle/truck/intnational.lonestar/accessory/cab_exhaust/empty.sii"
+}
+}

@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : b_l_std_pla.kenworth.t680_2022.fl_mirror
+{
+	name: "@@mirror_standard@@"
+	price: 280
+	unlock: 3
+	icon: "truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_plastic"
+	part_type: factory
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_plastic.pmd"
+	suitable_for[]: "b_long.kenworth.t680_2022.hood"
+	interior_model: "/vehicle/truck/kenworth_t680_2022/accessory/fl_mirror/long_standard_plastic_int.pmd"
+}
+}

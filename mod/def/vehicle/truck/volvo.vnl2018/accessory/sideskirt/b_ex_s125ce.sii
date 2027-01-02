@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_ex_s125ce.volvo.vnl2018.sideskirt
+{
+	name: "@@sideskirt_exclusive_extended@@"
+	price: 4880
+	unlock: 8
+	icon: "truck/volvo_vnl2018/accessory/sideskirt/extended_exclsv_day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideskirt/extended_exclsv_day.pmd"
+	suitable_for[]: "b_alu125shr.volvo.vnl2018.tank"
+	suitable_for[]: "b_chr125shr.volvo.vnl2018.tank"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2018/accessory/doorstep/b_stockshre.sii"
+	overrides[]: "/def/vehicle/truck/volvo.vnl2018/accessory/sideskrt_hld/short_125_circular_extended.sii"
+}
+}

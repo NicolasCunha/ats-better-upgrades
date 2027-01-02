@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_data : b_white_mid.volvo.vnl2018.sideskrt_bar
+{
+	name: "@@sideskrt_bar_white@@"
+	price: 1300
+	unlock: 8
+	icon: "truck/volvo_vnl2018/accessory/sideskrt_bar/stock_740_lgt"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideskrt_bar/stock_740.pmd"
+	look: light
+	suitable_for[]: "b_bs_m225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_bs_m275c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_m225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_m275c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_m225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_m275c.volvo.vnl2018.sideskirt"
+}
+}

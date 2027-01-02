@@ -1,0 +1,24 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_chr225lng.volvo.vnl2018.tank
+{
+	name: "@@tank_chromed_225gal@@"
+	price: 1410
+	unlock: 10
+	icon: "truck/volvo_vnl2018/accessory/tank/tank225_860"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/tank/tank225_860.pmd"
+	fuel_tank_size: 851.8
+	adblue_tank_size: 87.1
+	suitable_for[]: "bu_62l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_3.volvo.vnl2018.chassis"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2018/accessory/sideskirt/b_bs_l225c.sii"
+}
+}

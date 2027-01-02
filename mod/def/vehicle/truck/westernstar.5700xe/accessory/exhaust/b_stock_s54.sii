@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_stock_s54.westernstar.5700xe.exhaust
+{
+	name: "@@exhaust_bottom@@"
+	price: 3760
+	unlock: 0
+	icon: "westernstar_5700xe/exhst_stock"
+	exterior_model: "/vehicle/truck/westernstar_5700xe/accessory/exhaust/stock_s54.pmd"
+	suitable_for[]: "bu_62m_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62m_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62m_3.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64m_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64m_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64m_3.westernstar.5700xe.chassis"
+}
+}

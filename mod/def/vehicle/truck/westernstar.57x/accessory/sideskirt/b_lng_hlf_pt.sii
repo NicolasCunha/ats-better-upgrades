@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : b_lng_hlf_pt.westernstar.57x.sideskirt
+{
+	name: "@@sideskirt_painted@@"
+	price: 2270
+	unlock: 24
+	icon: "truck/westernstar_57x/accessory/sideskirt/short_sideskirt"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/sideskirt/short_sideskirt.pmd"
+	overrides[]: "/def/vehicle/truck/westernstar.57x/accessory/sideflares/long_standard.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.57x/accessory/doorstep/b_plastic.sii"
+	suitable_for[]: "b_lngalu200.westernstar.57x.tank"
+	suitable_for[]: "b_lngalu240.westernstar.57x.tank"
+	suitable_for[]: "b_lngchr200.westernstar.57x.tank"
+	suitable_for[]: "b_lngchr240.westernstar.57x.tank"
+}
+}

@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_s82_sngl.westernstar.5700xe.exhaust
+{
+	name: "@@exhaust_standard@@"
+	price: 5340
+	unlock: 5
+	icon: "westernstar_5700xe/exhst_s54sngl"
+	exterior_model: "/vehicle/truck/westernstar_5700xe/accessory/exhaust/s82_single.pmd"
+	suitable_for[]: "bu_62l_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62l_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62l_3.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64l_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64l_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64l_3.westernstar.5700xe.chassis"
+}
+}

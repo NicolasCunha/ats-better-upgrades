@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_addon_data : b_shape11.volvo.vnl.mudguard
+{
+	name: "@@mudguard_chromed@@"
+	price: 400
+	unlock: 9
+	icon: "volvo_vnl/mudguard11"
+	exterior_model: "/vehicle/truck/upgrade/mudguard/volvo_vnl/mudguard11.pmd"
+	suitable_for[]: "b_shape02.volvo.vnl.sideskirt"
+	suitable_for[]: "b_shape04.volvo.vnl.sideskirt"
+}
+}

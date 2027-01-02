@@ -1,0 +1,51 @@
+SiiNunit
+{
+accessory_chassis_data : bu_62l_3.mack.pinnacle.chassis
+{
+	name: "@@chassis_long_6x2@@ Stage 3"
+	price: 66600
+	unlock: 32
+	info[]: "6x2"
+	info[]: "117/117 @@gal@@"
+	icon: "mack_pinnacle/chs_6x2_s70"
+	model: "/vehicle/truck/mack_pinnacle/chassis/chs_6x2_s70.pmd"
+	collision: "/vehicle/truck/mack_pinnacle/chassis/chs_6x2_s70.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/mack_pinnacle/ui_shdw_s70.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/mack_pinnacle/ui_shadow/ui_shdw_lng.pmd"
+	tank_size: 886
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: false
+	kerb_weight[]: 4377
+	kerb_weight[]: 2082
+	kerb_weight[]: 1683
+	defaults[]: "/def/vehicle/truck/mack.pinnacle/cabin/sleeper_70.sii"
+	defaults[]: "/def/vehicle/truck/mack.pinnacle/accessory/tank/b_cr_117_117.sii"
+	defaults[]: "/def/vehicle/truck/mack.pinnacle/paint_job/color1.sii"
+	conflict_with[]: "s48.mack.pinnacle.cabin"
+	conflict_with[]: "day.mack.pinnacle.cabin"
+	lamp_setup: "/def/vehicle/truck/mack.pinnacle/lamp_setup.sii"
+	air_resistance: 2.4
+	sway_bar_stiffness: 1.6
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+@include "/def/vehicle/truck/mack.pinnacle/chassis/sound.sui"
+}
+}

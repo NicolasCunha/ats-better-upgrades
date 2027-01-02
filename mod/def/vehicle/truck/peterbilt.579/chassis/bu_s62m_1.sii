@@ -1,0 +1,56 @@
+SiiNunit
+{
+accessory_chassis_data : bu_s62m_1.peterbilt.579.chassis
+{
+	name: "@@chassis_short_6x2_midlift_150gal@@ Stage 1"
+	price: 26300
+	unlock: 8
+	info[]: "6x2 @@midlift@@"
+	info[]: "75/75 @@gal@@"
+	icon: "peterbilt_579/frame_short"
+	model: "/vehicle/truck/peterbilt_579/truck.pmd"
+	collision: "/vehicle/truck/peterbilt_579/truck.pmc"
+	variant: chs_lift_sh
+	look: default
+	extended_shadow_texture: "/vehicle/truck/peterbilt_579/shadow_s.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/peterbilt_579/ui_shadow_short.pmd"
+	tank_size: 568
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: false
+	powered_axle[]: true
+	liftable_axle[]: false
+	liftable_axle[]: true
+	liftable_axle[]: false
+	kerb_weight[]: 4506
+	kerb_weight[]: 1406
+	kerb_weight[]: 1805
+	defaults[]: "/def/vehicle/truck/peterbilt.579/cabin/duty.sii"
+	defaults[]: "/def/vehicle/truck/peterbilt.579/accessory/sideskirt/b_shape01.sii"
+	defaults[]: "/def/vehicle/truck/peterbilt.579/paint_job/color2.sii"
+	defaults[]: "/def/vehicle/truck/peterbilt.579/accessory/exhaust/b_shape05.sii"
+	defaults[]: "/def/vehicle/truck/peterbilt.579/accessory/trlr_cables/stock.sii"
+	defaults[]: "/def/vehicle/truck/peterbilt.579/accessory/mudflaps/shape01.sii"
+	conflict_with[]: "standard.peterbilt.579.cabin"
+	conflict_with[]: "exclusive.peterbilt.579.cabin"
+	air_resistance: 2.8
+	sway_bar_stiffness: 1.2
+	suspension_damping_factor[]: 1.1
+	suspension_damping_factor[]: 1.1
+	suspension_damping_factor[]: 1.1
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.41
+	brake_rotor_diameter[]: 0.41
+	brake_rotor_diameter[]: 0.41
+@include "/def/vehicle/truck/peterbilt.579/chassis/sound.sui"
+}
+}

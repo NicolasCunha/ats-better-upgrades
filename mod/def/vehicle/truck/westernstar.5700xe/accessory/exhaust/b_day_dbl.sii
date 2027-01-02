@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : b_day_dbl.westernstar.5700xe.exhaust
+{
+	name: "@@exhaust_double@@"
+	price: 10540
+	unlock: 10
+	icon: "westernstar_5700xe/exhst_daydbl"
+	exterior_model: "/vehicle/truck/westernstar_5700xe/accessory/exhaust/day_double.pmd"
+	suitable_for[]: "bu_62s_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62s_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62s_3.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_3.westernstar.5700xe.chassis"
+	conflict_with[]: "day.westernstar.5700xe.s_deflector"
+}
+}

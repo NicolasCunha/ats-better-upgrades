@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : b_stock_shr.volvo.vnl2018.doorstep
+{
+	name: "@@doorstep_stock@@"
+	price: 150
+	unlock: 0
+	icon: "truck/volvo_vnl2018/accessory/doorstep/stock_day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/doorstep/stock_day.pmd"
+	suitable_for[]: "b_bs_s125c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_bs_s175c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s125c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s175c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s125c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s175c.volvo.vnl2018.sideskirt"
+}
+}

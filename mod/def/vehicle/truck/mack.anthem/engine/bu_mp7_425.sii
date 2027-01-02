@@ -1,0 +1,43 @@
+SiiNunit
+{
+accessory_engine_data : bu_mp7_425.mack.anthem.engine
+{
+	name: "Mack MP7 425C"
+	price: 41500
+	unlock: 3
+	info[]: "425 @@hp@@ (317@@kw@@)"
+	info[]: "1@@dg@@700 @@lb_ft@@ (2305@@nm@@)"
+	info[]: "1@@dg@@100 @@rpm@@"
+	icon: "engine_mack_mp7"
+
+	torque: 2305
+	volume: 10.8
+
+	torque_curve[]: (0, 0.0)
+	torque_curve[]: (500, 0.5)
+	torque_curve[]: (1100, 1.0)
+	torque_curve[]: (1300, 1.0)
+	torque_curve[]: (1480, 0.888)
+	torque_curve[]: (1670, 0.787)
+	torque_curve[]: (1850, 0.71)
+	torque_curve[]: (2000, 0.624)
+	torque_curve[]: (2400, 0.0)
+
+	rpm_idle: 650
+	rpm_limit: 2000
+	rpm_limit_neutral: 1400
+	rpm_range_low_gear: (800, 1500)
+	rpm_range_high_gear: (1000, 1400)
+	rpm_range_power: (1300, 1800)
+	rpm_range_engine_brake: (1400, 2000)
+
+	engine_brake: 2.0
+	engine_brake_downshift: 0
+	engine_brake_positions: 3
+
+	consumption_coef: 0.92
+
+@include "/def/vehicle/truck/mack.anthem/engine/sound.sui"
+
+}
+}

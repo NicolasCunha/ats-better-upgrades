@@ -1,0 +1,48 @@
+SiiNunit
+{
+accessory_addon_data : b_big_2b.intnational.lonestar.exhaust
+{
+	name: "@@exhaust_dual_iii@@"
+	price: 14540
+	unlock: 16
+	icon: "international_lonestar/exh_bc_c"
+	exterior_model: "/vehicle/truck/intnational_lonestar/accessory/exhaust/empty.pmd"
+	suitable_for[]: "bu_62m120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62m120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62m120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62m140_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62m140_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62m140_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62l120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62l120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62l120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62l140_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62l140_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_62l140_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m140_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m140_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64m140_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64l120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64l120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64l120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64l140_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64l140_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_64l140_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m140_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m140_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84m140_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84l120_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84l120_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84l120_3.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84l140_1.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84l140_2.intnational.lonestar.chassis"
+	suitable_for[]: "bu_84l140_3.intnational.lonestar.chassis"
+	overrides[]: "/def/vehicle/truck/intnational.lonestar/accessory/cab_exhaust/big_double_b.sii"
+}
+}

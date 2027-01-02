@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_ch_l275c.volvo.vnl2018.sideskirt
+{
+	name: "@@sideskirt_chromed@@"
+	price: 5180
+	unlock: 11
+	icon: "truck/volvo_vnl2018/accessory/sideskirt/chrome_860"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideskirt/chrome_860.pmd"
+	suitable_for[]: "b_alu275lng.volvo.vnl2018.tank"
+	suitable_for[]: "b_chr275lng.volvo.vnl2018.tank"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2018/accessory/doorstep/b_stock_lng.sii"
+	overrides[]: "/def/vehicle/truck/volvo.vnl2018/accessory/sideskrt_hld/long_275_circular.sii"
+}
+}

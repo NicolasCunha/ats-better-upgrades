@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_addon_data : b_std_right.kenworth.t680_2022.rearstep
+{
+	name: "@@rearstep_right@@"
+	price: 420
+	unlock: 0
+	icon: "truck/kenworth_t680_2022/accessory/rearstep/standard_right"
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/rearstep/standard_right.pmd"
+	suitable_for[]: "b_l220alusk.kenworth.t680_2022.tank"
+	suitable_for[]: "b_m200alusk.kenworth.t680_2022.tank"
+}
+}

@@ -1,0 +1,22 @@
+SiiNunit
+{
+accessory_addon_data : b_stock_lng.volvo.vnl2018.sideskrt_bar
+{
+	name: "@@sideskrt_bar_standard@@"
+	price: 1500
+	unlock: 8
+	icon: "truck/volvo_vnl2018/accessory/sideskrt_bar/stock_860"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideskrt_bar/stock_860.pmd"
+	suitable_for[]: "b_bs_l225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_bs_l275c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_l225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_l275c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_exg_l225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_exg_l275c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_l225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_l275c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_chg_l225c.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_chg_l275c.volvo.vnl2018.sideskirt"
+}
+}

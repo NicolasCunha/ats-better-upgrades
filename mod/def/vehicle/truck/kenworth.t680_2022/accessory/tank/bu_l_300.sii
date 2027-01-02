@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_tank_data : bu_l_300.kenworth.t680_2022.tank
+{
+	name: "@@tank_aluminium_300gal@@"
+	price: 2100
+	unlock: 18
+	icon: "truck/kenworth_t680_2022/accessory/tank/long_260_aluminum_sideskirt"
+	part_type: factory
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/tank/long_260_aluminum_sideskirt.pmd"
+	fuel_tank_size: 1135.6
+	suitable_for[]: "s76_l_pnt.kenworth.t680_2022.sideskirt"
+	suitable_for[]: "s76_s_pnt.kenworth.t680_2022.sideskirt"
+	suitable_for[]: "b_s76_l_pnt.kenworth.t680_2022.sideskirt"
+	suitable_for[]: "b_s76_s_pnt.kenworth.t680_2022.sideskirt"
+}
+}

@@ -1,0 +1,24 @@
+SiiNunit
+{
+accessory_addon_data : b_shr93_ucs.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_chromed_tank_steps@@"
+	price: 3720
+	unlock: 9
+	icon: "mack_anthem/sdskrt_uncvrd_rtnk_stp"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_3_7_1.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_3_7_1.pmc"
+	suitable_for[]: "bu_64s93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64s93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64s93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62s93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62s93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62s93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl93_3.mack.anthem.chassis"
+	suitable_for[]: "bu_42s93_1.mack.anthem.chassis"
+	suitable_for[]: "bu_42s93_2.mack.anthem.chassis"
+	suitable_for[]: "bu_42s93_3.mack.anthem.chassis"
+}
+}

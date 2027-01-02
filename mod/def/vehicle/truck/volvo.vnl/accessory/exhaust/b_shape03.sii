@@ -1,0 +1,35 @@
+SiiNunit
+{
+accessory_addon_data : b_shape03.volvo.vnl.exhaust
+{
+	name: "@@exhaust_scr@@"
+	price: 3760
+	unlock: 0
+	icon: "volvo_vnl/exhaust03"
+	exterior_model: "/vehicle/truck/upgrade/exhaust/volvo_vnl/exhaust03.pmd"
+	suitable_for[]: "bu_l_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_l62_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l62_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l62_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_l62m_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l62m_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l62m_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_l84_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l84_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l84_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_l2_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l2_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l2_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_l262_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l262_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l262_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_l262m_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l262m_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l262m_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_l284_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_l284_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_l284_3.volvo.vnl.chassis"
+}
+}

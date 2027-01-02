@@ -1,0 +1,66 @@
+SiiNunit
+{
+accessory_chassis_data : bu_84l125b_2.westernstar.49x.chassis
+{
+	name: "@@chassis_long_8x4_sba_midlift_250gal@@ Stage 2"
+	price: 61200
+	unlock: 30
+	info[]: "8x4 SBA @@midlift@@"
+	info[]: "125/125 @@gal@@"
+	icon: "truck/westernstar_49x/chassis/icon_8x4_125lng_sb"
+	part_type: factory
+	model: "/vehicle/truck/westernstar_49x/chassis/chs_8x4l_jost_sb.pmd"
+	collision: "/vehicle/truck/westernstar_49x/chassis/chs_8x4l_jost_sb.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/westernstar_49x/ui_shadow_8x6_lsb.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/westernstar_49x/ui_shadow/ui_shadow_8x6_lsb.pmd"
+	tank_size: 947
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	liftable_axle[]: false
+	liftable_axle[]: true
+	liftable_axle[]: false
+	liftable_axle[]: false
+	kerb_weight[]: 4890
+	kerb_weight[]: 1627
+	kerb_weight[]: 2027
+	kerb_weight[]: 2027
+	defaults[]: "/def/vehicle/truck/westernstar.49x/cabin/s72_sb.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/bumper/b_stock_sb.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/f_light_chs/stock_sb.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/hood/b_stock_sb.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/sideskirt/b_lng125alsb.sii"
+	conflict_with[]: "day.westernstar.49x.cabin"
+	conflict_with[]: "daysb.westernstar.49x.cabin"
+	conflict_with[]: "s48.westernstar.49x.cabin"
+	conflict_with[]: "s48sb.westernstar.49x.cabin"
+	conflict_with[]: "s72.westernstar.49x.cabin"
+	air_resistance: 2.6
+	sway_bar_stiffness: 1.4
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+@include "/def/vehicle/truck/westernstar.49x/chassis/sound.sui"
+}
+}

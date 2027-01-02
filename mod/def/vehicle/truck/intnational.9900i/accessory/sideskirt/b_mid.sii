@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : b_mid.intnational.9900i.sideskirt
+{
+	name: "@@sideskirt_chromed@@"
+	price: 1550
+	unlock: 0
+	icon: "international_9900i/sskirt_l_base"
+	part_type: factory
+	exterior_model: "/vehicle/truck/intnational_9900i/accessory/sideskirt/sskirt_m_base.pmd"
+	suitable_for[]: "bu_64m_1.intnational.9900i.chassis"
+	suitable_for[]: "bu_64m_2.intnational.9900i.chassis"
+	suitable_for[]: "bu_64m_3.intnational.9900i.chassis"
+}
+}

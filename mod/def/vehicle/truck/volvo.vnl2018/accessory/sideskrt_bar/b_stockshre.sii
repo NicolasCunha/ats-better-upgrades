@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : b_stockshre.volvo.vnl2018.sideskrt_bar
+{
+	name: "@@sideskrt_bar_standard_extended@@"
+	price: 1200
+	unlock: 8
+	icon: "truck/volvo_vnl2018/accessory/sideskrt_bar/extended_day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideskrt_bar/extended_day.pmd"
+	suitable_for[]: "b_bs_s125ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_bs_s175ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s125ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s175ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s125ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s175ce.volvo.vnl2018.sideskirt"
+}
+}

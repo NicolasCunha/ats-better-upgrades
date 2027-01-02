@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : b_base_day.westernstar.5700xe.sideskirt
+{
+	name: "@@sideskirt_duty@@"
+	price: 1330
+	unlock: 0
+	icon: "westernstar_5700xe/sskirt_bday"
+	exterior_model: "/vehicle/truck/westernstar_5700xe/accessory/sideskirt/base_day.pmd"
+	suitable_for[]: "bu_62s_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62s_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62s_3.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_3.westernstar.5700xe.chassis"
+	defaults[]: "/def/vehicle/truck/westernstar.5700xe/accessory/f_fender/b_stock.sii"
+}
+}

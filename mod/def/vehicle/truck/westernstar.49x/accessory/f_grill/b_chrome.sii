@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_chrome.westernstar.49x.f_grill
+{
+	name: "@@f_grill_standard@@"
+	price: 3310
+	unlock: 9
+	icon: "truck/westernstar_49x/accessory/f_grill/chrmc"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/f_grill/chrmc.pmd"
+	suitable_for[]: "b_for_log.westernstar.49x.bumper"
+	suitable_for[]: "b_pnt_log.westernstar.49x.bumper"
+	suitable_for[]: "b_stck_log.westernstar.49x.bumper"
+	suitable_for[]: "b_for_log_sb.westernstar.49x.bumper"
+	suitable_for[]: "b_for2logsb.westernstar.49x.bumper"
+	suitable_for[]: "b_pnt_log_sb.westernstar.49x.bumper"
+	suitable_for[]: "b_pnt2logsb.westernstar.49x.bumper"
+	suitable_for[]: "b_stcklogsb.westernstar.49x.bumper"
+	suitable_for[]: "b_stck2logsb.westernstar.49x.bumper"
+}
+}

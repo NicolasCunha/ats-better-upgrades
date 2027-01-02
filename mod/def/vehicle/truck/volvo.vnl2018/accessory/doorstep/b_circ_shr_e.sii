@@ -1,0 +1,18 @@
+SiiNunit
+{
+accessory_addon_data : b_circ_shr_e.volvo.vnl2018.doorstep
+{
+	name: "@@doorstep_circular@@"
+	price: 180
+	unlock: 4
+	icon: "truck/volvo_vnl2018/accessory/doorstep/circular_day"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/doorstep/extnd_circular_day.pmd"
+	suitable_for[]: "b_bs_s125ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_bs_s175ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s125ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ex_s175ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s125ce.volvo.vnl2018.sideskirt"
+	suitable_for[]: "b_ch_s175ce.volvo.vnl2018.sideskirt"
+}
+}

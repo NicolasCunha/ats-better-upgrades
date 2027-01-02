@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_data : b_plastic.westernstar.57x.doorstep
+{
+	name: "@@doorstep_standard@@"
+	price: 150
+	unlock: 0
+	icon: "truck/westernstar_57x/accessory/doorstep/plastic"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/doorstep/plastic.pmd"
+	suitable_for[]: "b_lng20_pl.westernstar.57x.sideskirt"
+	suitable_for[]: "b_lng20_pt.westernstar.57x.sideskirt"
+	suitable_for[]: "b_lng24_pl.westernstar.57x.sideskirt"
+	suitable_for[]: "b_lng24_pt.westernstar.57x.sideskirt"
+	suitable_for[]: "b_lng_hlf_pl.westernstar.57x.sideskirt"
+	suitable_for[]: "b_lng_hlf_pt.westernstar.57x.sideskirt"
+	suitable_for[]: "b_shr_pl.westernstar.57x.sideskirt"
+	suitable_for[]: "b_shr_pt.westernstar.57x.sideskirt"
+}
+}

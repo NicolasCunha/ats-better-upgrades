@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_exg_l275c.volvo.vnl2018.sideskirt
+{
+	name: "@@sideskirt_exclusive_globetrotter@@"
+	price: 4880
+	unlock: 8
+	icon: "truck/volvo_vnl2018/accessory/sideskirt/globe_exc_860_wht"
+	part_type: factory
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/sideskirt/globe_exc_860.pmd"
+	look: white
+	suitable_for[]: "b_alu275lng.volvo.vnl2018.tank"
+	suitable_for[]: "b_chr275lng.volvo.vnl2018.tank"
+	defaults[]: "/def/vehicle/truck/volvo.vnl2018/accessory/doorstep/b_stock_lng.sii"
+	overrides[]: "/def/vehicle/truck/volvo.vnl2018/accessory/sideskrt_hld/long_275_circular.sii"
+}
+}

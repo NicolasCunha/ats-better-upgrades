@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_s82.westernstar.5700xe.sideflares
+{
+	name: "@@sideflares_chromed@@"
+	price: 500
+	unlock: 12
+	icon: "westernstar_5700xe/sflares_stock"
+	exterior_model: "/vehicle/truck/westernstar_5700xe/accessory/sideflares/s82.pmd"
+	suitable_for[]: "bu_62l_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62l_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62l_3.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64l_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64l_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64l_3.westernstar.5700xe.chassis"
+}
+}

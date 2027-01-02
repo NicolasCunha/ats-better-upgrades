@@ -1,0 +1,24 @@
+SiiNunit
+{
+accessory_addon_data : b_shr72_uc.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_chromed_tank@@"
+	price: 2940
+	unlock: 4
+	icon: "mack_anthem/sdskrt_uncvrd_rtnk"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_3_3_1.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_3_3_1.pmc"
+	suitable_for[]: "bu_64s72_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64s72_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64s72_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62s72_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62s72_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62s72_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl72_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl72_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62sl72_3.mack.anthem.chassis"
+	suitable_for[]: "bu_42s72_1.mack.anthem.chassis"
+	suitable_for[]: "bu_42s72_2.mack.anthem.chassis"
+	suitable_for[]: "bu_42s72_3.mack.anthem.chassis"
+}
+}

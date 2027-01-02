@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_shr100_ch.westernstar.49x.sideskirt
+{
+	name: "@@sideskirt_chromed@@"
+	price: 4080
+	unlock: 8
+	icon: "truck/westernstar_49x/accessory/sideskirt/chrmc100day"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/sideskirt/chrmc100day.pmd"
+	suitable_for[]: "bu_62s100_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_62s100_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_62s100_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_64s100_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_64s100_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_64s100_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_86s100_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_86s100_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_86s100_3.westernstar.49x.chassis"
+}
+}

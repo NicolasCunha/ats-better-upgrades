@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_mid_aero.freightliner.cascadia2019.sideskrt_bar
+{
+	name: "@@sideskrt_bar_aero@@"
+	price: 1200
+	unlock: 8
+	icon: "truck/freightliner_cascadia2019/accessory/sideskrt_bar/sl48_aero"
+	part_type: factory
+	exterior_model: "/vehicle/truck/freightliner_cascadia2019/accessory/sideskrt_bar/sl48_aero.pmd"
+	suitable_for[]: "b_mid220pta.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid220pla.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid200pta.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid200pla.freightliner.cascadia2019.sideskirt"
+}
+}

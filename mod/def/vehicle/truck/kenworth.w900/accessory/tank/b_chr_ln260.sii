@@ -1,0 +1,29 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_chr_ln260.kenworth.w900.tank
+{
+	name: "@@tank_chromed_260gal@@"
+	price: 1730
+	unlock: 17
+	icon: "truck/kenworth_w900/accessory/tank/chrome_260"
+	exterior_model: "/vehicle/truck/kenworth_w900/accessory/tank/chrome_260.pmd"
+	coll: "/vehicle/truck/kenworth_w900/accessory/tank/chrome_260.pmc"
+	fuel_tank_size: 984.3
+	suitable_for[]: "bu_64l_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_64l_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_64l_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_62l_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_62l_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_62l_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_62lml_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_62lml_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_62lml_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_84lml_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_84lml_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_84lml_3.kenworth.w900.chassis"
+	suitable_for[]: "bu_86l_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_86l_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_86l_3.kenworth.w900.chassis"
+	defaults[]: "/def/vehicle/truck/kenworth.w900/accessory/doorstep/b_chr_235b.sii"
+}
+}

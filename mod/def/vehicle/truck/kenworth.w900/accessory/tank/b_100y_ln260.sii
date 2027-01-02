@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_100y_ln260.kenworth.w900.tank
+{
+	name: "@@tank_chromed_260gal@@"
+	price: 1730
+	unlock: 17
+	icon: "truck/kenworth_w900/accessory/tank/chrome_plated_260"
+	exterior_model: "/vehicle/truck/kenworth_w900/accessory/tank/chrome_plated_260.pmd"
+	coll: "/vehicle/truck/kenworth_w900/accessory/tank/chrome_plated_260.pmc"
+	variant: default
+	look: red_chassis
+	fuel_tank_size: 984.3
+	suitable_for[]: "bu_64l100y_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_64l100y_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_64l100y_3.kenworth.w900.chassis"
+	defaults[]: "/def/vehicle/truck/kenworth.w900/accessory/doorstep/b_chr_235b.sii"
+}
+}

@@ -1,0 +1,57 @@
+SiiNunit
+{
+accessory_chassis_data : bu_86m_3.kenworth.w900.chassis
+{
+	name: "@@chassis_medium_8x6@@ Stage 3"
+	price: 74800
+	unlock: 33
+	info[]: "8x6"
+	icon: "truck/kenworth_w900/chassis/mid_8x6"
+	part_type: factory
+	model: "/vehicle/truck/kenworth_w900/chassis/mid_8x6.pmd"
+	collision: "/vehicle/truck/kenworth_w900/chassis/mid_8x6.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/kenworth_w900/fakeshadow_mid_8x.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/kenworth_w900/ui_shadow/ui_shadow_mid_8x.pmd"
+	tank_size: 833
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	powered_axle[]: true
+	kerb_weight[]: 4682
+	kerb_weight[]: 2027
+	kerb_weight[]: 2027
+	kerb_weight[]: 2027
+	defaults[]: "/def/vehicle/truck/kenworth.w900/cabin/s72.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.w900/accessory/tank/b_alu_md235.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.w900/accessory/trlr_cables/b_stock.sii"
+	conflict_with[]: "day.kenworth.w900.cabin"
+	conflict_with[]: "s86.kenworth.w900.cabin"
+	lamp_setup: "/def/vehicle/truck/kenworth.w900/lamp_setup.sii"
+	air_resistance: 2.4
+	sway_bar_stiffness: 1.6
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	suspension_damping_factor[]: 1.3
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+	brake_rotor_diameter[]: 0.45
+@include "/def/vehicle/truck/kenworth.w900/chassis/sound.sui"
+}
+}

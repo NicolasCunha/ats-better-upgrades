@@ -1,0 +1,48 @@
+SiiNunit
+{
+accessory_addon_data : b_aero.peterbilt.579.mudflaps
+{
+	name: "@@mudflap_flowbelow@@"
+	price: 320
+	unlock: 9
+	icon: "fb_aero_black"
+	part_type: licensed
+	exterior_model: "/vehicle/truck/upgrade/mudflaps/peterbilt_579/aero.pmd"
+	suitable_for[]: "bu_l_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62m_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62m_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l62m_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l2_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l2_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l2_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262m_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262m_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_l262m_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_s_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_s_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_s_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_s62_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_s62_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_s62_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_s62m_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_s62m_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_s62m_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_s2_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_s2_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_s2_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_s262_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_s262_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_s262_3.peterbilt.579.chassis"
+	suitable_for[]: "bu_s262m_1.peterbilt.579.chassis"
+	suitable_for[]: "bu_s262m_2.peterbilt.579.chassis"
+	suitable_for[]: "bu_s262m_3.peterbilt.579.chassis"
+}
+}

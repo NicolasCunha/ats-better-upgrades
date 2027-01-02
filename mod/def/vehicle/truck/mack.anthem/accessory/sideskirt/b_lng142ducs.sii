@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_lng142ducs.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_chromed_tank_d_shape_steps@@"
+	price: 5770
+	unlock: 26
+	icon: "mack_anthem/sdskrt_uncvrd_dtnk_stp"
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_8_1.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_8_1.pmc"
+	suitable_for[]: "bu_64l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_3.mack.anthem.chassis"
+}
+}

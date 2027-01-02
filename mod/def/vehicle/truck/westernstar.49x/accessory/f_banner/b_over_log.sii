@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_data : b_over_log.westernstar.49x.f_banner
+{
+	name: "@@banner_oversize_load@@"
+	price: 50
+	unlock: 0
+	icon: "sign_os/sign_os"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/f_banner/logger.pmd"
+	suitable_for[]: "b_for_log.westernstar.49x.bumper"
+	suitable_for[]: "b_pnt_log.westernstar.49x.bumper"
+	suitable_for[]: "b_stck_log.westernstar.49x.bumper"
+}
+}

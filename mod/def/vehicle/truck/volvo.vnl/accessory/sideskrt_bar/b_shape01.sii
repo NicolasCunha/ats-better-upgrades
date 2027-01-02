@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_addon_data : b_shape01.volvo.vnl.sideskrt_bar
+{
+	name: "@@sideskrt_bar_basic@@"
+	price: 100
+	unlock: 0
+	icon: "volvo_vnl/s_bar07"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/upgrade/sideskrt_bar/volvo_vnl/stripe01_short.pmd"
+	suitable_for[]: "b_shape01.volvo.vnl.sideskirt"
+}
+}

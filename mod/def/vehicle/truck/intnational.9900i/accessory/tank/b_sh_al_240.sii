@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_sh_al_240.intnational.9900i.tank
+{
+	name: "@@tank_aluminium_240gal@@"
+	price: 1310
+	unlock: 10
+	icon: "international_9900i/short_alu_240"
+	part_type: factory
+	exterior_model: "/vehicle/truck/intnational_9900i/accessory/tank/short_alu_240.pmd"
+	fuel_tank_size: 908.5
+	suitable_for[]: "bu_64s_1.intnational.9900i.chassis"
+	suitable_for[]: "bu_64s_2.intnational.9900i.chassis"
+	suitable_for[]: "bu_64s_3.intnational.9900i.chassis"
+}
+}

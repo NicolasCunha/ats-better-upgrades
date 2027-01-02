@@ -1,0 +1,20 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_lngalu200.westernstar.57x.tank
+{
+	name: "@@tank_aluminium_200gal@@"
+	price: 1310
+	unlock: 10
+	icon: "truck/westernstar_57x/accessory/tank/sl72_mid_tanks_alu"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/tank/sl72_mid_tanks_alu.pmd"
+	fuel_tank_size: 757.1
+	defaults[]: "/def/vehicle/truck/westernstar.57x/accessory/sideskirt/b_lng_fnd_pt.sii"
+	suitable_for[]: "bu_62l_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_62l_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_62l_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_3.westernstar.57x.chassis"
+}
+}

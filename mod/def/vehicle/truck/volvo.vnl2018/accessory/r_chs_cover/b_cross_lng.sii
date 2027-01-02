@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_cross_lng.volvo.vnl2018.r_chs_cover
+{
+	name: "@@r_chs_cover_cross@@"
+	price: 1200
+	unlock: 9
+	icon: "truck/volvo_vnl2018/accessory/r_chs_cover/crosspattern_day"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/volvo_vnl2018/accessory/r_chs_cover/crosspattern_860.pmd"
+	suitable_for[]: "bu_62l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62l_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_62ll_3.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_1.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_2.volvo.vnl2018.chassis"
+	suitable_for[]: "bu_64l_3.volvo.vnl2018.chassis"
+}
+}

@@ -1,0 +1,14 @@
+SiiNunit
+{
+accessory_addon_data : b_shape06.kenworth.t680.sideskirt
+{
+	name: "@@sideskirt_standard_sideskirts@@"
+	price: 4860
+	unlock: 4
+	icon: "kenworth_t680/sideskirt_01"
+	exterior_model: "/vehicle/truck/upgrade/sideskirt/kenworth_t680/sideskirt06.pmd"
+	suitable_for[]: "bu_s242_1.kenworth.t680.chassis"
+	suitable_for[]: "bu_s242_2.kenworth.t680.chassis"
+	suitable_for[]: "bu_s242_3.kenworth.t680.chassis"
+}
+}

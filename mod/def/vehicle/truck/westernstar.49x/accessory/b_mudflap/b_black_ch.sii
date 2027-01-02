@@ -1,0 +1,16 @@
+SiiNunit
+{
+accessory_addon_data : b_black_ch.westernstar.49x.b_mudflap
+{
+	name: "@@mudflap_black_exclusive@@"
+	price: 150
+	unlock: 9
+	icon: "truck/westernstar_49x/accessory/b_mudflap/chrmc_sf"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/b_mudflap/chrmc_sf.pmd"
+	look: Default
+	suitable_for[]: "b_for_log.westernstar.49x.bumper"
+	suitable_for[]: "b_pnt_log.westernstar.49x.bumper"
+	suitable_for[]: "b_stck_log.westernstar.49x.bumper"
+}
+}

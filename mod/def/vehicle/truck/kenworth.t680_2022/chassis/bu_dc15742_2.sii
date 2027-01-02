@@ -1,0 +1,48 @@
+SiiNunit
+{
+accessory_chassis_data : bu_dc15742_2.kenworth.t680_2022.chassis
+{
+	name: "@@chassis_4x2_157in_mx_optimized@@ Stage 2"
+	price: 29200
+	unlock: 16
+	info[]: "4x2"
+	icon: "truck/kenworth_t680_2022/chassis/dc_157_4x2"
+	part_type: factory
+	model: "/vehicle/truck/kenworth_t680_2022/chassis/dc_157_4x2.pmd"
+	collision: "/vehicle/truck/kenworth_t680_2022/chassis/dc_157_4x2.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/kenworth_t680_2022/shadow_dc_157_4x2.tobj"
+	extended_shadow_intensity: 1.5
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/kenworth_t680_2022/ui_shadow/dc_157_4x2.pmd"
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	kerb_weight[]: 4366
+	kerb_weight[]: 1805
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/bumper/standard_plastic_fog.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/cabin/day.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/f_light_chs/halogen.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/hood/b_short.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/r_bumper/standard_led.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/sideskirt/b_day_s_pnt.sii"
+	suitable_for[]: "day.kenworth.t680_2022.cabin"
+	lamp_setup: "/def/vehicle/truck/kenworth.t680_2022/lamp_setup.sii"
+	air_resistance: 2.6
+	sway_bar_stiffness: 1.4
+	suspension_damping_factor[]: 1.2
+	suspension_damping_factor[]: 1.2
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.43
+	brake_rotor_diameter[]: 0.43
+	conflict_with[]: "s52m.kenworth.t680_2022.cabin"
+	conflict_with[]: "s76h.kenworth.t680_2022.cabin"
+@include "/def/vehicle/truck/kenworth.t680_2022/chassis/sound.sui"
+}
+}

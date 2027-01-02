@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_ch_200.westernstar.5700xe.tank
+{
+	name: "@@tank_chromed_200gal@@"
+	price: 1160
+	unlock: 7
+	icon: "westernstar_5700xe/tnk_chrome_200"
+	exterior_model: "/vehicle/truck/westernstar_5700xe/accessory/tank/chrome_200.pmd"
+	fuel_tank_size: 757.1
+	adblue_tank_size: 49
+	suitable_for[]: "bu_62s_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62s_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_62s_3.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_1.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_2.westernstar.5700xe.chassis"
+	suitable_for[]: "bu_64s_3.westernstar.5700xe.chassis"
+}
+}

@@ -1,0 +1,22 @@
+SiiNunit
+{
+accessory_addon_data : b_lng142_pcs.mack.anthem.sideskirt
+{
+	name: "@@sideskirt_painted_chromed_steps@@"
+	price: 5640
+	unlock: 25
+	icon: "mack_anthem/sdskrt_cvrd_chrm_rtnk_stp"
+	part_type: factory
+	exterior_model: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_5_4.pmd"
+	coll: "/vehicle/truck/mack_anthem/accessory/sideskirt/sideskirt_1_5_4.pmc"
+	suitable_for[]: "bu_64l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_64l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62l142_3.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_1.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_2.mack.anthem.chassis"
+	suitable_for[]: "bu_62ll142_3.mack.anthem.chassis"
+}
+}

@@ -1,0 +1,19 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_ln_ch_240.intnational.9900i.tank
+{
+	name: "@@tank_chromed_240gal@@"
+	price: 1410
+	unlock: 12
+	icon: "international_9900i/long_chrome_240"
+	part_type: factory
+	exterior_model: "/vehicle/truck/intnational_9900i/accessory/tank/long_chrome_240.pmd"
+	fuel_tank_size: 908.5
+	suitable_for[]: "bu_64m_1.intnational.9900i.chassis"
+	suitable_for[]: "bu_64m_2.intnational.9900i.chassis"
+	suitable_for[]: "bu_64m_3.intnational.9900i.chassis"
+	suitable_for[]: "bu_64l_1.intnational.9900i.chassis"
+	suitable_for[]: "bu_64l_2.intnational.9900i.chassis"
+	suitable_for[]: "bu_64l_3.intnational.9900i.chassis"
+}
+}

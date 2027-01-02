@@ -8,13 +8,24 @@ import json
 import re
 import shutil
 import zipfile
+import zlib
+from collections import Counter
 from pathlib import Path
 
-from trucks import international_lt, volvo_vnl2025
+from trucks import (
+    freightliner_cascadia2019, freightliner_cascadia2024, international_9900i, international_lonestar,
+    international_lt, kenworth_t680, kenworth_t680_2022, kenworth_w900, mack_anthem, mack_pinnacle,
+    peterbilt_389, peterbilt_579, volvo_vnl, volvo_vnl2018, volvo_vnl2025, westernstar_49x,
+    westernstar_5700xe, westernstar_57x,
+)
 
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 GAME_VERSION = "1.62.*"
-TRUCKS = [international_lt, volvo_vnl2025]
+TRUCKS = [
+    international_lt, volvo_vnl2025, freightliner_cascadia2019, freightliner_cascadia2024, international_9900i,
+    international_lonestar, kenworth_t680, kenworth_t680_2022, kenworth_w900, mack_anthem, mack_pinnacle,
+    peterbilt_389, peterbilt_579, volvo_vnl, volvo_vnl2018, westernstar_49x, westernstar_5700xe, westernstar_57x,
+]
 
 ROOT = Path(__file__).resolve().parent
 MOD = ROOT / "mod"
@@ -23,10 +34,17 @@ PACKAGE = ROOT / "dist" / "better_upgrades.scs"
 LBFT_TO_NM = 1.35582
 HP_TO_KW = 0.7457
 NM_RPM_PER_HP = 7127  # hp = Nm * rpm / 7127
+MPH_PER_RPM = 39.9 / 336.1355  # com a relação total 1:1 e o pneu de 39,9 polegadas do jogo
 
 # A partir desta potência o motor gira até 2100 rpm e segura a potência até lá.
 HIGH_REV_HP = 900
 HIGH_REV = dict(limit=2100, zero=2400, power_to=2050)
+
+# Chassi com nível de desbloqueio acima disto não é vendido na oficina.
+MAX_LEVEL = 100
+
+# nível do chassi de fábrica -> níveis dos estágios 1, 2 e 3
+STAGE_LEVELS = [(9, (8, 16, 26)), (16, (14, 21, 29)), (23, (24, 28, 32)), (MAX_LEVEL, (27, 30, 33))]
 
 # O jogo usa 3.0 de resistência do ar e freio a tambor em todos os chassis.
 # resistência do ar, peso no eixo dianteiro, barra estabilizadora, amortecimento, disco de freio (m), preço
@@ -103,6 +121,38 @@ def thousands(value):
 # --------------------------------------------------------------- caminhão
 
 
+def auto_chassis(chassis):
+    """Nome curto e níveis dos estágios de cada chassi à venda, a partir das peças de fábrica."""
+    table = {}
+    for ident, part in chassis.items():
+        unlock = int(dict(part["fields"])["unlock"])
+        if unlock > MAX_LEVEL:
+            continue
+        alias = ident.replace("short", "s").replace("long", "l")
+        alias = re.sub("_|x|chs", "", alias.replace("sb", "b").replace("_bl", "b"))
+        table[ident] = (alias, next(levels for top, levels in STAGE_LEVELS if unlock <= top))
+    aliases = [a for a, _ in table.values()]
+    assert len(set(aliases)) == len(aliases), f"nomes curtos repetidos: {sorted(aliases)}"
+    return table
+
+
+def stock_family(label, base, part, suffix=""):
+    """Características de uma família de motor copiadas do motor de fábrica `base`."""
+    f = dict(part["fields"])
+    curve = [tuple(float(x) for x in v.strip("()").split(",")) for k, v in part["fields"] if k == "torque_curve[]"]
+    limit = int(f["rpm_limit"])
+    return dict(
+        label=label, suffix=suffix, base=part["unit"], icon=f["icon"].strip('"'), volume=f["volume"],
+        idle=f["rpm_idle"], neutral=f.get("rpm_limit_neutral"), limit=limit, zero=max(int(curve[-1][0]), limit + 200),
+        peak_from=int(next(r for r, t in curve if t >= 0.99)), power_to=min(limit - 100, 1850),
+        low=f["rpm_range_low_gear"].strip("()"), high=f["rpm_range_high_gear"].strip("()"),
+        power=f["rpm_range_power"].strip("()"), downshift=f["engine_brake_downshift"],
+        brake_range=f.get("rpm_range_engine_brake", "(1400, 2000)").strip("()"),
+        adblue=f.get("adblue_consumption"), include=f["@include"],
+        refs=[[k, v] for k, v in part["fields"] if k in ("overrides[]", "suitable_for[]")],
+    )
+
+
 class Truck:
     """Gera as peças de um caminhão a partir das tabelas e das peças de fábrica."""
 
@@ -112,14 +162,33 @@ class Truck:
         self.dir = f"def/vehicle/truck/{self.name}"
         self.stock = json.loads((ROOT / "trucks" / "stock" / f"{self.name}.json").read_text(encoding="utf-8"))
         self.chassis = {self.short(p): p for p in self.stock["chassis"]}
-        assert set(self.chassis) == set(tables.CHASSIS), "tabela de chassis diferente da do jogo"
+        self.stages = auto_chassis(self.chassis)
+        if hasattr(tables, "CHASSIS"):
+            assert set(self.chassis) == set(tables.CHASSIS), "tabela de chassis diferente da do jogo"
+            self.stages = tables.CHASSIS
         # nome de fábrica -> nomes que ocupam o lugar dele num chassi Stage
-        self.copies = {p["unit"]: [self.copy_name(p)] for p in self.stock["linked"]}
-        names = [n for (n,) in self.copies.values()]
+        self.copies = {self.chassis[i]["unit"]: [f"bu_{alias}_{s}.{self.name}.chassis" for s in STAGES]
+                       for i, (alias, _) in self.stages.items()}
+        self.linked = []
+        self.repeated = {n for n, count in Counter(map(self.copy_name, self.stock["linked"])).items() if count > 1}
+        for part in self.stock["linked"]:
+            if any(k == "suitable_for[]" and v.strip('"') in self.copies for k, v in part["fields"]):
+                self.linked.append(part)
+                self.copies[part["unit"]] = [self.copy_name(part)]
+        names = [n for p in self.linked for n in self.copies[p["unit"]]]
         assert len(set(names)) == len(names), "duas cópias com o mesmo nome"
-        for ident, part in self.chassis.items():
-            self.copies[part["unit"]] = [f"bu_{tables.CHASSIS[ident][0]}_{s}.{self.name}.chassis" for s in STAGES]
-        self.copy_files = {p["file"]: self.copy_path(p) for p in self.stock["linked"]}
+        self.copy_files = {p["file"]: self.copy_path(p) for p in self.linked}
+        self.families = {}
+        for fam_id, fam in tables.FAMILIES.items():
+            if isinstance(fam, tuple):
+                fam = stock_family(*fam[:2], self.find("engines", fam[1]), *fam[2:])
+            else:
+                fam = dict(fam, include=f"/{self.dir}/engine/{fam['sound']}", brake_range="1400, 2000",
+                           refs=[["overrides[]", f'"/{self.dir}/accessory/badge/{fam["badge"]}.sii"']])
+            self.families[fam_id] = fam
+
+    def find(self, group, ident):
+        return next(p for p in self.stock[group] if self.short(p) == ident)
 
     @staticmethod
     def short(part):
@@ -129,7 +198,10 @@ class Truck:
         ident, rest = part["unit"].split(".", 1)
         if len(ident) > 10:
             ident = ident.replace("_", "")
-        return f"b_{ident[:10]}.{rest}"
+        name = f"b_{ident[:10]}.{rest}"
+        if name in getattr(self, "repeated", ()):
+            name = f"b_{ident[:5]}{zlib.crc32(part['unit'].encode()) % 10**5:05d}.{rest}"
+        return name
 
     def copy_path(self, part):
         ident = self.copy_name(part).split(".")[0]
@@ -153,8 +225,14 @@ class Truck:
                 out.append([key, value])
         return out
 
+    def with_stages(self, fields):
+        """Mantém os chassis de fábrica de uma peça e acrescenta os Stage."""
+        return fields + self.for_stages([f for f in fields if f[0] == "suitable_for[]" and f[1].strip('"') in self.copies])
+
     def engine(self, fam_id, hp, lbft, price, level, brake, consumption):
-        fam = dict(self.t.FAMILIES[fam_id], **(HIGH_REV if hp >= HIGH_REV_HP else {}))
+        fam = dict(self.families[fam_id])
+        if hp >= HIGH_REV_HP:
+            fam.update({k: max(v, fam[k]) for k, v in HIGH_REV.items()})
         nm = round(lbft * LBFT_TO_NM)
         ident = f"bu_{fam_id}_{hp}"
         body = [
@@ -173,43 +251,48 @@ class Truck:
             "",
             f"rpm_idle: {fam['idle']}",
             f"rpm_limit: {fam['limit']}",
-            f"rpm_limit_neutral: {fam['neutral']}",
+            *([f"rpm_limit_neutral: {fam['neutral']}"] if fam["neutral"] else []),
             f"rpm_range_low_gear: ({fam['low']})",
             f"rpm_range_high_gear: ({fam['high']})",
             f"rpm_range_power: ({fam['power']})",
-            "rpm_range_engine_brake: (1400, 2000)",
+            f"rpm_range_engine_brake: ({fam['brake_range']})",
             "",
             f"engine_brake: {brake}",
             f"engine_brake_downshift: {fam['downshift']}",
             "engine_brake_positions: 3",
             "",
             f"consumption_coef: {consumption}",
-            f"adblue_consumption: {fam['adblue']}",
-            "no_adblue_power_limit: 0.6",
+            *([f"adblue_consumption: {fam['adblue']}", "no_adblue_power_limit: 0.6"] if fam["adblue"] else []),
             "",
-            f'@include "/{self.dir}/engine/{fam["sound"]}"',
+            f'@include "{fam["include"]}"',
             "",
-            f'overrides[]: "/{self.dir}/accessory/badge/{fam["badge"]}.sii"',
+            *fields_body(self.with_stages(fam["refs"])),
         ]
         return f"{self.dir}/engine/{ident}.sii", unit("accessory_engine_data", f"{ident}.{self.name}.engine", body)
 
     def transmission(self, ident, base, diff, shift, price, level):
-        part = next(p for p in self.stock["transmissions"] if self.short(p) == base)
+        part = self.find("transmissions", base)
         name = dict(part["fields"])["name"].strip('"')
         fields = replaced(part["fields"], name=f'"{name} {diff}"', price=price, unlock=level, differential_ratio=diff)
         fields.append(["shift_time", shift])
+        # Velocidade na última marcha a 2000 rpm: é o teto do câmbio, qualquer que seja o motor.
+        last = min(float(v) for k, v in part["fields"] if k.startswith("ratios_forward"))
+        fields.append(["info[]", f'"{2000 * MPH_PER_RPM / (diff * last):.0f} mph @ 2@@dg@@000 @@rpm@@"'])
+        # Câmbio restrito a certos motores aceita também as versões do mod desses motores.
+        suited = {v.strip('"') for k, v in fields if k == "suitable_for[]"}
+        fields += [["suitable_for[]", f'"bu_{e[0]}_{e[1]}.{self.name}.engine"'] for e in self.t.ENGINES
+                   if self.families[e[0]].get("base") in suited]
         return self.path(part, ident), unit(part["cls"], f"{ident}.{self.name}.transmission", fields_body(fields))
 
     def tank(self, ident, base, key, litres, price, level):
         part = next(p for p in self.stock["linked"] if p["unit"] == f"{base}.{self.name}.tank")
         fields = replaced(part["fields"], name=f'"@@{key}@@"', price=price, unlock=level, fuel_tank_size=litres)
-        stock_chassis = [f for f in fields if f[0] == "suitable_for[]"]
-        fields = fields + [f for f in self.for_stages(stock_chassis)]
+        fields = self.with_stages(fields)
         return self.path(part, ident), unit(part["cls"], f"{ident}.{self.name}.tank", fields_body(fields))
 
     def stage(self, chassis, stage):
         part = self.chassis[chassis]
-        alias, levels = self.t.CHASSIS[chassis]
+        alias, levels = self.stages[chassis]
         air, weight, sway, damping, rotor, price_factor = STAGES[stage]
         ident = f"bu_{alias}_{stage}"
         stock = dict(part["fields"])
@@ -232,13 +315,18 @@ class Truck:
         return dict([self.engine(*e) for e in self.t.ENGINES]
                     + [self.transmission(*t) for t in self.t.TRANSMISSIONS]
                     + [self.tank(*t) for t in self.t.TANKS]
-                    + [self.stage(c, s) for c in self.chassis for s in STAGES])
+                    + [self.stage(c, s) for c in self.stages for s in STAGES])
 
     def linked_copies(self):
         """O jogo liga saias, tanques etc. ao nome exato do chassi, então os Stage precisam de cópias."""
         return {self.copy_files[p["file"]].lstrip("/"):
                 unit(p["cls"], self.copies[p["unit"]][0], fields_body(self.for_stages(p["fields"])), p["tail"])
-                for p in self.stock["linked"]}
+                for p in self.linked}
+
+    def cabins(self):
+        """Cabines presas a certos chassis: o arquivo do jogo é substituído por ele mesmo mais os chassis Stage."""
+        return {p["file"].lstrip("/"): unit(p["cls"], p["unit"], fields_body(self.with_stages(p["fields"])), p["tail"])
+                for p in self.stock["cabins"]}
 
 
 # ------------------------------------------------------------------- mod
@@ -281,7 +369,7 @@ def package_files():
         gaps = set(range(1, max(covered) + 1)) - covered
         assert not gaps, f"{truck.name}: níveis sem peça nova: {sorted(gaps)}"
         levels |= covered
-        for new in (upgrades, truck.linked_copies()):
+        for new in (upgrades, truck.linked_copies(), truck.cabins()):
             assert not files.keys() & new.keys(), "dois arquivos no mesmo caminho"
             files.update(new)
     # Níveis em que o jogo avisa que há peças novas na oficina.

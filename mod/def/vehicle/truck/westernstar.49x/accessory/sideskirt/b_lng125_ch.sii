@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_lng125_ch.westernstar.49x.sideskirt
+{
+	name: "@@sideskirt_chromed@@"
+	price: 4860
+	unlock: 24
+	icon: "truck/westernstar_49x/accessory/sideskirt/chrmc125lng"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/sideskirt/chrmc125lng.pmd"
+	suitable_for[]: "bu_62l125_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_62l125_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_62l125_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_64l125_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_64l125_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_64l125_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_84l125_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_84l125_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_84l125_3.westernstar.49x.chassis"
+}
+}

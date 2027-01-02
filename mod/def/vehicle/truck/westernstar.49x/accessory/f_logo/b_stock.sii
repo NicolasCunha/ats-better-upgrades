@@ -1,0 +1,9 @@
+SiiNunit
+{
+accessory_addon_data : b_stock.westernstar.49x.f_logo
+{
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/f_logo/stock.pmd"
+	suitable_for[]: "b_stock.westernstar.49x.hood"
+	suitable_for[]: "b_stock_sb.westernstar.49x.hood"
+}
+}

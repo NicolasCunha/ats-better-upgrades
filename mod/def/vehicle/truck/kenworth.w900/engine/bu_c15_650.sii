@@ -1,0 +1,45 @@
+SiiNunit
+{
+accessory_engine_data : bu_c15_650.kenworth.w900.engine
+{
+	name: "Caterpillar C15 650"
+	price: 58500
+	unlock: 18
+	info[]: "650 @@hp@@ (485@@kw@@)"
+	info[]: "2@@dg@@200 @@lb_ft@@ (2983@@nm@@)"
+	info[]: "1@@dg@@000 @@rpm@@"
+	icon: "engine_cat_c15"
+
+	torque: 2983
+	volume: 15.2
+
+	torque_curve[]: (0, 0.0)
+	torque_curve[]: (500, 0.5)
+	torque_curve[]: (1000, 1.0)
+	torque_curve[]: (1550, 1.0)
+	torque_curve[]: (1650, 0.941)
+	torque_curve[]: (1750, 0.887)
+	torque_curve[]: (1850, 0.839)
+	torque_curve[]: (2100, 0.703)
+	torque_curve[]: (2400, 0.0)
+
+	rpm_idle: 650
+	rpm_limit: 2100
+	rpm_range_low_gear: (800, 1500)
+	rpm_range_high_gear: (1000, 1400)
+	rpm_range_power: (1550, 2100)
+	rpm_range_engine_brake: (1400, 2000)
+
+	engine_brake: 2.1
+	engine_brake_downshift: 0
+	engine_brake_positions: 3
+
+	consumption_coef: 0.96
+	adblue_consumption: 0.0
+	no_adblue_power_limit: 0.6
+
+@include "/def/vehicle/truck/kenworth.w900/engine/sound.sui"
+
+	overrides[]: "/def/vehicle/truck/kenworth.w900/accessory/badge/none.sii"
+}
+}

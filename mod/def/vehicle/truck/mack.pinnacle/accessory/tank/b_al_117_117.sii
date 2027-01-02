@@ -1,0 +1,31 @@
+SiiNunit
+{
+accessory_addon_tank_data : b_al_117_117.mack.pinnacle.tank
+{
+	name: "@@tank_aluminium_234gal@@"
+	price: 1310
+	unlock: 10
+	icon: "mack_pinnacle/alu_117_117"
+	part_type: factory
+	exterior_model: "/vehicle/truck/mack_pinnacle/accessory/tank/alu_117_117.pmd"
+	fuel_tank_size: 885.8
+	suitable_for[]: "bu_62m_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62m_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62m_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ml_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ml_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ml_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64m_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64m_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64m_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62l_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62l_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62l_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ll_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ll_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_62ll_3.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64l_1.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64l_2.mack.pinnacle.chassis"
+	suitable_for[]: "bu_64l_3.mack.pinnacle.chassis"
+}
+}

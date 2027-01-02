@@ -1,0 +1,13 @@
+SiiNunit
+{
+accessory_addon_data : b_shape02.volvo.vnl.sideskrt_bar
+{
+	name: "@@sideskrt_bar_chromed@@"
+	price: 1500
+	unlock: 8
+	icon: "volvo_vnl/s_bar08"
+	part_type: aftermarket
+	exterior_model: "/vehicle/truck/upgrade/sideskrt_bar/volvo_vnl/stripe02_short.pmd"
+	suitable_for[]: "b_shape01.volvo.vnl.sideskirt"
+}
+}

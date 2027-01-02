@@ -1,0 +1,21 @@
+SiiNunit
+{
+accessory_addon_data : b_lng125alsb.westernstar.49x.sideskirt
+{
+	name: "@@sideskirt_aluminium@@"
+	price: 4300
+	unlock: 20
+	icon: "truck/westernstar_49x/accessory/sideskirt/alu125lng_sb"
+	part_type: factory
+	exterior_model: "/vehicle/truck/westernstar_49x/accessory/sideskirt/alu125lng_sb.pmd"
+	suitable_for[]: "bu_62l125b_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_62l125b_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_62l125b_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_64l125b_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_64l125b_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_64l125b_3.westernstar.49x.chassis"
+	suitable_for[]: "bu_84l125b_1.westernstar.49x.chassis"
+	suitable_for[]: "bu_84l125b_2.westernstar.49x.chassis"
+	suitable_for[]: "bu_84l125b_3.westernstar.49x.chassis"
+}
+}

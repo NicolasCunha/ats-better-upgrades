@@ -1,0 +1,17 @@
+SiiNunit
+{
+accessory_addon_data : b_s52_l_pnt.kenworth.t680_2022.sideskirt
+{
+	name: "@@sideskirt_painted@@"
+	price: 4610
+	unlock: 15
+	icon: "truck/kenworth_t680_2022/accessory/sideskirt/s52_paint_long"
+	part_type: factory
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/sideskirt/s52_paint_long.pmd"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/doorstep/long_standard_aluminum.sii"
+	defaults[]: "/def/vehicle/truck/kenworth.t680_2022/accessory/tank/b_m200alusk.sii"
+	suitable_for[]: "bu_5220664_1.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220664_2.kenworth.t680_2022.chassis"
+	suitable_for[]: "bu_5220664_3.kenworth.t680_2022.chassis"
+}
+}

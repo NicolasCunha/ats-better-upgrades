@@ -1,0 +1,43 @@
+SiiNunit
+{
+accessory_addon_data : b_shape02.volvo.vnl.sideskirt
+{
+	name: "@@sideskirt_basic@@"
+	price: 3140
+	unlock: 0
+	icon: "volvo_vnl/sideskirt02"
+	part_type: factory
+	exterior_model: "/vehicle/truck/upgrade/sideskirt/volvo_vnl/sideskirt04_short.pmd"
+	suitable_for[]: "bu_s_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s62_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s62_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s62_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s62m_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s62m_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s62m_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s42_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s42_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s42_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s84_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s84_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s84_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s2_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s2_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s2_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s262_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s262_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s262_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s262m_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s262m_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s262m_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s242_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s242_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s242_3.volvo.vnl.chassis"
+	suitable_for[]: "bu_s284_1.volvo.vnl.chassis"
+	suitable_for[]: "bu_s284_2.volvo.vnl.chassis"
+	suitable_for[]: "bu_s284_3.volvo.vnl.chassis"
+	defaults[]: "/def/vehicle/truck/volvo.vnl/accessory/sideskrt_bar/b_shape04.sii"
+}
+}

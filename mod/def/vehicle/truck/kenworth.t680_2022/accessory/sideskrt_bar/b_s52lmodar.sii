@@ -1,0 +1,12 @@
+SiiNunit
+{
+accessory_addon_data : b_s52lmodar.kenworth.t680_2022.sideskrt_bar
+{
+	name: "@@sideskrt_bar_modern_aero@@"
+	price: 1
+	unlock: 0
+	icon: "truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_modern_aero"
+	exterior_model: "/vehicle/truck/kenworth_t680_2022/accessory/sideskrt_bar/s52_long_modern_aero.pmd"
+	suitable_for[]: "b_s52_l_pnt.kenworth.t680_2022.sideskirt"
+}
+}

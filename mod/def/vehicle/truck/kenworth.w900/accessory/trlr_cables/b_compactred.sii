@@ -1,0 +1,15 @@
+SiiNunit
+{
+accessory_addon_trailer_cables_data : b_compactred.kenworth.w900.trlr_cables
+{
+	exterior_model: "/vehicle/truck/kenworth_w900/accessory/trlr_cables/compact_red.pmd"
+	variant: default
+	look: red_chassis
+	suitable_for[]: "bu_64l100y_1.kenworth.w900.chassis"
+	suitable_for[]: "bu_64l100y_2.kenworth.w900.chassis"
+	suitable_for[]: "bu_64l100y_3.kenworth.w900.chassis"
+@include "/def/vehicle/truck/common_trlr_cables.sui"
+}
+
+@include "/def/vehicle/truck/common_trlr_cables_data.sui"
+}

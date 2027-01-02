@@ -32,6 +32,7 @@ accessory_transmission_data : bu_ulc12_217.volvo.vnl2025.transmission
 	reverse_crawls: 2
 	auto_mode_name: "D"
 	shift_time: 0.5
+	info[]: "140 mph @ 2@@dg@@000 @@rpm@@"
 @include "/def/vehicle/truck/volvo.vnl2025/transmission/sound_ishift.sui"
 }
 }

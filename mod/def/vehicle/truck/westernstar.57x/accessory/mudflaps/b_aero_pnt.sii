@@ -1,0 +1,25 @@
+SiiNunit
+{
+accessory_addon_data : b_aero_pnt.westernstar.57x.mudflaps
+{
+	name: "@@mudflap_flowbelow_painted@@"
+	price: 350
+	unlock: 9
+	icon: "fb_aero_paint"
+	part_type: licensed
+	exterior_model: "/vehicle/truck/westernstar_57x/accessory/mudflaps/aero_paint.pmd"
+	coll: "/vehicle/truck/westernstar_57x/accessory/mudflaps/aero_paint.pmc"
+	suitable_for[]: "bu_62l_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_62l_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_62l_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_62s_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_64l_3.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_1.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_2.westernstar.57x.chassis"
+	suitable_for[]: "bu_64s_3.westernstar.57x.chassis"
+}
+}

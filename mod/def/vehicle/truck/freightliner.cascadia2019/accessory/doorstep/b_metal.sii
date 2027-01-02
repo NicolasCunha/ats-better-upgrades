@@ -1,0 +1,30 @@
+SiiNunit
+{
+accessory_addon_data : b_metal.freightliner.cascadia2019.doorstep
+{
+	name: "@@doorstep_elite@@"
+	price: 520
+	unlock: 9
+	icon: "truck/freightliner_cascadia2019/accessory/doorstep/metal"
+	part_type: factory
+	exterior_model: "/vehicle/truck/freightliner_cascadia2019/accessory/doorstep/metal.pmd"
+	suitable_for[]: "b_shr160_pl.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_shr160_pt.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid200_pl.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid200_pt.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid200pla.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid200pta.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid220_pl.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid220_pt.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid220pla.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_mid220pta.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng200_pl.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng200_pt.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng200pla.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng200pta.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng240_pl.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng240_pt.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng240pla.freightliner.cascadia2019.sideskirt"
+	suitable_for[]: "b_lng240pta.freightliner.cascadia2019.sideskirt"
+}
+}

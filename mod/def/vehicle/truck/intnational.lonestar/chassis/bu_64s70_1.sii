@@ -1,0 +1,53 @@
+SiiNunit
+{
+accessory_chassis_data : bu_64s70_1.intnational.lonestar.chassis
+{
+	name: "@@chassis_short_6x4_140gal@@ Stage 1"
+	price: 27700
+	unlock: 8
+	info[]: "6x4"
+	info[]: "70/70 @@gal@@"
+	icon: "international_lonestar/chs_6x4_s_70"
+	model: "/vehicle/truck/intnational_lonestar/chassis/chs_6x4_s.pmd"
+	collision: "/vehicle/truck/intnational_lonestar/chassis/chs_6x4_s.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/intnational_lonestar/ui_shadow_s.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/intnational_lonestar/ui_shadow/ui_shadow_s.pmd"
+	tank_size: 530
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.1
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	kerb_weight[]: 4506
+	kerb_weight[]: 1805
+	kerb_weight[]: 1805
+	defaults[]: "/def/vehicle/truck/intnational.lonestar/cabin/day.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lonestar/accessory/bumper/standard.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lonestar/accessory/exhaust/bottom.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lonestar/accessory/mudflaps/standard.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lonestar/accessory/trlr_cables/stock.sii"
+	defaults[]: "/def/vehicle/truck/intnational.lonestar/accessory/sideskirt/b_shr_70al.sii"
+	conflict_with[]: "hirise.intnational.lonestar.cabin"
+	conflict_with[]: "skyrise.intnational.lonestar.cabin"
+	air_resistance: 2.8
+	sway_bar_stiffness: 1.2
+	suspension_damping_factor[]: 1.1
+	suspension_damping_factor[]: 1.1
+	suspension_damping_factor[]: 1.1
+	disc_brake[]: true
+	disc_brake[]: true
+	disc_brake[]: true
+	brake_rotor_diameter[]: 0.41
+	brake_rotor_diameter[]: 0.41
+	brake_rotor_diameter[]: 0.41
+@include "/def/vehicle/truck/intnational.lonestar/chassis/sound.sui"
+}
+}
