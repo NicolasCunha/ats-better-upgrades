@@ -1,0 +1,45 @@
+SiiNunit
+{
+accessory_chassis_data : 6x2s_75.westernstar.49x.chassis
+{
+	name: "@@chassis_short_6x2_sfa_150gal@@"
+	price: 19100
+	unlock: 0
+	info[]: "6x2 SFA"
+	info[]: "75/75 @@gal@@"
+	icon: "truck/westernstar_49x/chassis/icon_6x2_75day"
+	part_type: factory
+	model: "/vehicle/truck/westernstar_49x/chassis/chs_6x2s_jost.pmd"
+	collision: "/vehicle/truck/westernstar_49x/chassis/chs_6x2s_jost.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/westernstar_49x/ui_shadow_s.tobj"
+	extended_shadow_intensity: 1.0
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/westernstar_49x/ui_shadow/ui_shadow_s.pmd"
+	tank_size: 568
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.15
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: false
+	kerb_weight[]: 4645
+	kerb_weight[]: 1805
+	kerb_weight[]: 1406
+	defaults[]: "/def/vehicle/truck/westernstar.49x/cabin/day.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/bumper/stock.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/f_light_chs/stock.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/hood/stock.sii"
+	defaults[]: "/def/vehicle/truck/westernstar.49x/accessory/sideskirt/short_75_alu.sii"
+	conflict_with[]: "s48.westernstar.49x.cabin"
+	conflict_with[]: "s48sb.westernstar.49x.cabin"
+	conflict_with[]: "s72.westernstar.49x.cabin"
+	conflict_with[]: "s72sb.westernstar.49x.cabin"
+	conflict_with[]: "daysb.westernstar.49x.cabin"
+@include "/def/vehicle/truck/westernstar.49x/chassis/sound.sui"
+}
+}

@@ -1,0 +1,43 @@
+SiiNunit
+{
+accessory_chassis_data : 6x4s_120.freightliner.cascadia2019.chassis
+{
+	name: "@@chassis_short_6x4_120gal@@"
+	price: 21300
+	unlock: 3
+	info[]: "6x4"
+	info[]: "120/0 @@gal@@"
+	icon: "truck/freightliner_cascadia2019/chassis/dc_6x4"
+	part_type: factory
+	model: "/vehicle/truck/freightliner_cascadia2019/chassis/dc_6x4.pmd"
+	collision: "/vehicle/truck/freightliner_cascadia2019/chassis/dc_6x4.pmc"
+	variant: default
+	look: default
+	extended_shadow_texture: "/vehicle/truck/freightliner_cascadia2019/ui_shadow_s.tobj"
+	extended_shadow_intensity: 1
+	extended_shadow_fadeout_start: 10
+	extended_shadow_fadeout_length: 0
+	ui_shadow: "/vehicle/truck/freightliner_cascadia2019/ui_shadow/ui_shadow_s.pmd"
+	tank_size: 455
+	air_tank_pressure: 8.5
+	nominal_voltage: 12
+	residual_travel[]: 0.15
+	residual_travel[]: 0.088
+	residual_travel[]: 0.088
+	powered_axle[]: false
+	powered_axle[]: true
+	powered_axle[]: true
+	kerb_weight[]: 4082
+	kerb_weight[]: 1615
+	kerb_weight[]: 1615
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/cabin/day.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/hood/stock.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/mudflaps/standard.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/sideskirt/short_120_uncover_alu.sii"
+	defaults[]: "/def/vehicle/truck/freightliner.cascadia2019/accessory/trlr_cables/stock.sii"
+	conflict_with[]: "s48.freightliner.cascadia2019.cabin"
+	conflict_with[]: "s72_rr.freightliner.cascadia2019.cabin"
+	conflict_with[]: "s72_xt.freightliner.cascadia2019.cabin"
+@include "/def/vehicle/truck/freightliner.cascadia2019/chassis/sound.sui"
+}
+}

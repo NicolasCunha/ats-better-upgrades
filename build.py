@@ -20,7 +20,7 @@ from trucks import (
     westernstar_5700xe, westernstar_57x,
 )
 
-VERSION = "0.5.1"
+VERSION = "0.6.0"
 GAME_VERSION = "1.62.*"
 TRUCKS = [
     international_lt, volvo_vnl2025, freightliner_cascadia2019, freightliner_cascadia2024, international_9900i,
@@ -120,6 +120,13 @@ def thousands(value):
 
 
 # --------------------------------------------------------------- truck
+
+
+def front_travel(fields):
+    """Copy of the chassis fields with more suspension travel on the first axle."""
+    fields = [list(f) for f in fields]
+    next(f for f in fields if f[0] == "residual_travel[]")[1] = rules.FRONT_TRAVEL
+    return fields
 
 
 def auto_chassis(chassis):
@@ -301,6 +308,7 @@ class Truck:
         fields = self.for_stages(replaced(
             part["fields"], name=f'"{name} Stage {stage}"', unlock=levels[stage - 1],
             price=int(round(int(stock["price"]) * price_factor, -2))))
+        fields = front_travel(fields)
         kerb = [f for f in fields if f[0] == "kerb_weight[]"]
         kerb[0][1] = round(float(kerb[0][1]) * weight)
         fields += [["air_resistance", air], ["sway_bar_stiffness", sway]]
@@ -317,6 +325,11 @@ class Truck:
                     + [self.transmission(*t) for t in self.t.TRANSMISSIONS]
                     + [self.tank(*t) for t in self.t.TANKS]
                     + [self.stage(c, s) for c in self.stages for s in STAGES])
+
+    def stock_chassis(self):
+        """The game's own chassis, replaced by themselves with more front suspension travel."""
+        return {p["file"].lstrip("/"): unit(p["cls"], p["unit"], fields_body(front_travel(p["fields"])), p["tail"])
+                for p in self.stock["chassis"]}
 
     def linked_copies(self):
         """The game ties side skirts, tanks etc. to the exact chassis name, so Stage chassis need copies."""
@@ -366,7 +379,7 @@ def scaled(value, factor):
 
 
 def rule_files():
-    """Game-wide settings: the stock files with some values multiplied."""
+    """Game-wide settings: the stock files with some values multiplied or replaced."""
     stock = json.loads((ROOT / "rules" / "stock.json").read_text(encoding="utf-8"))
     files = {}
     for name, fields in rules.MULTIPLIERS.items():
@@ -380,6 +393,11 @@ def rule_files():
                     hits += 1
             assert hits, f"{name}: no field matches {pattern}"
         files[name] = "\n".join(lines) + "\n"
+    for name, fields in rules.VALUES.items():
+        files[name] = "\n".join(stock[name]) + "\n"
+        for key, value in fields.items():
+            files[name], hits = re.subn(rf"(?m)^(\s*{key}\s*:\s*)\S+$", rf"\g<1>{value}", files[name])
+            assert hits == 1, f"{name}: {key} found {hits} times"
     return files
 
 
@@ -399,7 +417,8 @@ def package_files():
         gaps = set(range(1, max(covered) + 1)) - covered
         assert not gaps, f"{truck.name}: levels without a new part: {sorted(gaps)}"
         levels |= covered
-        for new in (upgrades, truck.linked_copies(), truck.cabins(), truck.head_lights()):
+        for new in (upgrades, truck.linked_copies(), truck.cabins(), truck.head_lights(),
+                    truck.stock_chassis()):
             assert not files.keys() & new.keys(), "two files at the same path"
             files.update(new)
     # Levels at which the game announces new parts in the shop.
@@ -410,6 +429,7 @@ def package_files():
         'display_name: "Better Upgrades"',
         'author: "NicolasCunha"',
         'category[]: "tuning_parts"',
+        'category[]: "physics"',
         'category[]: "other"',
         'icon: "mod_icon.jpg"',
         'description_file: "mod_description.txt"',

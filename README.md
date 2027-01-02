@@ -1,6 +1,6 @@
 # ATS Better Upgrades
 
-American Truck Simulator mod that adds part levels above what the game offers, so you don't have to switch trucks to get more performance. It also retunes XP, fines, wear and headlights. It only uses brands and parts that already exist in the game.
+American Truck Simulator mod that adds part levels above what the game offers, so you don't have to switch trucks to get more performance. It also retunes XP, fines, wear, suspension and headlights. It only uses brands and parts that already exist in the game.
 
 It covers the 18 trucks sold at the in-game dealers, new or used. The Volvo VNR Electric is left out because it only appears in quick jobs.
 
@@ -66,10 +66,14 @@ Where there is no separate tank, it is part of the chassis and keeps the game's 
 | Wear per km, truck and trailer | 1x | half, for every part (the game has no wear setting per part) |
 | Truck speed limiter, when it is on | 65 mph | 155 mph (250 km/h) |
 | Headlight range | low 80 to 90, high 180 to 220 | low 1.25x, high and auxiliary lamps 1.5x |
+| Suspension | 1x front damping, 0.1 m front travel | 0.6x front damping, 0.15 m front travel, 1.6x sway bar |
+| Cabin and driver camera | 0.05 m cabin travel | 0.09 m, with softer damping and less roll |
+
+The suspension values are our own, tuned from the stock files. Brakes only improve with the Stage chassis.
 
 Job pay, fuel, repair prices and collision damage stay as in the base game. The values are in `rules/__init__.py`.
 
-These changes replace `economy_data.sii`, `police_data.sii`, `damage_data.sii`, `game_data.sii` and the headlight files of each truck. If another mod changes the same file, only the one higher in the Mod Manager list counts for that file. Turn off other XP mods.
+These changes replace `economy_data.sii`, `police_data.sii`, `damage_data.sii`, `game_data.sii`, `physics.sii`, `physics_interior_camera.sii` and the headlight and chassis files of each truck. If another mod changes the same file, only the one higher in the Mod Manager list counts for that file. Turn off other XP and truck physics mods.
 
 ## Install
 

@@ -11,6 +11,7 @@ Game-wide changes:
 - 5x XP (turn off other XP mods)
 - 3x fines
 - Parts and tires wear at half the rate
+- Softer truck and cabin suspension with less lean (turn off other truck physics mods)
 - Headlights with more range
 - The truck speed limiter goes up from 65 to 155 mph
 

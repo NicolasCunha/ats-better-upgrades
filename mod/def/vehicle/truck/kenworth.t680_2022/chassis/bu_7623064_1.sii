@@ -19,7 +19,7 @@ accessory_chassis_data : bu_7623064_1.kenworth.t680_2022.chassis
 	ui_shadow: "/vehicle/truck/kenworth_t680_2022/ui_shadow/s76_230_6x4.pmd"
 	air_tank_pressure: 8.5
 	nominal_voltage: 12
-	residual_travel[]: 0.1
+	residual_travel[]: 0.15
 	residual_travel[]: 0.088
 	residual_travel[]: 0.088
 	powered_axle[]: false

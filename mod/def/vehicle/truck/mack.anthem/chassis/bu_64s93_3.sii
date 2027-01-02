@@ -21,7 +21,7 @@ accessory_chassis_data : bu_64s93_3.mack.anthem.chassis
 	tank_size: 705
 	air_tank_pressure: 8.5
 	nominal_voltage: 12
-	residual_travel[]: 0.1
+	residual_travel[]: 0.15
 	residual_travel[]: 0.088
 	residual_travel[]: 0.088
 	powered_axle[]: false
