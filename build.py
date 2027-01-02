@@ -20,7 +20,7 @@ from trucks import (
     westernstar_5700xe, westernstar_57x,
 )
 
-VERSION = "0.5.0"
+VERSION = "0.5.1"
 GAME_VERSION = "1.62.*"
 TRUCKS = [
     international_lt, volvo_vnl2025, freightliner_cascadia2019, freightliner_cascadia2024, international_9900i,
@@ -411,7 +411,6 @@ def package_files():
         'author: "NicolasCunha"',
         'category[]: "tuning_parts"',
         'category[]: "other"',
-        'category[]: "physics"',
         'icon: "mod_icon.jpg"',
         'description_file: "mod_description.txt"',
         f'compatible_versions[]: "{GAME_VERSION}"',

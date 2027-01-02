@@ -2,12 +2,11 @@ SiiNunit
 {
 mod_package : .package_name
 {
-	package_version: "0.5.0"
+	package_version: "0.5.1"
 	display_name: "Better Upgrades"
 	author: "NicolasCunha"
 	category[]: "tuning_parts"
 	category[]: "other"
-	category[]: "physics"
 	icon: "mod_icon.jpg"
 	description_file: "mod_description.txt"
 	compatible_versions[]: "1.62.*"

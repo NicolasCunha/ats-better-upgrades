@@ -1,6 +1,6 @@
 # ATS Better Upgrades
 
-American Truck Simulator mod that adds part levels above what the game offers, so you don't have to switch trucks to get more performance. It also retunes XP, fines, wear, brakes and headlights. It only uses brands and parts that already exist in the game.
+American Truck Simulator mod that adds part levels above what the game offers, so you don't have to switch trucks to get more performance. It also retunes XP, fines, wear and headlights. It only uses brands and parts that already exist in the game.
 
 It covers the 18 trucks sold at the in-game dealers, new or used. The Volvo VNR Electric is left out because it only appears in quick jobs.
 
@@ -65,12 +65,11 @@ Where there is no separate tank, it is part of the chassis and keeps the game's 
 | Fines | $200 to $3,000 before the level, overspeed and nearby police factors | 3x |
 | Wear per km, truck and trailer | 1x | half, for every part (the game has no wear setting per part) |
 | Truck speed limiter, when it is on | 65 mph | 155 mph (250 km/h) |
-| Brake torque and cooling | 1x | 1.5x |
 | Headlight range | low 80 to 90, high 180 to 220 | low 1.25x, high and auxiliary lamps 1.5x |
 
 Job pay, fuel, repair prices and collision damage stay as in the base game. The values are in `rules/__init__.py`.
 
-These changes replace `economy_data.sii`, `police_data.sii`, `damage_data.sii`, `game_data.sii`, `vehicle/physics.sii` and the headlight files of each truck. If another mod changes the same file, only the one higher in the Mod Manager list counts for that file. Turn off other XP mods.
+These changes replace `economy_data.sii`, `police_data.sii`, `damage_data.sii`, `game_data.sii` and the headlight files of each truck. If another mod changes the same file, only the one higher in the Mod Manager list counts for that file. Turn off other XP mods.
 
 ## Install
 

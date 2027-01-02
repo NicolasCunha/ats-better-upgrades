@@ -11,7 +11,7 @@ Game-wide changes:
 - 5x XP (turn off other XP mods)
 - 3x fines
 - Parts and tires wear at half the rate
-- 1.5x brakes, and headlights with more range
+- Headlights with more range
 - The truck speed limiter goes up from 65 to 155 mph
 
 The gearbox sets the speed ceiling: pick one with a high mph figure in its description.

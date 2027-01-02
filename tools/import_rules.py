@@ -10,8 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = ["def/economy_data.sii", "def/police_data.sii", "def/damage_data.sii", "def/game_data.sii",
-         "def/vehicle/physics.sii"]
+FILES = ["def/economy_data.sii", "def/police_data.sii", "def/damage_data.sii", "def/game_data.sii"]
 
 
 def clean(text):
